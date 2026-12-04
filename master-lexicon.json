@@ -12,7 +12,7 @@
     "Dravidian Root",
     "Usage & Etymology Notes"
   ],
-  "entryCount": 3002,
+  "entryCount": 3133,
   "entries": [
     {
       "id": "master-1",
@@ -42908,6 +42908,1971 @@
         "High",
         "ಅಳಿ / ಮುಗಿ",
         "ಅಳಿಯುವ ಗುಣ (perishing nature) uses core Dravidian verb ಅಳಿ"
+      ]
+    },
+    {
+      "id": "intake-5700",
+      "sourceLine": 5700,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5700",
+        "ಉದ್ದೀಪಿಸುತ್ತದೆ",
+        "ಹೊತ್ತಿಸುತ್ತದೆ / ಎಬ್ಬಿಸುತ್ತದೆ",
+        "Kindles / Stirring up",
+        "Everyday",
+        "High",
+        "ಹೊತ್ತು / ಎಬ್ಬು",
+        "ಹೊತ್ತಿಸುತ್ತದೆ (kindles/ignites) is vivid pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5701",
+      "sourceLine": 5701,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5701",
+        "ವಿವೇಚನಾಶೂನ್ಯ",
+        "ತಿಳುವಳಿಕೆಯಿಲ್ಲದ / ಯೋಚಿಸದ",
+        "Indiscreet / Thoughtless",
+        "Everyday",
+        "High",
+        "ತಿಳಿ / ಯೋಚನೆ",
+        "ತಿಳುವಳಿಕೆಯಿಲ್ಲದ (without discernment) uses pure native root ತಿಳಿ"
+      ]
+    },
+    {
+      "id": "intake-5702",
+      "sourceLine": 5702,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5702",
+        "ಆವೇಶ",
+        "ಉದ್ರೇಕ / ರೋಷ",
+        "Fervor / Passion / Wrath",
+        "Everyday",
+        "High",
+        "ರೋಷ",
+        "ರೋಷ or ಉದ್ರೇಕ; ತೊಳಲಾಟ fits emotional surge in prose"
+      ]
+    },
+    {
+      "id": "intake-5703",
+      "sourceLine": 5703,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5703",
+        "ದುರಂತಗಳು",
+        "ಕೆಡುಕುಗಳು / ಕೇಡುಗಳು",
+        "Tragedies / Calamities",
+        "Governance & News",
+        "High",
+        "ಕೇಡು / ಕೆಡು",
+        "ಕೇಡುಗಳು (ruin/calamities) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5704",
+      "sourceLine": 5704,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5704",
+        "ನಿರ್ಣಯಗಳು",
+        "ತೀರ್ಮಾನಗಳು / ನಿರ್ಧಾರಗಳು",
+        "Decisions / Resolutions",
+        "Governance & News",
+        "High",
+        "ತೀರ್ಮಾನ",
+        "ತೀರ್ಮಾನಗಳು is everyday standard Kannada"
+      ]
+    },
+    {
+      "id": "intake-5705",
+      "sourceLine": 5705,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5705",
+        "ಸುಸ್ಥಿರ",
+        "ನಿಲ್ಲುವಂತಹ / ಗಟ್ಟಿಯಾದ",
+        "Sustainable / Lasting",
+        "Governance & News",
+        "High",
+        "ನಿಲ್ಲು / ಗಟ್ಟಿ",
+        "ನಿಲ್ಲುವಂತಹ (enduring/lasting) uses core native verb ನಿಲ್ಲು"
+      ]
+    },
+    {
+      "id": "intake-5706",
+      "sourceLine": 5706,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5706",
+        "ಆತ್ಮಗೌರವ",
+        "ತನ್ನ ಮನ್ನಣೆ / ತನ್ನ ಘನತೆ",
+        "Self-respect",
+        "Everyday",
+        "High",
+        "ತಾನು / ಮನ್ನಣೆ",
+        "ತನ್ನ ಮನ್ನಣೆ (regard for oneself) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5707",
+      "sourceLine": 5707,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5707",
+        "ಸ್ವಾಭಿಮಾನ",
+        "ತನ್ನತನದ ಹೆಮ್ಮೆ / ಸ್ವಾಭಿಮಾನ",
+        "Self-esteem / Pride",
+        "Everyday",
+        "High",
+        "ತಾನು / ಹೆಮ್ಮೆ",
+        "ತನ್ನತನದ ಹೆಮ್ಮೆ (pride in one's selfhood) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5708",
+      "sourceLine": 5708,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5708",
+        "ಗಹನವಾದ",
+        "ಆಳವಾದ / ಕಠಿಣವಾದ",
+        "Profound / Abstruse",
+        "Everyday",
+        "High",
+        "ಆಳ",
+        "ಆಳವಾದ (deep/profound) is core Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5709",
+      "sourceLine": 5709,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5709",
+        "ಸತ್ಯಾನ್ವೇಷಣೆ",
+        "ದಿಟದ ಹುಡುಕಾಟ / ನಿಜದ ಶೋಧನೆ",
+        "Quest for truth",
+        "Everyday",
+        "High",
+        "ದಿಟ / ನಿಜ / ಹುಡುಕು",
+        "ದಿಟದ ಹುಡುಕಾಟ (search for truth) uses pure Dravidian roots"
+      ]
+    },
+    {
+      "id": "intake-5710",
+      "sourceLine": 5710,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5710",
+        "ವಿರೋಧಗಳು",
+        "ಎದುರಾಟಗಳು / ಎದುರು ನಿಲ್ಲುವಿಕೆ",
+        "Oppositions / Resistances",
+        "Governance & News",
+        "High",
+        "ಎದುರು",
+        "ಎದುರಾಟಗಳು (oppositions/challenges) uses native root ಎದುರು"
+      ]
+    },
+    {
+      "id": "intake-5711",
+      "sourceLine": 5711,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5711",
+        "ಪರಿಶುದ್ಧತೆ",
+        "ಚೊಕ್ಕತನ / ತಿಳಿತನ",
+        "Purity / Spotlessness",
+        "Everyday",
+        "High",
+        "ಚೊಕ್ಕ / ತಿಳಿ",
+        "ಚೊಕ್ಕತನ (cleanliness/purity) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5712",
+      "sourceLine": 5712,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5712",
+        "ವರ್ತನೆ",
+        "ನಡೆ / ನಡೆವಳಿಕೆ",
+        "Behavior / Conduct",
+        "Everyday",
+        "High",
+        "ನಡೆ",
+        "ನಡೆವಳಿಕೆ (conduct/behavior) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5713",
+      "sourceLine": 5713,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5713",
+        "ಪ್ರತಿಫಲಿಸುತ್ತದೆ",
+        "ತೋರಿಸುತ್ತದೆ / ಮರಳಿ ಕಾಣುತ್ತದೆ",
+        "Reflects / Mirrors",
+        "Everyday",
+        "High",
+        "ತೋರು / ಕಾಣು",
+        "ತೋರಿಸುತ್ತದೆ (shows/reflects) uses core native verb ತೋರು"
+      ]
+    },
+    {
+      "id": "intake-5714",
+      "sourceLine": 5714,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5714",
+        "ಸದ್ವಿಚಾರಗಳು",
+        "ಒಳ್ಳೆಯ ಯೋಚನೆಗಳು / ಒಳಿತಿನ ಮಾತು",
+        "Noble thoughts",
+        "Everyday",
+        "High",
+        "ಒಳ್ಳೆಯ / ಒಳಿತು",
+        "ಒಳ್ಳೆಯ ಯೋಚನೆಗಳು (good thoughts) uses core native roots"
+      ]
+    },
+    {
+      "id": "intake-5715",
+      "sourceLine": 5715,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5715",
+        "ಪುನರ್ವಿಮರ್ಶಿಸಬೇಕು",
+        "ಮತ್ತೆ ಒರೆಹಚ್ಚಿ ನೋಡಬೇಕು",
+        "Must re-examine / review",
+        "Everyday",
+        "High",
+        "ಮತ್ತೆ / ಒರೆ / ನೋಡು",
+        "ಮತ್ತೆ ಒರೆಹಚ್ಚಿ ನೋಡಬೇಕು (must test/review again) is native"
+      ]
+    },
+    {
+      "id": "intake-5716",
+      "sourceLine": 5716,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5716",
+        "ಅಸೂಯೆ",
+        "ಕಿಚ್ಚು / ಹೊಟ್ಟೆಕಿಚ್ಚು",
+        "Envy / Jealousy",
+        "Everyday",
+        "High",
+        "ಕಿಚ್ಚು",
+        "ಕಿಚ್ಚು / ಹೊಟ್ಟೆಕಿಚ್ಚು (belly-fire/envy) is vivid pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5717",
+      "sourceLine": 5717,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5717",
+        "ಪ್ರತಿಷ್ಠೆ",
+        "ಹೆಸರು / ಹಿರಿಮೆ / ಗೌರವ",
+        "Prestige / Status",
+        "Everyday",
+        "High",
+        "ಹೆಸರು / ಹಿರಿ",
+        "ಹಿರಿಮೆ (greatness/prestige) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5718",
+      "sourceLine": 5718,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5718",
+        "ಪರಿಪಕ್ವತೆ",
+        "ಹದ / ಬೆಳವಣಿಗೆ / ಪಕ್ವತೆ",
+        "Maturity / Ripeness",
+        "Everyday",
+        "High",
+        "ಹದ / ಬೆಳೆ",
+        "ಹದ (ripeness/maturity/balance) is classic pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5719",
+      "sourceLine": 5719,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5719",
+        "ಅಚಲವಾದ",
+        "ಅಲ್ಲಾಡದ / ಗಟ್ಟಿಯಾದ",
+        "Unshakeable / Steadfast",
+        "Everyday",
+        "High",
+        "ಅಲ್ಲಾಡು / ಗಟ್ಟಿ",
+        "ಅಲ್ಲಾಡದ (not shaking/unwavering) is core Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5720",
+      "sourceLine": 5720,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5720",
+        "ವಿಶ್ವಾಸಾರ್ಹತೆ",
+        "ನಂಬಿಕೆಯ ತನ / ನಂಬತಕ್ಕದ್ದು",
+        "Reliability / Credibility",
+        "Everyday",
+        "High",
+        "ನಂಬು",
+        "ನಂಬಿಕೆಯ ತನ (trustworthiness) uses native verb ನಂಬು"
+      ]
+    },
+    {
+      "id": "intake-5721",
+      "sourceLine": 5721,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5721",
+        "ಭೋಗಲಾಲಸೆ",
+        "ಸುಖದ ಆಸೆ / ಬಯಕೆಯ ಗೀಳು",
+        "Craving for indulgence",
+        "Everyday",
+        "High",
+        "ಆಸೆ / ಗೀಳು",
+        "ಸುಖದ ಆಸೆ or ಬಯಕೆಯ ಗೀಳು uses core native roots"
+      ]
+    },
+    {
+      "id": "intake-5722",
+      "sourceLine": 5722,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5722",
+        "ಮಾನವಕುಲ",
+        "ಮನುಷ್ಯ ಬಳಗ / ಮನುಷ್ಯ ಜಾತಿ",
+        "Humankind / Humanity",
+        "Everyday",
+        "High",
+        "ಬಳಗ",
+        "ಮನುಷ್ಯ ಬಳಗ (human family/kinship) uses native ಬಳಗ"
+      ]
+    },
+    {
+      "id": "intake-5723",
+      "sourceLine": 5723,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5723",
+        "ಮಾರಕ",
+        "ಸಾವಿಗೆ ಕಾರಣವಾಗುವ / ಕೆಟ್ಟ",
+        "Fatal / Lethal / Harmful",
+        "Everyday",
+        "High",
+        "ಸಾವು / ಕೆಟ್ಟ",
+        "ಸಾವಿಗೆ ಕಾರಣವಾಗುವ (causing death/harm) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5724",
+      "sourceLine": 5724,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5724",
+        "ಆತ್ಮಸಂಯಮ",
+        "ತನ್ನ ಮೇಲಿನ ಹಿಡಿತ",
+        "Self-restraint",
+        "Everyday",
+        "High",
+        "ತಾನು / ಹಿಡಿ",
+        "ತನ್ನ ಮೇಲಿನ ಹಿಡಿತ (grip/restraint over oneself) is native"
+      ]
+    },
+    {
+      "id": "intake-5725",
+      "sourceLine": 5725,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5725",
+        "ಉದಾರತೆ",
+        "ದೊಡ್ಡ ಮನಸ್ಸು / ಕೊಡುವ ಗುಣ",
+        "Generosity",
+        "Everyday",
+        "High",
+        "ದೊಡ್ಡ / ಮನ / ಕೊಡು",
+        "ದೊಡ್ಡ ಮನಸ್ಸು (big-heartedness) is natural native Kannada"
+      ]
+    },
+    {
+      "id": "intake-5726",
+      "sourceLine": 5726,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5726",
+        "ಸೌಹಾರ್ದಯುತವಾಗಿ",
+        "ಒಲವಿನಿಂದ / ನೆಮ್ಮದಿಯಿಂದ",
+        "Harmoniously / Cordially",
+        "Everyday",
+        "High",
+        "ಒಲವು / ನೆಮ್ಮದಿ",
+        "ಒಲವಿನಿಂದ (affectionately/harmoniously) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5727",
+      "sourceLine": 5727,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5727",
+        "ಪೂರಕವಾಗಿವೆ",
+        "ನೆರವಾಗಿವೆ / ಜೊತೆಯಾಗಿವೆ",
+        "Complementary / Supportive",
+        "Everyday",
+        "High",
+        "ನೆರವು / ಜೊತೆ",
+        "ನೆರವಾಗಿವೆ (are helpful/supportive) is core Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5728",
+      "sourceLine": 5728,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5728",
+        "ವಾಸ್ತವಿಕತೆ",
+        "ನಿಜಸ್ಥಿತಿ / ಇರುವ ಸತ್ಯ",
+        "Reality / Realism",
+        "Everyday",
+        "High",
+        "ನಿಜ / ಇರು",
+        "ನಿಜಸ್ಥಿತಿ (actual state/reality) uses core native roots"
+      ]
+    },
+    {
+      "id": "intake-5729",
+      "sourceLine": 5729,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5729",
+        "ನಿರಾಕರಿಸಿ",
+        "ತಳ್ಳಿಹಾಕಿ / ಬೇಡವೆಂದು",
+        "Rejecting / Denying",
+        "Everyday",
+        "High",
+        "ತಳ್ಳು / ಬೇಡ",
+        "ತಳ್ಳಿಹಾಕಿ (pushing aside/rejecting) is vivid pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5730",
+      "sourceLine": 5730,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5730",
+        "ವಿಹರಿಸುವುದು",
+        "ಸುತ್ತಾಡುವುದು / ಓಡಾಡುವುದು",
+        "Roaming / Wandering",
+        "Everyday",
+        "High",
+        "ಸುತ್ತು / ಓಡು",
+        "ಸುತ್ತಾಡುವುದು (roaming/strolling) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5731",
+      "sourceLine": 5731,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5731",
+        "ನಿರಾಶೆ",
+        "ಹತಾಶೆ / ಆಸೆ ಮುರಿಯುವಿಕೆ",
+        "Disappointment / Despair",
+        "Everyday",
+        "High",
+        "ಆಸೆ / ಮುರಿ",
+        "ಆಸೆ ಮುರಿಯುವಿಕೆ (breaking of hope) uses core native roots"
+      ]
+    },
+    {
+      "id": "intake-5732",
+      "sourceLine": 5732,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5732",
+        "ಸ್ವಹಿತ",
+        "ತನ್ನ ಒಳಿತು / ಸ್ವಂತ ಹಿತ",
+        "Self-interest",
+        "Everyday",
+        "High",
+        "ತಾನು / ಒಳಿತು",
+        "ತನ್ನ ಒಳಿತು (one's own good) uses pure native roots"
+      ]
+    },
+    {
+      "id": "intake-5733",
+      "sourceLine": 5733,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5733",
+        "ತ್ಯಾಗಮಯ",
+        "ಬಿಟ್ಟುಕೊಡುವ / ಸಲ್ಲಿಸುವ",
+        "Sacrificial / Selfless",
+        "Everyday",
+        "High",
+        "ಬಿಡು / ಸಲ್ಲು",
+        "ಬಿಟ್ಟುಕೊಡುವ (giving up/sacrificing) uses core native verb ಬಿಡು"
+      ]
+    },
+    {
+      "id": "intake-5734",
+      "sourceLine": 5734,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5734",
+        "ಸ್ಮರಣೀಯ",
+        "ನೆನಪಿಡುವಂತಹ / ಮರೆಯಲಾಗದ",
+        "Memorable",
+        "Everyday",
+        "High",
+        "ನೆನೆ / ಮರೆ",
+        "ಮರೆಯಲಾಗದ (unforgettable) is core Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5735",
+      "sourceLine": 5735,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5735",
+        "ಸಂಗಮ",
+        "ಒಂದಾಗುವಿಕೆ / ಕೂಡುವಿಕೆ",
+        "Confluence / Union",
+        "Everyday",
+        "High",
+        "ಒಂದು / ಕೂಡು",
+        "ಕೂಡುವಿಕೆ (joining/meeting) is core Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5736",
+      "sourceLine": 5736,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5736",
+        "ಅನುಕರಣೆ",
+        "ಹಿಂದೆ ಹೋಗುವುದು / ನಕಲು",
+        "Imitation",
+        "Everyday",
+        "High",
+        "ಹಿಂದೆ / ಹೋಗು",
+        "ಹಿಂದೆ ಹೋಗುವುದು (following after) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5737",
+      "sourceLine": 5737,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5737",
+        "ವಿಚ್ಛೇದ",
+        "ಕಡಿದುಹಾಕುವಿಕೆ / ಬೇರ್ಪಡುವಿಕೆ",
+        "Severance / Separation",
+        "Everyday",
+        "High",
+        "ಕಡಿ / ಬೇರೆ",
+        "ಬೇರ್ಪಡುವಿಕೆ (separating/parting) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5738",
+      "sourceLine": 5738,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5738",
+        "ವಿಕಾಸ",
+        "ಬೆಳವಣಿಗೆ / ಏಳಿಗೆ",
+        "Evolution / Growth",
+        "Everyday",
+        "High",
+        "ಬೆಳೆ / ಏಳು",
+        "ಬೆಳವಣಿಗೆ (growth/development) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5739",
+      "sourceLine": 5739,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5739",
+        "ವಿಶ್ವದೃಷ್ಟಿ",
+        "ಜಗತ್ತಿನ ನೋಟ",
+        "Worldview",
+        "Everyday",
+        "Medium",
+        "ನೋಡು",
+        "ಜಗತ್ತಿನ ನೋಟ (view/outlook of the world) uses native ನೋಡು"
+      ]
+    },
+    {
+      "id": "intake-5740",
+      "sourceLine": 5740,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5740",
+        "ನಿರ್ಭಯ",
+        "ಅಂಜಿಕೆಯಿಲ್ಲದ / ಹೆದರಿಕೆಯಿಲ್ಲದ",
+        "Fearless",
+        "Everyday",
+        "High",
+        "ಅಂಜು / ಹೆದರು",
+        "ಅಂಜಿಕೆಯಿಲ್ಲದ (without fear) is 100% pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5741",
+      "sourceLine": 5741,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5741",
+        "ಆತ್ಮಜ್ಞಾನ",
+        "ತನ್ನ ಬಗೆಗಿನ ಅರಿವು",
+        "Self-knowledge",
+        "Everyday",
+        "High",
+        "ತಾನು / ಅರಿ",
+        "ತನ್ನ ಬಗೆಗಿನ ಅರಿವು (knowledge of oneself) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5742",
+      "sourceLine": 5742,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5742",
+        "ದೌರ್ಬಲ್ಯಗಳು",
+        "ಕಡಿಮೆ ಬಲಗಳು / ತೊಡಕುಗಳು",
+        "Weaknesses / Frailties",
+        "Everyday",
+        "High",
+        "ಕಡಿಮೆ / ಬಲ / ತೊಡಕು",
+        "ಕಡಿಮೆ ಬಲ or ತೊಡಕು replaces ದೌರ್ಬಲ್ಯ naturally"
+      ]
+    },
+    {
+      "id": "intake-5743",
+      "sourceLine": 5743,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5743",
+        "ಮನರಂಜನೆ",
+        "ಮನತಣಿಸುವಿಕೆ / ಆಟ-ಹಾಡು",
+        "Entertainment / Recreation",
+        "Culture & Heritage",
+        "High",
+        "ಮನ / ತಣಿ / ಆಟ",
+        "ಮನತಣಿಸುವಿಕೆ (soothing/gladdening the mind) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5744",
+      "sourceLine": 5744,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5744",
+        "ವೈಭವ",
+        "ಹಿರಿಮೆ / ಸೊಗಸು / ಸಡಗರ",
+        "Grandeur / Splendor",
+        "Culture & Heritage",
+        "High",
+        "ಹಿರಿ / ಸೊಗಸು / ಸಡಗರ",
+        "ಹಿರಿಮೆ and ಸೊಗಸು are classic pure Dravidian words"
+      ]
+    },
+    {
+      "id": "intake-5745",
+      "sourceLine": 5745,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5745",
+        "ನಿಧಿ",
+        "ಸಂಪತ್ತು / ಸೊತ್ತು / ಕೂಡಿಟ್ಟದ್ದು",
+        "Treasure / Hoard",
+        "Commerce",
+        "High",
+        "ಸೊತ್ತು / ಕೂಡಿಡು",
+        "ಸೊತ್ತು (wealth/treasure) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5746",
+      "sourceLine": 5746,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5746",
+        "ರೂಪಕಗಳು",
+        "ಹೋಲಿಕೆಗಳು / ಚಿತ್ರಣಗಳು",
+        "Metaphors / Imagery",
+        "Culture & Heritage",
+        "High",
+        "ಹೋಲು",
+        "ಹೋಲಿಕೆಗಳು (comparisons/metaphors, from ಹೋಲು) is native"
+      ]
+    },
+    {
+      "id": "intake-5747",
+      "sourceLine": 5747,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5747",
+        "ವಿಚಾರಗರ್ಭಿತ",
+        "ಯೋಚನೆ ತುಂಬಿದ / ತಿರುಳಿನ",
+        "Thought-provoking / Dense",
+        "Everyday",
+        "High",
+        "ಯೋಚನೆ / ತಿರುಳು / ತುಂಬು",
+        "ತಿರುಳಿನ (substantive/rich in meaning) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5748",
+      "sourceLine": 5748,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5748",
+        "ಸೃಜನಶೀಲ",
+        "ಹೊಸತನ್ನು ಹುಟ್ಟಿಸುವ / ಕಟ್ಟುವ",
+        "Creative",
+        "Culture & Heritage",
+        "High",
+        "ಹೊಸ / ಹುಟ್ಟು / ಕಟ್ಟು",
+        "ಹೊಸತನ್ನು ಹುಟ್ಟಿಸುವ (giving birth to the new) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5749",
+      "sourceLine": 5749,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5749",
+        "ಅಸಾಧಾರಣ",
+        "ಬೇರೆಯದೇ ಆದ / ಅಪರೂಪದ",
+        "Extraordinary",
+        "Everyday",
+        "High",
+        "ಬೇರೆ",
+        "ಬೇರೆಯದೇ ಆದ (distinct/out of the ordinary) uses native ಬೇರೆ"
+      ]
+    },
+    {
+      "id": "intake-5750",
+      "sourceLine": 5750,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5750",
+        "ಪೌರಾಣಿಕ",
+        "ಹಳೆಯ ಕಥೆಗಳ / ಪುರಾಣದ",
+        "Mythological",
+        "Culture & Heritage",
+        "High",
+        "ಹಳೆ / ಕತೆ",
+        "ಹಳೆಯ ಕಥೆಗಳ (of old tales/lore) uses core native roots"
+      ]
+    },
+    {
+      "id": "intake-5751",
+      "sourceLine": 5751,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5751",
+        "ಅರ್ಥೈಸುವುದು",
+        "ತಿರುಳು ಹೇಳುವುದು / ಅರ್ಥ ಮಾಡುವುದು",
+        "Interpreting / Giving meaning",
+        "Everyday",
+        "High",
+        "ತಿರುಳು",
+        "ತಿರುಳು ಹೇಳುವುದು (explaining the essence/meaning) uses native ತಿರುಳು"
+      ]
+    },
+    {
+      "id": "intake-5752",
+      "sourceLine": 5752,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5752",
+        "ಆಯಾಮ",
+        "ಅಳತೆ / ಮುಖ / ನೆಲೆ",
+        "Dimension / Aspect",
+        "Everyday",
+        "High",
+        "ಅಳೆ / ನೆಲೆ",
+        "ಮುಖ or ನೆಲೆ fits analytical discussion in prose"
+      ]
+    },
+    {
+      "id": "intake-5753",
+      "sourceLine": 5753,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5753",
+        "ಅಭಿನಯ",
+        "ಆಟ / ನಟನೆ",
+        "Acting / Performance",
+        "Culture & Heritage",
+        "High",
+        "ಆಟ",
+        "ಆಟ (play/acting/performance) is a core Dravidian root"
+      ]
+    },
+    {
+      "id": "intake-5754",
+      "sourceLine": 5754,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5754",
+        "ರಂಗವಿನ್ಯಾಸ",
+        "ಆಟದ ರಂಗದ ಏರ್ಪಾಡು",
+        "Stage design / set layout",
+        "Culture & Heritage",
+        "Medium",
+        "ಆಟ / ಏರ್ಪಾಡು",
+        "ಆಟದ ರಂಗ (theater/stage) + ಏರ್ಪಾಡು (arrangement)"
+      ]
+    },
+    {
+      "id": "intake-5755",
+      "sourceLine": 5755,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5755",
+        "ಸಂಭಾಷಣೆ",
+        "ಮಾತುಕತೆ / ಮಾತು",
+        "Dialogue / Conversation",
+        "Everyday",
+        "High",
+        "ಮಾತು",
+        "ಮಾತುಕತೆ (conversation/dialogue) is core Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5756",
+      "sourceLine": 5756,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5756",
+        "ಮಂತ್ರಮುಗ್ಧ",
+        "ಮರುಳಾದ / ಮೋಡಿಯಾದ",
+        "Spellbound / Enchanted",
+        "Culture & Heritage",
+        "High",
+        "ಮರುಳು / ಮೋಡಿ",
+        "ಮರುಳಾದ (enchanted/captivated) is vivid pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5757",
+      "sourceLine": 5757,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5757",
+        "ಸ್ಮರಣೆ",
+        "ನೆನಪು",
+        "Memory / Reminiscence",
+        "Everyday",
+        "High",
+        "ನೆನೆ",
+        "ನೆನಪು (from ನೆನೆ, to remember) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5758",
+      "sourceLine": 5758,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5758",
+        "ವೈವಿಧ್ಯತೆ",
+        "ಬಗೆಬಗೆ / ಹಲವು ಬಗೆ",
+        "Diversity / Variety",
+        "Everyday",
+        "High",
+        "ಬಗೆ",
+        "ಬಗೆಬಗೆ (variety/manifold kinds) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5759",
+      "sourceLine": 5759,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5759",
+        "ವಿಭಿನ್ನ",
+        "ಬೇರೆಬೇರೆ / ಬಗೆಬಗೆಯ",
+        "Diverse / Distinct",
+        "Everyday",
+        "High",
+        "ಬೇರೆ / ಬಗೆ",
+        "ಬೇರೆಬೇರೆ (different/varied) is core Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5760",
+      "sourceLine": 5760,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5760",
+        "ಶ್ರೇಷ್ಠ",
+        "ಹಿರಿದಾದ / ಒಳ್ಳೆಯ",
+        "Supreme / Eminent / Best",
+        "Everyday",
+        "High",
+        "ಹಿರಿ / ಒಳ್ಳೆಯ",
+        "ಹಿರಿದಾದ (great/lofty) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5761",
+      "sourceLine": 5761,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5761",
+        "ಬೌದ್ಧಿಕ",
+        "ಅರಿವಿನ / ಯೋಚನೆಯ",
+        "Intellectual",
+        "Education",
+        "High",
+        "ಅರಿ / ಯೋಚನೆ",
+        "ಅರಿವಿನ (of knowledge/intellect) uses core native root ಅರಿ"
+      ]
+    },
+    {
+      "id": "intake-5762",
+      "sourceLine": 5762,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5762",
+        "ಅಭಿರುಚಿ",
+        "ಒಲವು / ಬಯಕೆ / ರುಚಿ",
+        "Taste / Inclination",
+        "Everyday",
+        "High",
+        "ಒಲವು / ಬಯಕೆ",
+        "ಒಲವು (liking/fondness) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5763",
+      "sourceLine": 5763,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5763",
+        "ಸೌಂದರ್ಯಪ್ರಜ್ಞೆ",
+        "ಚೆಲುವಿನ ಅರಿವು",
+        "Aesthetic sense",
+        "Culture & Heritage",
+        "High",
+        "ಚೆಲು / ಅರಿ",
+        "ಚೆಲುವಿನ ಅರಿವು (sense of beauty) uses pure native roots"
+      ]
+    },
+    {
+      "id": "intake-5764",
+      "sourceLine": 5764,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5764",
+        "ಮೌಖಿಕ",
+        "ಬಾಯಿಯ / ಬಾಯಿಮಾತಿನ",
+        "Oral / Verbal",
+        "Everyday",
+        "High",
+        "ಬಾಯಿ / ಮಾತು",
+        "ಬಾಯಿಮಾತಿನ (by word of mouth/oral) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5765",
+      "sourceLine": 5765,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5765",
+        "ಪೂರ್ವಾಗ್ರಹ",
+        "ಮೊದಲೇ ಕಟ್ಟಿದ ತೀರ್ಪು",
+        "Prejudice / Preconception",
+        "Everyday",
+        "High",
+        "ಮೊದಲು / ಕಟ್ಟು",
+        "ಮೊದಲೇ ಕಟ್ಟಿದ (pre-formed) uses core native roots"
+      ]
+    },
+    {
+      "id": "intake-5766",
+      "sourceLine": 5766,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5766",
+        "ನಿಷ್ಪಕ್ಷಪಾತವಾಗಿ",
+        "ಯಾರ ಪರವೂ ಇಲ್ಲದೆ / ನೇರವಾಗಿ",
+        "Impartially / Fairly",
+        "Governance & News",
+        "High",
+        "ನೇರ",
+        "ನೇರವಾಗಿ (straight/without bias) is everyday native Kannada"
+      ]
+    },
+    {
+      "id": "intake-5767",
+      "sourceLine": 5767,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5767",
+        "ತಂತ್ರಕೌಶಲ್ಯ",
+        "ಕೈಚಳಕದ ಜಾಣ್ಮೆ",
+        "Technical skill / craft",
+        "Science & Tech",
+        "Medium",
+        "ಕೈ / ಜಾಣ",
+        "ಕೈಚಳಕ (dexterity/craft) + ಜಾಣ್ಮೆ (skill) are pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5768",
+      "sourceLine": 5768,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5768",
+        "ಭಾವತರಂಗಗಳು",
+        "ಮನದ ಅಲೆಗಳು / ಭಾವದ ಅಲೆಗಳು",
+        "Waves of emotion",
+        "Everyday",
+        "High",
+        "ಮನ / ಅಲೆ",
+        "ಅಲೆಗಳು (waves/ripples) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5769",
+      "sourceLine": 5769,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5769",
+        "ಪುನರುಜ್ಜೀವನ",
+        "ಮತ್ತೆ ಹುಟ್ಟಿಸುವಿಕೆ / ಎಬ್ಬಿಸುವಿಕೆ",
+        "Revival / Resurgence",
+        "Culture & Heritage",
+        "High",
+        "ಮತ್ತೆ / ಹುಟ್ಟು / ಎಬ್ಬು",
+        "ಮತ್ತೆ ಎಬ್ಬಿಸುವಿಕೆ (raising/reviving again) uses native verbs"
+      ]
+    },
+    {
+      "id": "intake-5770",
+      "sourceLine": 5770,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5770",
+        "ಸಂಕೀರ್ಣತೆಗಳು",
+        "ತೊಡಕುಗಳು / ಸಿಕ್ಕುಗಳು",
+        "Complexities",
+        "Everyday",
+        "High",
+        "ತೊಡಕು / ಸಿಕ್ಕು",
+        "ತೊಡಕುಗಳು (entanglements/complexities) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5771",
+      "sourceLine": 5771,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5771",
+        "ಸ್ವಂತಿಕೆ",
+        "ತನ್ನತನ / ಸ್ವಂತತನ",
+        "Originality / Own identity",
+        "Everyday",
+        "High",
+        "ತಾನು",
+        "ತನ್ನತನ (one's own distinct nature) uses core native root ತಾನು"
+      ]
+    },
+    {
+      "id": "intake-5772",
+      "sourceLine": 5772,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5772",
+        "ಭೂತಕಾಲ",
+        "ಹಿಂದಿನ ಕಾಲ / ಕಳೆದ ಹೊತ್ತು",
+        "Past time / The past",
+        "Everyday",
+        "High",
+        "ಹಿಂದೆ / ಕಳೆ / ಹೊತ್ತು",
+        "ಹಿಂದಿನ ಕಾಲ (past time) uses pure native roots"
+      ]
+    },
+    {
+      "id": "intake-5773",
+      "sourceLine": 5773,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5773",
+        "ಸಂವಿಧಾನಾತ್ಮಕ",
+        "ನಾಡಿನ ಕಟ್ಟಳೆಯ",
+        "Constitutional",
+        "Governance & News",
+        "Medium",
+        "ನಾಡು / ಕಟ್ಟಳೆ",
+        "ನಾಡಿನ ಕಟ್ಟಳೆಯ (of the land's law/constitution) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5774",
+      "sourceLine": 5774,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5774",
+        "ಉತ್ತರದಾಯಿತ್ವ",
+        "ಹೊಣೆಗಾರಿಕೆ / ಉತ್ತರ ಕೊಡುವ ಹೊಣೆ",
+        "Accountability",
+        "Governance & News",
+        "High",
+        "ಹೊಣೆ",
+        "ಹೊಣೆಗಾರಿಕೆ (responsibility/accountability) is core Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5775",
+      "sourceLine": 5775,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5775",
+        "ನ್ಯಾಯದಾನ",
+        "ತೀರ್ಪು ನೀಡುವಿಕೆ / ನ್ಯಾಯ ನೀಡಿಕೆ",
+        "Dispensation of justice",
+        "Governance & News",
+        "High",
+        "ತೀರ್ಪು / ನೀಡು",
+        "ತೀರ್ಪು ನೀಡುವಿಕೆ (giving judgment/justice) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5776",
+      "sourceLine": 5776,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5776",
+        "ಸ್ವಾಯತ್ತ",
+        "ತನ್ನದೇ ಆಳ್ವಿಕೆಯ / ಸ್ವತಂತ್ರ",
+        "Autonomous",
+        "Governance & News",
+        "Medium",
+        "ತಾನು / ಆಳ್",
+        "ತನ್ನದೇ ಆಳ್ವಿಕೆಯ (self-governing) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5777",
+      "sourceLine": 5777,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5777",
+        "ತಳಮಟ್ಟ",
+        "ಕೆಳಮಟ್ಟ / ನೆಲಮಟ್ಟ",
+        "Grassroots / Ground level",
+        "Governance & News",
+        "High",
+        "ಕೆಳ / ನೆಲ / ಮಟ್ಟ",
+        "ಕೆಳಮಟ್ಟ or ನೆಲಮಟ್ಟ (ground level) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5778",
+      "sourceLine": 5778,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5778",
+        "ರೂಪುರೇಷೆ",
+        "ಹಮ್ಮುಗೆಯ ಚಿತ್ರ / ಕಟ್ಟುವ ಬಗೆ",
+        "Blueprint / Outline",
+        "Governance & News",
+        "High",
+        "ಹಮ್ಮು / ಕಟ್ಟು / ಬಗೆ",
+        "ಕಟ್ಟುವ ಬಗೆ (way of building/framing) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5779",
+      "sourceLine": 5779,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5779",
+        "ಸಮಯಪ್ರಜ್ಞೆ",
+        "ಹೊತ್ತಿನ ಅರಿವು / ಕಾಲದ ಅರಿವು",
+        "Punctuality / Sense of time",
+        "Everyday",
+        "High",
+        "ಹೊತ್ತು / ಕಾಲ / ಅರಿ",
+        "ಹೊತ್ತಿನ ಅರಿವು (awareness of time) uses pure native roots"
+      ]
+    },
+    {
+      "id": "intake-5780",
+      "sourceLine": 5780,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5780",
+        "ಮಾನದಂಡ",
+        "ಅಳತೆಗೋಲು / ಮಟ್ಟ",
+        "Yardstick / Criterion / Standard",
+        "Everyday",
+        "High",
+        "ಅಳೆ / ಮಟ್ಟ",
+        "ಅಳತೆಗೋಲು (measuring rod/standard) is idiomatic pure Kannada"
+      ]
+    },
+    {
+      "id": "intake-5800",
+      "sourceLine": 5800,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5800",
+        "ಪರಂಪರೆಯ ಸತ್ವ",
+        "ಬಳುವಳಿಯ ತಿರುಳು",
+        "Essence of heritage",
+        "Culture & Heritage",
+        "High",
+        "ಬಳುವಳಿ / ತಿರುಳು",
+        "ಬಳುವಳಿಯ ತಿರುಳು (essence of heritage/tradition) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5801",
+      "sourceLine": 5801,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5801",
+        "ದಿಟ್ಟವಾಗಿ",
+        "ಎದೆಗಾರಿಕೆಯಿಂದ / ಅಂಜದೆ",
+        "Boldly / Courageously",
+        "Everyday",
+        "High",
+        "ಎದೆ / ಅಂಜು",
+        "ಅಂಜದೆ (without fear) is core Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5802",
+      "sourceLine": 5802,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5802",
+        "ಪ್ರಜಾಸತ್ತೆ",
+        "ಜನರ ಆಳ್ವಿಕೆ / ಪ್ರಜಾಪ್ರಭುತ್ವ",
+        "Democracy",
+        "Governance & News",
+        "High",
+        "ಜನ / ಆಳ್",
+        "ಜನರ ಆಳ್ವಿಕೆ (rule of the people) uses core native roots"
+      ]
+    },
+    {
+      "id": "intake-5803",
+      "sourceLine": 5803,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5803",
+        "ಜೀವಾಳ",
+        "ಉಸಿರು / ತಿರುಳು / ಮೂಲ",
+        "Lifeblood / Core essence",
+        "Everyday",
+        "High",
+        "ಉಸಿರು / ತಿರುಳು",
+        "ಉಸಿರು (breath/life) or ತಿರುಳು (core) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5804",
+      "sourceLine": 5804,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5804",
+        "ಭಾಷಿಕ",
+        "ನುಡಿಯ / ಮಾತಿಗೆ ಸಂಬಂಧಿಸಿದ",
+        "Linguistic / Language-related",
+        "Education",
+        "High",
+        "ನುಡಿ / ಮಾತು",
+        "ನುಡಿಯ (of speech/language) uses core native root ನುಡಿ"
+      ]
+    },
+    {
+      "id": "intake-5805",
+      "sourceLine": 5805,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5805",
+        "ಹೂಡಿಕೆ",
+        "ತೊಡಗಿಸುವಿಕೆ / ಬಂಡವಾಳ ಹಾಕುವಿಕೆ",
+        "Investment",
+        "Commerce",
+        "High",
+        "ತೊಡು / ಬಂಡವಾಳ",
+        "ತೊಡಗಿಸುವಿಕೆ (putting/engaging capital) uses native verb ತೊಡು"
+      ]
+    },
+    {
+      "id": "intake-5806",
+      "sourceLine": 5806,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5806",
+        "ಬೌದ್ಧಿಕ ಏಳಿಗೆ",
+        "ಅರಿವಿನ ಬೆಳವಣಿಗೆ",
+        "Intellectual upliftment / growth",
+        "Education",
+        "High",
+        "ಅರಿ / ಬೆಳೆ",
+        "ಅರಿವಿನ ಬೆಳವಣಿಗೆ (growth of knowledge) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5807",
+      "sourceLine": 5807,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5807",
+        "ಸಾಮಾಜಿಕ ಬಂಡವಾಳ",
+        "ಊರಿನ ಒಗ್ಗಟ್ಟು / ಜನರ ನಂಟು",
+        "Social capital",
+        "Governance & News",
+        "High",
+        "ಊರು / ಒಗ್ಗಟ್ಟು / ನಂಟು",
+        "ಜನರ ನಂಟು (bond/kinship of people) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5808",
+      "sourceLine": 5808,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5808",
+        "ಜನಸ್ನೇಹಿ",
+        "ಜನರಿಗೆ ಹತ್ತಿರದ / ಜನಪರ",
+        "People-friendly",
+        "Governance & News",
+        "High",
+        "ಜನ / ಹತ್ತಿರ",
+        "ಜನರಿಗೆ ಹತ್ತಿರದ (close/friendly to people) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5809",
+      "sourceLine": 5809,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5809",
+        "ಸ್ವಯಂಪ್ರೇರಿತ",
+        "ತಾನಾಗಿಯೇ ಮುಂದಾದ",
+        "Voluntary / Self-motivated",
+        "Everyday",
+        "High",
+        "ತಾನು / ಮುಂದು",
+        "ತಾನಾಗಿಯೇ ಮುಂದಾದ (coming forward on one's own) is native"
+      ]
+    },
+    {
+      "id": "intake-5810",
+      "sourceLine": 5810,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5810",
+        "ಕಳಕಳಿ",
+        "ಕಾಳಜಿ / ಮರುಕ / ಒಳಮಿಡಿತ",
+        "Concern / Empathy",
+        "Everyday",
+        "High",
+        "ಕಾಳಜಿ / ಮರುಕ / ಮಿಡಿ",
+        "ಕಾಳಜಿ (care/concern) is everyday native Kannada"
+      ]
+    },
+    {
+      "id": "intake-5811",
+      "sourceLine": 5811,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5811",
+        "ಜೀವಂತಿಕೆ",
+        "ಉಸಿರು / ಚುರುಕುತನ",
+        "Livelines / Vitality",
+        "Everyday",
+        "High",
+        "ಉಸಿರು / ಚುರುಕು",
+        "ಉಸಿರು (breath/life) and ಚುರುಕುತನ (briskness) are pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5812",
+      "sourceLine": 5812,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5812",
+        "ಅಪಘಾತಗಳು",
+        "ದುರಂತಗಳು / ಅನಾಹುತಗಳು",
+        "Accidents",
+        "Transport & Infra",
+        "High",
+        "ಕೆಡು",
+        "ದುರಂತ or ಕೆಡುಕುಗಳು; ಅಪಘಾತ is standard in news"
+      ]
+    },
+    {
+      "id": "intake-5813",
+      "sourceLine": 5813,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5813",
+        "ಪೌಷ್ಟಿಕತೆ",
+        "ಸತ್ವ / ಮೈಗೆ ಬಲ ನೀಡುವ ಗುಣ",
+        "Nutrition / Nourishment",
+        "Health & Medical",
+        "High",
+        "ಸತ್ವ / ಮೈ / ಬಲ",
+        "ಸತ್ವ (nourishment/essence) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5814",
+      "sourceLine": 5814,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5814",
+        "ಅಂತರ್ಜಲ",
+        "ನೆಲದೊಳಗಿನ ನೀರು / ಒಳನೀರು",
+        "Groundwater",
+        "Environment",
+        "High",
+        "ನೆಲ / ಒಳ / ನೀರು",
+        "ನೆಲದೊಳಗಿನ ನೀರು (water beneath the ground) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5815",
+      "sourceLine": 5815,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5815",
+        "ಸರಕು-ಸೇವೆಗಳು",
+        "ಸಾಮಾನು-ಕೆಲಸಗಳು / ಸರಕುಗಳು",
+        "Goods and services",
+        "Commerce",
+        "High",
+        "ಸರಕು / ಕೆಲಸ",
+        "ಸರಕು (goods/commodity) is already pure Dravidian!"
+      ]
+    },
+    {
+      "id": "intake-5816",
+      "sourceLine": 5816,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5816",
+        "ಸೌಹಾರ್ದತೆ",
+        "ಒಲವು / ಹೊಂದಾಣಿಕೆ / ನೆಮ್ಮದಿ",
+        "Cordiality / Amity",
+        "Everyday",
+        "High",
+        "ಒಲವು / ಹೊಂದು / ನೆಮ್ಮದಿ",
+        "ಒಲವು and ಹೊಂದಾಣಿಕೆ are core native Kannada"
+      ]
+    },
+    {
+      "id": "intake-5817",
+      "sourceLine": 5817,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5817",
+        "ಪೋಷಿಸುತ್ತವೆ",
+        "ಬೆಳೆಸುತ್ತವೆ / ಸಲಹುತ್ತವೆ",
+        "Nurture / Foster",
+        "Everyday",
+        "High",
+        "ಬೆಳೆ / ಸಲಹು",
+        "ಸಲಹುತ್ತವೆ (nurture/rear/care for) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5818",
+      "sourceLine": 5818,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5818",
+        "ನಾಗರಿಕ ಪ್ರಜ್ಞೆ",
+        "ಊರಿನ ಅರಿವು / ನಾಡಿನ ಹೊಣೆ",
+        "Civic sense",
+        "Governance & News",
+        "High",
+        "ಊರು / ನಾಡು / ಅರಿ / ಹೊಣೆ",
+        "ಊರಿನ ಅರಿವು (civic awareness) uses pure native roots"
+      ]
+    },
+    {
+      "id": "intake-5819",
+      "sourceLine": 5819,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5819",
+        "ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "ಕಲಿಕೆಯ ನೆರವು ಹಣ",
+        "Scholarship / Stipend",
+        "Education",
+        "High",
+        "ಕಲಿ / ನೆರವು / ಹಣ",
+        "ಕಲಿಕೆಯ ನೆರವು ಹಣ (financial aid for learning) is native"
+      ]
+    },
+    {
+      "id": "intake-5820",
+      "sourceLine": 5820,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5820",
+        "ಹಸನಾಗುತ್ತದೆ",
+        "ಚೆನ್ನಾಗುತ್ತದೆ / ಸೊಗಸಾಗುತ್ತದೆ",
+        "Improves / Prospers",
+        "Everyday",
+        "High",
+        "ಚೆನ್ನ / ಸೊಗಸು",
+        "ಹಸನಾಗುತ್ತದೆ (from ಹಸನು, neat/good) is pure Dravidian!"
+      ]
+    },
+    {
+      "id": "intake-5821",
+      "sourceLine": 5821,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5821",
+        "ಕಣ್ಗಾವಲು",
+        "ಕಣ್ಣಿನ ಕಾವಲು / ಎಚ್ಚರದ ನೋಟ",
+        "Surveillance / Vigilance",
+        "Governance & News",
+        "High",
+        "ಕಣ್ಣು / ಕಾವಲು",
+        "ಕಣ್ಗಾವಲು (eye-watch) is already 100% pure Dravidian!"
+      ]
+    },
+    {
+      "id": "intake-5822",
+      "sourceLine": 5822,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5822",
+        "ದುರುಪಯೋಗ",
+        "ತಪ್ಪು ಬಳಕೆ / ಕೆಟ್ಟ ಬಳಕೆ",
+        "Misuse / Abuse",
+        "Everyday",
+        "High",
+        "ತಪ್ಪು / ಕೆಟ್ಟ / ಬಳಸು",
+        "ತಪ್ಪು ಬಳಕೆ (wrong use) uses core native roots"
+      ]
+    },
+    {
+      "id": "intake-5823",
+      "sourceLine": 5823,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5823",
+        "ಪ್ರಾದೇಶಿಕ",
+        "ನಾಡಿನ / ಸೀಮೆಯ / ಎಡೆಯ",
+        "Regional",
+        "Governance & News",
+        "High",
+        "ನಾಡು / ಸೀಮೆ / ಎಡೆ",
+        "ಸೀಮೆಯ or ನಾಡಿನ replaces ಪ್ರಾದೇಶಿಕ naturally"
+      ]
+    },
+    {
+      "id": "intake-5824",
+      "sourceLine": 5824,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5824",
+        "ನಾಗರಿಕತೆ",
+        "ನಡೆನುಡಿಯ ಬೆಳವಣಿಗೆ / ನಾಗರಿಕತೆ",
+        "Civilization",
+        "Culture & Heritage",
+        "High",
+        "ನಡೆ / ನುಡಿ / ಬೆಳೆ",
+        "ನಡೆನುಡಿಯ ಬೆಳವಣಿಗೆ (growth of refined conduct) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5825",
+      "sourceLine": 5825,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5825",
+        "ಸಾಮಾಜಿಕ ಒಗ್ಗಟ್ಟು",
+        "ಊರಿನ ಒಗ್ಗಟ್ಟು / ಜನರ ಒಗ್ಗಟ್ಟು",
+        "Social cohesion / unity",
+        "Governance & News",
+        "High",
+        "ಊರು / ಜನ / ಒಗ್ಗಟ್ಟು",
+        "ಒಗ್ಗಟ್ಟು (unity/solidarity) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5826",
+      "sourceLine": 5826,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5826",
+        "ಭೂತಕಾಲದ ಮೋಹ",
+        "ಹಿಂದಿನ ಕಾಲದ ಗೀಳು",
+        "Nostalgia / Obsession with past",
+        "Everyday",
+        "High",
+        "ಹಿಂದೆ / ಕಾಲ / ಗೀಳು",
+        "ಹಿಂದಿನ ಕಾಲದ ಗೀಳು (obsession with past times) is native"
+      ]
+    },
+    {
+      "id": "intake-5827",
+      "sourceLine": 5827,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5827",
+        "ಕಟ್ಟಕಡೆಯ",
+        "ತೀರಾ ಕೊನೆಯ / ಕಡೆಯ",
+        "Lastmost / Marginalized",
+        "Everyday",
+        "High",
+        "ಕಡೆ",
+        "ಕಟ್ಟಕಡೆಯ (very last, from ಕಡೆ) is pure Dravidian!"
+      ]
+    },
+    {
+      "id": "intake-5828",
+      "sourceLine": 5828,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5828",
+        "ವಿಕಸನ",
+        "ಬೆಳವಣಿಗೆ / ಅರಳುವಿಕೆ",
+        "Evolution / Blossoming",
+        "Everyday",
+        "High",
+        "ಬೆಳೆ / ಅರಳು",
+        "ಅರಳುವಿಕೆ (blossoming/unfolding) is vivid pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5829",
+      "sourceLine": 5829,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5829",
+        "ಆಪ್ತ ಸಮಾಲೋಚನೆ",
+        "ಹತ್ತಿರದ ಮಾತುಕತೆ / ಮನದ ನೆರವು",
+        "Counseling",
+        "Health & Medical",
+        "High",
+        "ಹತ್ತಿರ / ಮಾತು / ಮನ / ನೆರವು",
+        "ಮನದ ನೆರವು (support for the mind) uses core native roots"
+      ]
+    },
+    {
+      "id": "intake-5830",
+      "sourceLine": 5830,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5830",
+        "ಸುಪ್ತ ಪ್ರತಿಭೆ",
+        "ಅಡಗಿರುವ ಜಾಣ್ಮೆ / ಒಳಗಿರುವ ಕಲೆ",
+        "Latent talent",
+        "Education",
+        "High",
+        "ಅಡಗು / ಜಾಣ",
+        "ಅಡಗಿರುವ ಜಾಣ್ಮೆ (hidden talent/skill) uses pure native roots"
+      ]
+    },
+    {
+      "id": "intake-5831",
+      "sourceLine": 5831,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5831",
+        "ವ್ಯಾಪಕವಾಗಿ",
+        "ಹರಡುವಂತೆ / ಎಲ್ಲೆಡೆ",
+        "Widely / Extensively",
+        "Everyday",
+        "High",
+        "ಹರಡು / ಎಲ್ಲೆಡೆ",
+        "ಎಲ್ಲೆಡೆ (everywhere/widely) is pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5832",
+      "sourceLine": 5832,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5832",
+        "ಪರ್ಯಾಯ",
+        "ಬದಲಿ / ಇನ್ನೊಂದು ಬಗೆಯ",
+        "Alternative",
+        "Everyday",
+        "High",
+        "ಬದಲು / ಇನ್ನೊಂದು / ಬಗೆ",
+        "ಬದಲಿ (substitute/alternative) is everyday native Kannada"
+      ]
+    },
+    {
+      "id": "intake-5833",
+      "sourceLine": 5833,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5833",
+        "ವಿವಾದ ಪರಿಹಾರ",
+        "ಜಗಳ ಬಗೆಹರಿಸುವಿಕೆ / ತಕರಾರು ತೀರ್ಮಾನ",
+        "Dispute resolution",
+        "Governance & News",
+        "High",
+        "ಜಗಳ / ಬಗೆಹರಿ",
+        "ಜಗಳ ಬಗೆಹರಿಸುವಿಕೆ (settling disputes) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5834",
+      "sourceLine": 5834,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5834",
+        "ಪೂರಕ",
+        "ನೆರವಾಗುವ / ಹೊಂದಿಕೊಳ್ಳುವ",
+        "Supportive / Conducive",
+        "Everyday",
+        "High",
+        "ನೆರವು / ಹೊಂದು",
+        "ನೆರವಾಗುವ (helpful/supportive) is core Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5835",
+      "sourceLine": 5835,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5835",
+        "ಅನಾವರಣಗೊಳಿಸುತ್ತವೆ",
+        "ತೆರೆದಿಡುತ್ತವೆ / ಬಯಲು ಮಾಡುತ್ತವೆ",
+        "Unveil / Reveal",
+        "Everyday",
+        "High",
+        "ತೆರೆ / ಬಯಲು",
+        "ತೆರೆದಿಡುತ್ತವೆ (lay open/unveil) is vivid pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5836",
+      "sourceLine": 5836,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5836",
+        "ತಾತ್ವಿಕ ಚಿಂತನೆ",
+        "ಆಳವಾದ ಯೋಚನೆ / ತತ್ವದ ಯೋಚನೆ",
+        "Philosophical thought",
+        "Education",
+        "High",
+        "ಆಳ / ಯೋಚನೆ",
+        "ಆಳವಾದ ಯೋಚನೆ (deep reflection) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5837",
+      "sourceLine": 5837,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5837",
+        "ಭ್ರಷ್ಟಾಚಾರ ಮುಕ್ತ",
+        "ಲಂಚವಿಲ್ಲದ / ಕಳಂಕವಿಲ್ಲದ",
+        "Corruption-free",
+        "Governance & News",
+        "High",
+        "ಲಂಚ / ಕಳಂಕ",
+        "ಲಂಚವಿಲ್ಲದ (bribe-free) is direct and clear"
+      ]
+    },
+    {
+      "id": "intake-5838",
+      "sourceLine": 5838,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5838",
+        "ಸಂಯಮ",
+        "ಹಿಡಿತ / ತಾಳ್ಮೆ",
+        "Restraint / Moderation",
+        "Everyday",
+        "High",
+        "ಹಿಡಿ / ತಾಳು",
+        "ಹಿಡಿತ (control/restraint) and ತಾಳ್ಮೆ are pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5839",
+      "sourceLine": 5839,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5839",
+        "ಪೂರ್ಣತೆ",
+        "ತುಂಬುವಿಕೆ / ಪೂರ್ತಿತನ",
+        "Completeness / Fulfillment",
+        "Everyday",
+        "High",
+        "ತುಂಬು",
+        "ತುಂಬುವಿಕೆ (fullness/completion) uses native verb ತುಂಬು"
+      ]
+    },
+    {
+      "id": "intake-5840",
+      "sourceLine": 5840,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5840",
+        "ಆದೇಶ",
+        "ಅಪ್ಪಣೆ / ಕಟ್ಟಳೆ",
+        "Order / Command",
+        "Governance & News",
+        "High",
+        "ಅಪ್ಪಣೆ / ಕಟ್ಟಳೆ",
+        "ಅಪ್ಪಣೆ and ಕಟ್ಟಳೆ are classic native Kannada words"
+      ]
+    },
+    {
+      "id": "intake-5841",
+      "sourceLine": 5841,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5841",
+        "ಸಂಧಾನ",
+        "ಮಾತುಕತೆ / ಒಪ್ಪಂದ",
+        "Negotiation / Mediation",
+        "Governance & News",
+        "High",
+        "ಮಾತು / ಒಪ್ಪು",
+        "ಮಾತುಕತೆ (talks/negotiation) uses core native root ಮಾತು"
+      ]
+    },
+    {
+      "id": "intake-5842",
+      "sourceLine": 5842,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5842",
+        "ಚಾಲಕಶಕ್ತಿ",
+        "ಮುನ್ನಡೆಸುವ ಬಲ",
+        "Driving force",
+        "Everyday",
+        "High",
+        "ಮುಂದು / ನಡೆ / ಬಲ",
+        "ಮುನ್ನಡೆಸುವ ಬಲ (force that drives forward) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5843",
+      "sourceLine": 5843,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5843",
+        "ಸಮರ್ಪಕ",
+        "ಸರಿಯಾದ / ತಕ್ಕದಾದ",
+        "Adequate / Proper",
+        "Everyday",
+        "High",
+        "ಸರಿ / ತಕ್ಕ",
+        "ಸರಿಯಾದ and ತಕ್ಕದಾದ are pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5844",
+      "sourceLine": 5844,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5844",
+        "ಅವಿಭಾಜ್ಯ",
+        "ಬೇರ್ಪಡಿಸಲಾಗದ / ಒಂದೇ ಆದ",
+        "Integral / Inseparable",
+        "Everyday",
+        "High",
+        "ಬೇರೆ / ಒಂದು",
+        "ಬೇರ್ಪಡಿಸಲಾಗದ (that cannot be separated) uses native ಬೇರೆ"
+      ]
+    },
+    {
+      "id": "intake-5845",
+      "sourceLine": 5845,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5845",
+        "ಕ್ಷೇತ್ರ ಅಧ್ಯಯನ",
+        "ಹೊರಗಿನ ಹುಡುಕಾಟ / ನೆಲದ ಕಲಿಕೆ",
+        "Field study",
+        "Education",
+        "High",
+        "ಹೊರ / ನೆಲ / ಕಲಿ",
+        "ನೆಲದ ಕಲಿಕೆ (on-the-ground learning) uses native roots"
+      ]
+    },
+    {
+      "id": "intake-5846",
+      "sourceLine": 5846,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5846",
+        "ಅಭಿವ್ಯಕ್ತಿ",
+        "ಹೊರಹಾಕುವಿಕೆ / ಹೇಳಿಕೊಳ್ಳುವಿಕೆ",
+        "Expression",
+        "Everyday",
+        "High",
+        "ಹೊರ / ಹಾಕು / ಹೇಳು",
+        "ಹೇಳಿಕೊಳ್ಳುವಿಕೆ (expressing oneself) uses native verb ಹೇಳು"
+      ]
+    },
+    {
+      "id": "intake-5847",
+      "sourceLine": 5847,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5847",
+        "ಪುನರ್ನಿರ್ಮಾಣ",
+        "ಮತ್ತೆ ಕಟ್ಟುವಿಕೆ",
+        "Reconstruction / Rebuilding",
+        "Transport & Infra",
+        "High",
+        "ಮತ್ತೆ / ಕಟ್ಟು",
+        "ಮತ್ತೆ ಕಟ್ಟುವಿಕೆ (building again) is 100% pure Dravidian"
+      ]
+    },
+    {
+      "id": "intake-5848",
+      "sourceLine": 5848,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5848",
+        "ವಿಕೇಂದ್ರೀಕರಣ",
+        "ಅಧಿಕಾರ ಹಂಚುವಿಕೆ",
+        "Decentralization",
+        "Governance & News",
+        "Medium",
+        "ಹಂಚು",
+        "ಅಧಿಕಾರ ಹಂಚುವಿಕೆ (sharing/distributing authority) uses native ಹಂಚು"
+      ]
+    },
+    {
+      "id": "intake-5849",
+      "sourceLine": 5849,
+      "sourceFile": "Accha-Kannada-vocabulary-batch-2026-12-04-part-2",
+      "fields": [
+        "5849",
+        "ಮೂಲಸೌಕರ್ಯ",
+        "ಅಡಿಪಾಯದ ಅನುಕೂಲಗಳು / ಮೂಲ ಏರ್ಪಾಡು",
+        "Infrastructure",
+        "Transport & Infra",
+        "High",
+        "ಅಡಿ / ಏರ್ಪಾಡು",
+        "ಅಡಿಪಾಯದ ಏರ್ಪಾಡು (foundational setup) uses pure native roots"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "entryCount": 7680,
+  "entryCount": 7737,
   "entries": [
     {
       "word": "ಕ್ಷೀರ",
@@ -145,7 +145,8 @@
         "ಹೊತ್ತು (Nesara",
         "Hottu)",
         "ಸೂರ್ಯ",
-        "ಮೂಡುವಿಕೆ"
+        "ಮೂಡುವಿಕೆ",
+        "ನೇಸರು"
       ]
     },
     {
@@ -5103,7 +5104,8 @@
         "ನಿಲುವು",
         "ರೂಪು",
         "ಬಗೆ",
-        "ಆಕೃತಿ"
+        "ಆಕೃತಿ",
+        "ಮೈಕಟ್ಟು"
       ]
     },
     {
@@ -6243,7 +6245,8 @@
         "ಹುಡುಕುವಿಕೆ",
         "ತೊಳೆಯುವಿಕೆ",
         "ಶುದ್ಧಿ",
-        "ಹುಡುಕಾಟ"
+        "ಹುಡುಕಾಟ",
+        "ಅರಕೆ"
       ]
     },
     {
@@ -7795,7 +7798,9 @@
         "ಆಗದ",
         "ಕೈಗೂಡದ",
         "ಆಗದಿರುವುದು",
-        "ಕಷ್ಟವಾದದ್ದು"
+        "ಕಷ್ಟವಾದದ್ದು",
+        "ಆಗದಂತಹ",
+        "ಕಷ್ಟವಾದ"
       ]
     },
     {
@@ -8010,7 +8015,8 @@
       "meaning": "Ray of light",
       "alternatives": [
         "ಕದಿರು",
-        "ಬೆಳಕಿನ ಗೆರೆ"
+        "ಬೆಳಕಿನ ಗೆರೆ",
+        "ಬೆಳಕಿನ ಎಳೆ"
       ]
     },
     {
@@ -8482,7 +8488,8 @@
       "meaning": "Slow",
       "alternatives": [
         "ಮೆಲ್ಲಗೆ",
-        "ಸಾವಕಾಶ"
+        "ಸಾವಕಾಶ",
+        "ಮೆಲ್ಲನೆ"
       ]
     },
     {
@@ -8580,7 +8587,8 @@
       "meaning": "State / Condition",
       "alternatives": [
         "ನೆಲೆ",
-        "ಇರುವಿಕೆ"
+        "ಇರುವಿಕೆ",
+        "ನಿಲುವು"
       ]
     },
     {
@@ -8938,7 +8946,8 @@
         "ಕಣ್ಣಾರೆ ಕಂಡವರು",
         "ಸಾಕ್ಷಿ",
         "ಕಣ್ಣಾರೆ ಕಂಡದ್ದು",
-        "ರುಜುವಾತು"
+        "ರುಜುವಾತು",
+        "ಗುರುತು"
       ]
     },
     {
@@ -9175,7 +9184,8 @@
       "meaning": "Search",
       "alternatives": [
         "ಹುಡುಕಾಟ",
-        "ಶೋಧ"
+        "ಶೋಧ",
+        "ಶೋಧನೆ"
       ]
     },
     {
@@ -9340,7 +9350,9 @@
       "meaning": "Observance / Celebration",
       "alternatives": [
         "ನಡೆಸುವಿಕೆ",
-        "ಆಚರಣೆ"
+        "ಆಚರಣೆ",
+        "ನಡೆ",
+        "ರೂಢಿ"
       ]
     },
     {
@@ -10760,7 +10772,8 @@
       "meaning": "Temporary",
       "alternatives": [
         "ಹೊತ್ತಿನ",
-        "ಕೆಲಕಾಲದ"
+        "ಕೆಲಕಾಲದ",
+        "ಸ್ವಲ್ಪ ಕಾಲದ"
       ]
     },
     {
@@ -20563,7 +20576,8 @@
         "ಜೀವಿ",
         "ಮೃಗ",
         "ಪ್ರಾಣಿ",
-        "ಜೀವ"
+        "ಜೀವ",
+        "ಉಸಿರುಳ್ಳದ್ದು"
       ]
     },
     {
@@ -24489,9 +24503,10 @@
     },
     {
       "word": "ಬಾಹ್ಯ",
-      "meaning": "",
+      "meaning": "External / Outer",
       "alternatives": [
-        "ಹೊರಗಿನ"
+        "ಹೊರಗಿನ",
+        "ಹೊರಗೆ ಇರುವ"
       ]
     },
     {
@@ -25937,7 +25952,8 @@
       "alternatives": [
         "ಸನ್ನಿವೇಶ",
         "ಸ್ಥಿತಿ",
-        "ನಡಾವಳಿ"
+        "ನಡಾವಳಿ",
+        "ಇರುವ ಪರಿ"
       ]
     },
     {
@@ -32943,7 +32959,9 @@
       "alternatives": [
         "ಬೇರೆಯದೇ ಗುಣ",
         "ಹಿರಿಮೆ",
-        "ವೈಶಿಷ್ಟ್ಯ"
+        "ವೈಶಿಷ್ಟ್ಯ",
+        "ವಿಶಿಷ್ಟತೆ",
+        "ಬೇರೆತನ"
       ]
     },
     {
@@ -33169,7 +33187,8 @@
       "meaning": "Disintegration / decomposition",
       "alternatives": [
         "ಒಡೆಯುವಿಕೆ",
-        "ವಿಘಟನೆ"
+        "ವಿಘಟನೆ",
+        "ಮುರಿಯುವಿಕೆ"
       ]
     },
     {
@@ -38893,7 +38912,8 @@
       "meaning": "Fragrance / pleasant aroma",
       "alternatives": [
         "ಒಳ್ಳೆ ಕಂಪು",
-        "ಸುವಾಸನೆ"
+        "ಸುವಾಸನೆ",
+        "ಒಳ್ಳೆಯ ವಾಸನೆ"
       ]
     },
     {
@@ -50875,7 +50895,8 @@
       "meaning": "Confirms / strengthens",
       "alternatives": [
         "ಗಟ್ಟಿಗೊಳಿಸುತ್ತದೆ",
-        "ದೃಢಪಡಿಸುತ್ತದೆ"
+        "ದೃಢಪಡಿಸುತ್ತದೆ",
+        "ಖಚಿತಪಡಿಸುತ್ತದೆ"
       ]
     },
     {
@@ -58387,7 +58408,8 @@
       "word": "ರಸ್ತೆ",
       "meaning": "Security",
       "alternatives": [
-        "ರಸ್ತೆ ಸುರಕ್ಷತೆ"
+        "ರಸ್ತೆ ಸುರಕ್ಷತೆ",
+        "ದಾರಿ"
       ]
     },
     {
@@ -59165,7 +59187,8 @@
       "alternatives": [
         "ಅನುಮಾನ",
         "ಸಂದೇಹ",
-        "ಎರಡುಮನಸ್ಸು"
+        "ಎರಡುಮನಸ್ಸು",
+        "ಕಳವಳ"
       ]
     },
     {
@@ -62018,7 +62041,8 @@
       "meaning": "Landslide",
       "alternatives": [
         "ನೆಲ ಕುಸಿತ",
-        "ಗುಡ್ಡ ಕುಸಿತ"
+        "ಗುಡ್ಡ ಕುಸಿತ",
+        "ನೆಲಕುಸಿತ"
       ]
     },
     {
@@ -65303,6 +65327,442 @@
       "meaning": "Priority",
       "alternatives": [
         "ಮೊದಲ ಬೆಲೆ"
+      ]
+    },
+    {
+      "word": "ರಭಸ",
+      "meaning": "Force / rapidity",
+      "alternatives": [
+        "ಜೋರು"
+      ]
+    },
+    {
+      "word": "ಕರಾವಳಿ",
+      "meaning": "Coast",
+      "alternatives": [
+        "ಕಡಲತೀರ"
+      ]
+    },
+    {
+      "word": "ಭಾಸ",
+      "meaning": "Appear / seem",
+      "alternatives": [
+        "ಅನಿಸು"
+      ]
+    },
+    {
+      "word": "ತಾಪ",
+      "meaning": "Heat",
+      "alternatives": [
+        "ಬಿಸಿ"
+      ]
+    },
+    {
+      "word": "ವೇಳೆ",
+      "meaning": "Time",
+      "alternatives": [
+        "ಹೊತ್ತು"
+      ]
+    },
+    {
+      "word": "ಪಯಣ",
+      "meaning": "Journey",
+      "alternatives": [
+        "ನಡೆ"
+      ]
+    },
+    {
+      "word": "ಆಯಾಸ",
+      "meaning": "Fatigue",
+      "alternatives": [
+        "ಸುಸ್ತು"
+      ]
+    },
+    {
+      "word": "ಕರಾಳ",
+      "meaning": "Grim / dark",
+      "alternatives": [
+        "ಕರಿ"
+      ]
+    },
+    {
+      "word": "ಛಾಯೆ",
+      "meaning": "Shade / shadow",
+      "alternatives": [
+        "ನೆರಳು"
+      ]
+    },
+    {
+      "word": "ಆವರಿಸು",
+      "meaning": "Envelop",
+      "alternatives": [
+        "ಸುತ್ತು"
+      ]
+    },
+    {
+      "word": "ಜೀವಚೈತನ್ಯ",
+      "meaning": "Life-force",
+      "alternatives": [
+        "ಉಸಿರಿನ ಬಲ"
+      ]
+    },
+    {
+      "word": "ಅತಿ",
+      "meaning": "Excess",
+      "alternatives": [
+        "ಮಿಗಿಲು"
+      ]
+    },
+    {
+      "word": "ಸಂಭವಿಸು",
+      "meaning": "Occur",
+      "alternatives": [
+        "ನಡೆ"
+      ]
+    },
+    {
+      "word": "ಔಷಧೀಯ",
+      "meaning": "Medicinal",
+      "alternatives": [
+        "ಮದ್ದಿನ"
+      ]
+    },
+    {
+      "word": "ಗುಣಧರ್ಮ",
+      "meaning": "Properties / innate nature",
+      "alternatives": [
+        "ಹುಟ್ಟು ನಡೆ"
+      ]
+    },
+    {
+      "word": "ಸಮತೋಲನ",
+      "meaning": "Balance",
+      "alternatives": [
+        "ಸರಿನೆಲೆ"
+      ]
+    },
+    {
+      "word": "ಆವಾಸಸ್ಥಾನ",
+      "meaning": "Habitat",
+      "alternatives": [
+        "ಇರುವೆಡೆ"
+      ]
+    },
+    {
+      "word": "ಪರಮಾರ್ಥ",
+      "meaning": "Supreme goal / ultimate truth",
+      "alternatives": [
+        "ಕಡೆಯ ಗುರಿ",
+        "ನಿಜವಾದ ತಿರುಳು"
+      ]
+    },
+    {
+      "word": "ಸಾಧಕನು",
+      "meaning": "Seeker / Practitioner",
+      "alternatives": [
+        "ಸಾಧಿಸುವವನು",
+        "ತೊಡಗುವವನು"
+      ]
+    },
+    {
+      "word": "ಪ್ರಾಪಂಚಿಕ",
+      "meaning": "Worldly / Secular",
+      "alternatives": [
+        "ಈ ಲೋಕದ",
+        "ಇಹದ"
+      ]
+    },
+    {
+      "word": "ಪರಿತ್ಯಜಿಸಿ",
+      "meaning": "Renouncing / Giving up",
+      "alternatives": [
+        "ಬಿಟ್ಟು",
+        "ತೊರೆದು"
+      ]
+    },
+    {
+      "word": "ಆತ್ಮಸಾಕ್ಷಾತ್ಕಾರ",
+      "meaning": "Self-realization",
+      "alternatives": [
+        "ತನ್ನೊಳಗಿನ ಅರಿವು",
+        "ತನ್ನ ನಿಜದ ಕಾಣ್ಕೆ"
+      ]
+    },
+    {
+      "word": "ಕರ್ತವ್ಯನಿಷ್ಠೆ",
+      "meaning": "Sense of duty / devotion to duty",
+      "alternatives": [
+        "ಹೊಣೆಯ ನಿಷ್ಠೆ",
+        "ಕೆಲಸದ ಶ್ರದ್ಧೆ"
+      ]
+    },
+    {
+      "word": "ಸತ್ಯಸಂಧತೆ",
+      "meaning": "Truthfulness / Veracity",
+      "alternatives": [
+        "ದಿಟದ ನಿಲುವು",
+        "ನಿಜದ ನಡೆ"
+      ]
+    },
+    {
+      "word": "ನಿಷ್ಕಾಮ",
+      "meaning": "Selfless / Desires-free",
+      "alternatives": [
+        "ಫಲಾಪೇಕ್ಷೆಯಿಲ್ಲದ",
+        "ಪ್ರತಿಫಲ ಬಯಸದ"
+      ]
+    },
+    {
+      "word": "ಸೋಪಾನಗಳು",
+      "meaning": "Steps / Stages",
+      "alternatives": [
+        "ಮೆಟ್ಟಿಲುಗಳು",
+        "ಹಂತಗಳು"
+      ]
+    },
+    {
+      "word": "ಅಜ್ಞಾನಾಂಧಕಾರ",
+      "meaning": "Darkness of ignorance",
+      "alternatives": [
+        "ಅರಿಯದ ಕತ್ತಲು",
+        "ತಿಳಿಗೇಡಿತನದ ಇರುಳು"
+      ]
+    },
+    {
+      "word": "ಜ್ಯೋತಿ",
+      "meaning": "Light / Flame",
+      "alternatives": [
+        "ಬೆಳಕು",
+        "ದೀಪ"
+      ]
+    },
+    {
+      "word": "ಪ್ರಜ್ವಲಿಸುವುದು",
+      "meaning": "Shining / Blazing forth",
+      "alternatives": [
+        "ಬೆಳಗುವುದು",
+        "ಹೊಳೆಯುವುದು"
+      ]
+    },
+    {
+      "word": "ಪರಮೋದ್ದೇಶ",
+      "meaning": "Supreme objective",
+      "alternatives": [
+        "ಕಡೆಯ ಗುರಿ",
+        "ಹಿರಿದಾದ ಗುರಿ"
+      ]
+    },
+    {
+      "word": "ದರ್ಶನಶಾಸ್ತ್ರ",
+      "meaning": "Philosophy",
+      "alternatives": [
+        "ನೋಟದ ಅರಿವು",
+        "ತತ್ವದ ಅರಿವು"
+      ]
+    },
+    {
+      "word": "ಮನೋನಿಗ್ರಹ",
+      "meaning": "Mind control / restraint",
+      "alternatives": [
+        "ಮನದ ಹಿಡಿತ",
+        "ಮನವನ್ನು ಕಟ್ಟಿಹಾಕುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಇಂದ್ರಿಯಸಂಯಮ",
+      "meaning": "Sense restraint",
+      "alternatives": [
+        "ಕಣ್ಣು-ಕಿವಿ-ಮೈಯ ಹಿಡಿತ"
+      ]
+    },
+    {
+      "word": "ನಿರ್ಮಲ",
+      "meaning": "Pure / Spotless / Clear",
+      "alternatives": [
+        "ಚೊಕ್ಕ",
+        "ತಿಳಿ",
+        "ಕಲ್ಮಶವಿಲ್ಲದ"
+      ]
+    },
+    {
+      "word": "ಚಿತ್ತಸ್ಥಿತಿ",
+      "meaning": "State of mind",
+      "alternatives": [
+        "ಮನದ ನೆಲೆ",
+        "ಮನದ ಸ್ಥಿತಿ"
+      ]
+    },
+    {
+      "word": "ಸ್ವಾರ್ಥಪರತೆ",
+      "meaning": "Self-centeredness",
+      "alternatives": [
+        "ತನ್ನದೇ ಸ್ವಾರ್ಥ",
+        "ತನ್ನ ಒಳಿತಿನ ಆಸೆ"
+      ]
+    },
+    {
+      "word": "ಸ್ಥಿತಪ್ರಜ್ಞತೆ",
+      "meaning": "Equanimity / Steadfastness",
+      "alternatives": [
+        "ಎದೆಗುಂದದ ನೆಲೆ",
+        "ಸಮಚಿತ್ತದ ನೆಲೆ"
+      ]
+    },
+    {
+      "word": "ಮಹೋನ್ನತ",
+      "meaning": "Exalted / Lofty",
+      "alternatives": [
+        "ಹಿರಿದಾದ",
+        "ಅತಿ ಎತ್ತರದ"
+      ]
+    },
+    {
+      "word": "ಪರೋಪಕಾರ",
+      "meaning": "Altruism / Benevolence",
+      "alternatives": [
+        "ಇತರರಿಗೆ ನೆರವು",
+        "ಬೇರೆಯವರ ಒಳಿತು"
+      ]
+    },
+    {
+      "word": "ಸಹಾನುಭೂತಿ",
+      "meaning": "Empathy / Sympathy",
+      "alternatives": [
+        "ಕರುಣೆ",
+        "ಮರುಕ",
+        "ಒಳಮಿಡಿತ"
+      ]
+    },
+    {
+      "word": "ಶರಣಾಗತಿ",
+      "meaning": "Surrender / Devotion",
+      "alternatives": [
+        "ಒಪ್ಪಿಸಿಕೊಳ್ಳುವಿಕೆ",
+        "ಶರಣಾಗುವುದು"
+      ]
+    },
+    {
+      "word": "ವಿಶ್ವಬಂಧುತ್ವ",
+      "meaning": "Universal brotherhood",
+      "alternatives": [
+        "ಜಗತ್ತಿನ ಒಡಹುಟ್ಟಿದವರ ನಂಟು"
+      ]
+    },
+    {
+      "word": "ಅಂಕುರಿಸುತ್ತವೆ",
+      "meaning": "Sprout / Germinate",
+      "alternatives": [
+        "ಮೊಳೆಯುತ್ತವೆ",
+        "ಹುಟ್ಟುತ್ತವೆ"
+      ]
+    },
+    {
+      "word": "ಕಾಲಾತೀತ",
+      "meaning": "Timeless",
+      "alternatives": [
+        "ಕಾಲವನ್ನು ಮೀರಿದ",
+        "ಸದಾ ನಿಲ್ಲುವ"
+      ]
+    },
+    {
+      "word": "ಭ್ರಮೆ",
+      "meaning": "Illusion / Delusion",
+      "alternatives": [
+        "ಮಾಯೆ",
+        "ಹುಸಿ ಕಾಣ್ಕೆ"
+      ]
+    },
+    {
+      "word": "ವೈಚಾರಿಕ ಧೋರಣೆ",
+      "meaning": "Rational attitude",
+      "alternatives": [
+        "ಯೋಚಿಸಿ ನೋಡುವ ಬಗೆ"
+      ]
+    },
+    {
+      "word": "ಅಂಧಶ್ರದ್ಧೆ",
+      "meaning": "Blind faith / superstition",
+      "alternatives": [
+        "ಕುರುಡು ನಂಬಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಆತ್ಮವಿಮರ್ಶೆ",
+      "meaning": "Self-introspection",
+      "alternatives": [
+        "ತನ್ನನ್ನು ತಾನೇ ಒರೆಹಚ್ಚಿ ನೋಡುವುದು"
+      ]
+    },
+    {
+      "word": "ಸಂಕುಚಿತ",
+      "meaning": "Narrow / Restricted",
+      "alternatives": [
+        "ಇಕ್ಕಟ್ಟಾದ",
+        "ಕಿರಿದಾದ"
+      ]
+    },
+    {
+      "word": "ಪರಿವರ್ತಿಸುತ್ತದೆ",
+      "meaning": "Transforms / Converts",
+      "alternatives": [
+        "ಬದಲಾಯಿಸುತ್ತದೆ",
+        "ಮಾರ್ಪಡಿಸುತ್ತದೆ"
+      ]
+    },
+    {
+      "word": "ಏಕಾಗ್ರತೆ",
+      "meaning": "Concentration / Focus",
+      "alternatives": [
+        "ಒಂದೇ ಮನಸ್ಸು",
+        "ಗಮನದ ನೆಲೆ"
+      ]
+    },
+    {
+      "word": "ಅಧಃಪತನ",
+      "meaning": "Decline / Downfall",
+      "alternatives": [
+        "ಕೆಳಗಿಳಿಯುವಿಕೆ",
+        "ಕುಸಿತ"
+      ]
+    },
+    {
+      "word": "ದುರ್ಬಲಗೊಳಿಸಿ",
+      "meaning": "Weakening / Enfeebling",
+      "alternatives": [
+        "ಬಲ ಕುಗ್ಗಿಸಿ",
+        "ಸೊರಗಿಸಿ"
+      ]
+    },
+    {
+      "word": "ಅವ್ಯವಸ್ಥೆ",
+      "meaning": "Chaos / Disorder",
+      "alternatives": [
+        "ಏರುಪೇರು",
+        "ಗೊಂದಲ"
+      ]
+    },
+    {
+      "word": "ಸೈದ್ಧಾಂತಿಕ",
+      "meaning": "Theoretical / Doctrinal",
+      "alternatives": [
+        "ತತ್ವದ",
+        "ಬಗೆಯ"
+      ]
+    },
+    {
+      "word": "ಘೋಷಣೆಗಳು",
+      "meaning": "Declarations / Slogans",
+      "alternatives": [
+        "ಸಾರುವಿಕೆಗಳು",
+        "ಮಾತುಗಳು"
+      ]
+    },
+    {
+      "word": "ನಶ್ವರತೆ",
+      "meaning": "Transience / Mortality",
+      "alternatives": [
+        "ಅಳಿಯುವ ಗುಣ",
+        "ಮುಗಿಯುವ ಗುಣ"
       ]
     }
   ]

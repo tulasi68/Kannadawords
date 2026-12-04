@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "entryCount": 7737,
+  "entryCount": 7823,
   "entries": [
     {
       "word": "ಕ್ಷೀರ",
@@ -3165,7 +3165,8 @@
         "ಮಾತುಕತೆ",
         "ನುಡಿಗಟ್ಟು",
         "ಹರಟೆ",
-        "ಆಡುವ ಮಾತು"
+        "ಆಡುವ ಮಾತು",
+        "ಮಾತು"
       ]
     },
     {
@@ -3596,7 +3597,9 @@
       "alternatives": [
         "ಉತ್ತಮ",
         "ಮೇಲು",
-        "ಹಿರಿದು"
+        "ಹಿರಿದು",
+        "ಹಿರಿದಾದ",
+        "ಒಳ್ಳೆಯ"
       ]
     },
     {
@@ -7298,7 +7301,10 @@
       "alternatives": [
         "ಬೆಳಕು",
         "ಅಂದ",
-        "ವೈಭವ"
+        "ವೈಭವ",
+        "ಹಿರಿಮೆ",
+        "ಸೊಗಸು",
+        "ಸಡಗರ"
       ]
     },
     {
@@ -7327,7 +7333,8 @@
       "meaning": "Confluence / Meeting",
       "alternatives": [
         "ಕೂಡುವಿಕೆ",
-        "ಸೇರುವಿಕೆ"
+        "ಸೇರುವಿಕೆ",
+        "ಒಂದಾಗುವಿಕೆ"
       ]
     },
     {
@@ -9302,7 +9309,9 @@
       "meaning": "Behavior / Conduct",
       "alternatives": [
         "ನಡತೆ",
-        "ನಡವಳಿಕೆ"
+        "ನಡವಳಿಕೆ",
+        "ನಡೆ",
+        "ನಡೆವಳಿಕೆ"
       ]
     },
     {
@@ -9759,7 +9768,8 @@
       "meaning": "Evolution / Blossoming",
       "alternatives": [
         "ಅರಳುವಿಕೆ",
-        "ಬೆಳವಣಿಗೆ"
+        "ಬೆಳವಣಿಗೆ",
+        "ಏಳಿಗೆ"
       ]
     },
     {
@@ -10410,7 +10420,8 @@
       "meaning": "Negotiation / Truce",
       "alternatives": [
         "ಮಾತುಕತೆ",
-        "ರಾಜಿ"
+        "ರಾಜಿ",
+        "ಒಪ್ಪಂದ"
       ]
     },
     {
@@ -13568,7 +13579,8 @@
         "ಹಣ ತೊಡಗಿಸುವಿಕೆ",
         "ಹೂಡಿಕೆ",
         "ತೊಡಗಿಸುವಿಕೆ",
-        "ಹಣ ಹಾಕುವಿಕೆ"
+        "ಹಣ ಹಾಕುವಿಕೆ",
+        "ಬಂಡವಾಳ ಹಾಕುವಿಕೆ"
       ]
     },
     {
@@ -13984,7 +13996,9 @@
       "word": "ನಾಗರಿಕ ಪ್ರಜ್ಞೆ",
       "meaning": "Civic Sense",
       "alternatives": [
-        "ನಾಡವರ ಹೊಣೆಗಾರಿಕೆ"
+        "ನಾಡವರ ಹೊಣೆಗಾರಿಕೆ",
+        "ಊರಿನ ಅರಿವು",
+        "ನಾಡಿನ ಹೊಣೆ"
       ]
     },
     {
@@ -20094,7 +20108,8 @@
         "ಸೀಮೆಯ",
         "ಇಲ್ಲಿಯ",
         "ಸ್ಥಳೀಯ",
-        "ಆಯಾ ನೆಲದ"
+        "ಆಯಾ ನೆಲದ",
+        "ಎಡೆಯ"
       ]
     },
     {
@@ -20477,7 +20492,9 @@
       "alternatives": [
         "ಬಾಳಿಕೆ ಬರುವ",
         "ಗಟ್ಟಿಯಾಗಿ ನಿಲ್ಲುವ",
-        "ನಿಲ್ಲುವ"
+        "ನಿಲ್ಲುವ",
+        "ನಿಲ್ಲುವಂತಹ",
+        "ಗಟ್ಟಿಯಾದ"
       ]
     },
     {
@@ -24377,7 +24394,8 @@
       "alternatives": [
         "ಬೇರೆಯಾದ",
         "ಹಲವು ಬಗೆಯ",
-        "ಬೇರೆಬೇರೆ"
+        "ಬೇರೆಬೇರೆ",
+        "ಬಗೆಬಗೆಯ"
       ]
     },
     {
@@ -26776,7 +26794,8 @@
       "alternatives": [
         "ಅಳತೆಗೋಲು",
         "ಒರೆಗಲ್ಲು",
-        "ಕಟ್ಟಳೆ"
+        "ಕಟ್ಟಳೆ",
+        "ಮಟ್ಟ"
       ]
     },
     {
@@ -27208,7 +27227,10 @@
       "alternatives": [
         "ಕೂಡಿಟ್ಟ ಹಣ",
         "ಬೊಕ್ಕಸ",
-        "ಹಣದ ಚೀಲ"
+        "ಹಣದ ಚೀಲ",
+        "ಸಂಪತ್ತು",
+        "ಸೊತ್ತು",
+        "ಕೂಡಿಟ್ಟದ್ದು"
       ]
     },
     {
@@ -28019,7 +28041,9 @@
         "ಹೊರಹೊಮ್ಮುವಿಕೆ",
         "ತೋರ್ಪಡಿಕೆ",
         "ನುಡಿಗಟ್ಟು",
-        "ಭಾವನೆ ತೋರುವಿಕೆ"
+        "ಭಾವನೆ ತೋರುವಿಕೆ",
+        "ಹೊರಹಾಕುವಿಕೆ",
+        "ಹೇಳಿಕೊಳ್ಳುವಿಕೆ"
       ]
     },
     {
@@ -28855,7 +28879,8 @@
         "ಹಂಚಿಕೆ",
         "ಹರಡುವಿಕೆ",
         "ನಡುವಳಿಕೆಯ ಹಂಚಿಕೆ",
-        "ಅಧಿಕಾರ ಹಂಚಿಕೆ"
+        "ಅಧಿಕಾರ ಹಂಚಿಕೆ",
+        "ಅಧಿಕಾರ ಹಂಚುವಿಕೆ"
       ]
     },
     {
@@ -29080,7 +29105,9 @@
       "alternatives": [
         "ಹೊಸದನ್ನು ಹೆಣೆಯುವ",
         "ಕಲ್ಪನೆಯ",
-        "ಸೃಜನಶೀಲ"
+        "ಸೃಜನಶೀಲ",
+        "ಹೊಸತನ್ನು ಹುಟ್ಟಿಸುವ",
+        "ಕಟ್ಟುವ"
       ]
     },
     {
@@ -31222,7 +31249,9 @@
       "meaning": "Indivisible / prime",
       "alternatives": [
         "ಒಡೆಯದ",
-        "ಅವಿಭಾಜ್ಯ"
+        "ಅವಿಭಾಜ್ಯ",
+        "ಬೇರ್ಪಡಿಸಲಾಗದ",
+        "ಒಂದೇ ಆದ"
       ]
     },
     {
@@ -32503,7 +32532,8 @@
       "alternatives": [
         "ತನ್ನರಿವಿನ ಹಿರಿಮೆ",
         "ಆತ್ಮಗೌರವ",
-        "ಸ್ವಾಭಿಮಾನ"
+        "ಸ್ವಾಭಿಮಾನ",
+        "ತನ್ನತನದ ಹೆಮ್ಮೆ"
       ]
     },
     {
@@ -33052,7 +33082,8 @@
       "alternatives": [
         "ಒಲವು",
         "ರುಚಿ",
-        "ಅಭಿರುಚಿ"
+        "ಅಭಿರುಚಿ",
+        "ಬಯಕೆ"
       ]
     },
     {
@@ -36259,7 +36290,9 @@
       "meaning": "Widely / extensively",
       "alternatives": [
         "ಹರಡಿಕೊಂಡು",
-        "ವ್ಯಾಪಕವಾಗಿ"
+        "ವ್ಯಾಪಕವಾಗಿ",
+        "ಹರಡುವಂತೆ",
+        "ಎಲ್ಲೆಡೆ"
       ]
     },
     {
@@ -36308,7 +36341,9 @@
       "meaning": "Diversity / variety",
       "alternatives": [
         "ಹಲಬಗೆತನ",
-        "ವೈವಿಧ್ಯತೆ"
+        "ವೈವಿಧ್ಯತೆ",
+        "ಬಗೆಬಗೆ",
+        "ಹಲವು ಬಗೆ"
       ]
     },
     {
@@ -38178,7 +38213,8 @@
       "alternatives": [
         "ಬದಲಿ",
         "ಇನ್ನೊಂದು ದಾರಿ",
-        "ಪರ್ಯಾಯ"
+        "ಪರ್ಯಾಯ",
+        "ಇನ್ನೊಂದು ಬಗೆಯ"
       ]
     },
     {
@@ -39277,7 +39313,8 @@
       "meaning": "Constitutional",
       "alternatives": [
         "ಕಟ್ಟುಪಟ್ಟಿಯ",
-        "ಸಂವಿಧಾನಾತ್ಮಕ"
+        "ಸಂವಿಧಾನಾತ್ಮಕ",
+        "ನಾಡಿನ ಕಟ್ಟಳೆಯ"
       ]
     },
     {
@@ -41236,7 +41273,8 @@
       "alternatives": [
         "ಚೆಂದದರಿವು",
         "ಅಂದದರಿವು",
-        "ಸೌಂದರ್ಯಪ್ರಜ್ಞೆ"
+        "ಸೌಂದರ್ಯಪ್ರಜ್ಞೆ",
+        "ಚೆಲುವಿನ ಅರಿವು"
       ]
     },
     {
@@ -41615,7 +41653,8 @@
       "alternatives": [
         "ನಕಲು",
         "ಹಿಂದೆ ನಡೆಯುವಿಕೆ",
-        "ಅನುಕರಣೆ"
+        "ಅನುಕರಣೆ",
+        "ಹಿಂದೆ ಹೋಗುವುದು"
       ]
     },
     {
@@ -46723,7 +46762,9 @@
       "meaning": "Oral / verbal",
       "alternatives": [
         "ಮಾತಿನ",
-        "ಮೌಖಿಕ"
+        "ಮೌಖಿಕ",
+        "ಬಾಯಿಯ",
+        "ಬಾಯಿಮಾತಿನ"
       ]
     },
     {
@@ -52861,7 +52902,9 @@
         "ಸಭ್ಯ ಬದುಕು",
         "ಊರಿಗ",
         "ನಾಡವ",
-        "ಪಟ್ಟಣಿಗ"
+        "ಪಟ್ಟಣಿಗ",
+        "ನಡೆನುಡಿಯ ಬೆಳವಣಿಗೆ",
+        "ನಾಗರಿಕತೆ"
       ]
     },
     {
@@ -53984,7 +54027,8 @@
       "alternatives": [
         "ಹೊತ್ತಿನ ಅರಿವು",
         "ಎಚ್ಚರದ ಬುದ್ಧಿ",
-        "ಸಮಯದ ಎಚ್ಚರ"
+        "ಸಮಯದ ಎಚ್ಚರ",
+        "ಕಾಲದ ಅರಿವು"
       ]
     },
     {
@@ -58476,7 +58520,9 @@
       "alternatives": [
         "ಹೊರಗೆರೆ",
         "ನೀಲನಕ್ಷೆ",
-        "ಆಕಾರ"
+        "ಆಕಾರ",
+        "ಹಮ್ಮುಗೆಯ ಚಿತ್ರ",
+        "ಕಟ್ಟುವ ಬಗೆ"
       ]
     },
     {
@@ -58656,7 +58702,9 @@
       "alternatives": [
         "ಎದುರು",
         "ಅಡ್ಡಿ",
-        "ತಡೆ"
+        "ತಡೆ",
+        "ಎದುರಾಟಗಳು",
+        "ಎದುರು ನಿಲ್ಲುವಿಕೆ"
       ]
     },
     {
@@ -59868,7 +59916,9 @@
       "meaning": "Infrastructure",
       "alternatives": [
         "ಅಡಿಪಾಯದ ಸವಲತ್ತುಗಳು",
-        "ಬೇಕಾದ ಏರ್ಪಾಡು"
+        "ಬೇಕಾದ ಏರ್ಪಾಡು",
+        "ಅಡಿಪಾಯದ ಅನುಕೂಲಗಳು",
+        "ಮೂಲ ಏರ್ಪಾಡು"
       ]
     },
     {
@@ -62165,7 +62215,8 @@
       "meaning": "Voluntary / Self-motivated",
       "alternatives": [
         "ತನ್ನಿಚ್ಛೆಯ",
-        "ತಾನಾಗಿ ಮುಂದೆ ಬಂದ"
+        "ತಾನಾಗಿ ಮುಂದೆ ಬಂದ",
+        "ತಾನಾಗಿಯೇ ಮುಂದಾದ"
       ]
     },
     {
@@ -64337,7 +64388,9 @@
       "meaning": "Surveillance / Watch",
       "alternatives": [
         "ಕಣ್ಣಿಡುವಿಕೆ",
-        "ಕಾವಲು"
+        "ಕಾವಲು",
+        "ಕಣ್ಣಿನ ಕಾವಲು",
+        "ಎಚ್ಚರದ ನೋಟ"
       ]
     },
     {
@@ -65074,7 +65127,8 @@
       "word": "ವಿಕಸನ",
       "meaning": "Development",
       "alternatives": [
-        "ಬೆಳವಣಿಗೆ"
+        "ಬೆಳವಣಿಗೆ",
+        "ಅರಳುವಿಕೆ"
       ]
     },
     {
@@ -65165,7 +65219,9 @@
       "word": "ಪೂರಕ",
       "meaning": "Supportive",
       "alternatives": [
-        "ನೆರವಿನ"
+        "ನೆರವಿನ",
+        "ನೆರವಾಗುವ",
+        "ಹೊಂದಿಕೊಳ್ಳುವ"
       ]
     },
     {
@@ -65763,6 +65819,688 @@
       "alternatives": [
         "ಅಳಿಯುವ ಗುಣ",
         "ಮುಗಿಯುವ ಗುಣ"
+      ]
+    },
+    {
+      "word": "ಉದ್ದೀಪಿಸುತ್ತದೆ",
+      "meaning": "Kindles / Stirring up",
+      "alternatives": [
+        "ಹೊತ್ತಿಸುತ್ತದೆ",
+        "ಎಬ್ಬಿಸುತ್ತದೆ"
+      ]
+    },
+    {
+      "word": "ವಿವೇಚನಾಶೂನ್ಯ",
+      "meaning": "Indiscreet / Thoughtless",
+      "alternatives": [
+        "ತಿಳುವಳಿಕೆಯಿಲ್ಲದ",
+        "ಯೋಚಿಸದ"
+      ]
+    },
+    {
+      "word": "ಆವೇಶ",
+      "meaning": "Fervor / Passion / Wrath",
+      "alternatives": [
+        "ಉದ್ರೇಕ",
+        "ರೋಷ"
+      ]
+    },
+    {
+      "word": "ದುರಂತಗಳು",
+      "meaning": "Tragedies / Calamities",
+      "alternatives": [
+        "ಕೆಡುಕುಗಳು",
+        "ಕೇಡುಗಳು"
+      ]
+    },
+    {
+      "word": "ನಿರ್ಣಯಗಳು",
+      "meaning": "Decisions / Resolutions",
+      "alternatives": [
+        "ತೀರ್ಮಾನಗಳು",
+        "ನಿರ್ಧಾರಗಳು"
+      ]
+    },
+    {
+      "word": "ಆತ್ಮಗೌರವ",
+      "meaning": "Self-respect",
+      "alternatives": [
+        "ತನ್ನ ಮನ್ನಣೆ",
+        "ತನ್ನ ಘನತೆ"
+      ]
+    },
+    {
+      "word": "ಗಹನವಾದ",
+      "meaning": "Profound / Abstruse",
+      "alternatives": [
+        "ಆಳವಾದ",
+        "ಕಠಿಣವಾದ"
+      ]
+    },
+    {
+      "word": "ಸತ್ಯಾನ್ವೇಷಣೆ",
+      "meaning": "Quest for truth",
+      "alternatives": [
+        "ದಿಟದ ಹುಡುಕಾಟ",
+        "ನಿಜದ ಶೋಧನೆ"
+      ]
+    },
+    {
+      "word": "ಪರಿಶುದ್ಧತೆ",
+      "meaning": "Purity / Spotlessness",
+      "alternatives": [
+        "ಚೊಕ್ಕತನ",
+        "ತಿಳಿತನ"
+      ]
+    },
+    {
+      "word": "ಪ್ರತಿಫಲಿಸುತ್ತದೆ",
+      "meaning": "Reflects / Mirrors",
+      "alternatives": [
+        "ತೋರಿಸುತ್ತದೆ",
+        "ಮರಳಿ ಕಾಣುತ್ತದೆ"
+      ]
+    },
+    {
+      "word": "ಸದ್ವಿಚಾರಗಳು",
+      "meaning": "Noble thoughts",
+      "alternatives": [
+        "ಒಳ್ಳೆಯ ಯೋಚನೆಗಳು",
+        "ಒಳಿತಿನ ಮಾತು"
+      ]
+    },
+    {
+      "word": "ಪುನರ್ವಿಮರ್ಶಿಸಬೇಕು",
+      "meaning": "Must re-examine / review",
+      "alternatives": [
+        "ಮತ್ತೆ ಒರೆಹಚ್ಚಿ ನೋಡಬೇಕು"
+      ]
+    },
+    {
+      "word": "ಪ್ರತಿಷ್ಠೆ",
+      "meaning": "Prestige / Status",
+      "alternatives": [
+        "ಹೆಸರು",
+        "ಹಿರಿಮೆ",
+        "ಗೌರವ"
+      ]
+    },
+    {
+      "word": "ಪರಿಪಕ್ವತೆ",
+      "meaning": "Maturity / Ripeness",
+      "alternatives": [
+        "ಹದ",
+        "ಬೆಳವಣಿಗೆ",
+        "ಪಕ್ವತೆ"
+      ]
+    },
+    {
+      "word": "ಅಚಲವಾದ",
+      "meaning": "Unshakeable / Steadfast",
+      "alternatives": [
+        "ಅಲ್ಲಾಡದ",
+        "ಗಟ್ಟಿಯಾದ"
+      ]
+    },
+    {
+      "word": "ವಿಶ್ವಾಸಾರ್ಹತೆ",
+      "meaning": "Reliability / Credibility",
+      "alternatives": [
+        "ನಂಬಿಕೆಯ ತನ",
+        "ನಂಬತಕ್ಕದ್ದು"
+      ]
+    },
+    {
+      "word": "ಭೋಗಲಾಲಸೆ",
+      "meaning": "Craving for indulgence",
+      "alternatives": [
+        "ಸುಖದ ಆಸೆ",
+        "ಬಯಕೆಯ ಗೀಳು"
+      ]
+    },
+    {
+      "word": "ಮಾನವಕುಲ",
+      "meaning": "Humankind / Humanity",
+      "alternatives": [
+        "ಮನುಷ್ಯ ಬಳಗ",
+        "ಮನುಷ್ಯ ಜಾತಿ"
+      ]
+    },
+    {
+      "word": "ಮಾರಕ",
+      "meaning": "Fatal / Lethal / Harmful",
+      "alternatives": [
+        "ಸಾವಿಗೆ ಕಾರಣವಾಗುವ",
+        "ಕೆಟ್ಟ"
+      ]
+    },
+    {
+      "word": "ಆತ್ಮಸಂಯಮ",
+      "meaning": "Self-restraint",
+      "alternatives": [
+        "ತನ್ನ ಮೇಲಿನ ಹಿಡಿತ"
+      ]
+    },
+    {
+      "word": "ಉದಾರತೆ",
+      "meaning": "Generosity",
+      "alternatives": [
+        "ದೊಡ್ಡ ಮನಸ್ಸು",
+        "ಕೊಡುವ ಗುಣ"
+      ]
+    },
+    {
+      "word": "ಸೌಹಾರ್ದಯುತವಾಗಿ",
+      "meaning": "Harmoniously / Cordially",
+      "alternatives": [
+        "ಒಲವಿನಿಂದ",
+        "ನೆಮ್ಮದಿಯಿಂದ"
+      ]
+    },
+    {
+      "word": "ವಾಸ್ತವಿಕತೆ",
+      "meaning": "Reality / Realism",
+      "alternatives": [
+        "ನಿಜಸ್ಥಿತಿ",
+        "ಇರುವ ಸತ್ಯ"
+      ]
+    },
+    {
+      "word": "ನಿರಾಕರಿಸಿ",
+      "meaning": "Rejecting / Denying",
+      "alternatives": [
+        "ತಳ್ಳಿಹಾಕಿ",
+        "ಬೇಡವೆಂದು"
+      ]
+    },
+    {
+      "word": "ವಿಹರಿಸುವುದು",
+      "meaning": "Roaming / Wandering",
+      "alternatives": [
+        "ಸುತ್ತಾಡುವುದು",
+        "ಓಡಾಡುವುದು"
+      ]
+    },
+    {
+      "word": "ನಿರಾಶೆ",
+      "meaning": "Disappointment / Despair",
+      "alternatives": [
+        "ಹತಾಶೆ",
+        "ಆಸೆ ಮುರಿಯುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಸ್ವಹಿತ",
+      "meaning": "Self-interest",
+      "alternatives": [
+        "ತನ್ನ ಒಳಿತು",
+        "ಸ್ವಂತ ಹಿತ"
+      ]
+    },
+    {
+      "word": "ತ್ಯಾಗಮಯ",
+      "meaning": "Sacrificial / Selfless",
+      "alternatives": [
+        "ಬಿಟ್ಟುಕೊಡುವ",
+        "ಸಲ್ಲಿಸುವ"
+      ]
+    },
+    {
+      "word": "ಸ್ಮರಣೀಯ",
+      "meaning": "Memorable",
+      "alternatives": [
+        "ನೆನಪಿಡುವಂತಹ",
+        "ಮರೆಯಲಾಗದ"
+      ]
+    },
+    {
+      "word": "ವಿಚ್ಛೇದ",
+      "meaning": "Severance / Separation",
+      "alternatives": [
+        "ಕಡಿದುಹಾಕುವಿಕೆ",
+        "ಬೇರ್ಪಡುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ವಿಶ್ವದೃಷ್ಟಿ",
+      "meaning": "Worldview",
+      "alternatives": [
+        "ಜಗತ್ತಿನ ನೋಟ"
+      ]
+    },
+    {
+      "word": "ನಿರ್ಭಯ",
+      "meaning": "Fearless",
+      "alternatives": [
+        "ಅಂಜಿಕೆಯಿಲ್ಲದ",
+        "ಹೆದರಿಕೆಯಿಲ್ಲದ"
+      ]
+    },
+    {
+      "word": "ಆತ್ಮಜ್ಞಾನ",
+      "meaning": "Self-knowledge",
+      "alternatives": [
+        "ತನ್ನ ಬಗೆಗಿನ ಅರಿವು"
+      ]
+    },
+    {
+      "word": "ದೌರ್ಬಲ್ಯಗಳು",
+      "meaning": "Weaknesses / Frailties",
+      "alternatives": [
+        "ಕಡಿಮೆ ಬಲಗಳು",
+        "ತೊಡಕುಗಳು"
+      ]
+    },
+    {
+      "word": "ಮನರಂಜನೆ",
+      "meaning": "Entertainment / Recreation",
+      "alternatives": [
+        "ಮನತಣಿಸುವಿಕೆ",
+        "ಆಟ-ಹಾಡು"
+      ]
+    },
+    {
+      "word": "ರೂಪಕಗಳು",
+      "meaning": "Metaphors / Imagery",
+      "alternatives": [
+        "ಹೋಲಿಕೆಗಳು",
+        "ಚಿತ್ರಣಗಳು"
+      ]
+    },
+    {
+      "word": "ವಿಚಾರಗರ್ಭಿತ",
+      "meaning": "Thought-provoking / Dense",
+      "alternatives": [
+        "ಯೋಚನೆ ತುಂಬಿದ",
+        "ತಿರುಳಿನ"
+      ]
+    },
+    {
+      "word": "ಅಸಾಧಾರಣ",
+      "meaning": "Extraordinary",
+      "alternatives": [
+        "ಬೇರೆಯದೇ ಆದ",
+        "ಅಪರೂಪದ"
+      ]
+    },
+    {
+      "word": "ಪೌರಾಣಿಕ",
+      "meaning": "Mythological",
+      "alternatives": [
+        "ಹಳೆಯ ಕಥೆಗಳ",
+        "ಪುರಾಣದ"
+      ]
+    },
+    {
+      "word": "ಅರ್ಥೈಸುವುದು",
+      "meaning": "Interpreting / Giving meaning",
+      "alternatives": [
+        "ತಿರುಳು ಹೇಳುವುದು",
+        "ಅರ್ಥ ಮಾಡುವುದು"
+      ]
+    },
+    {
+      "word": "ಆಯಾಮ",
+      "meaning": "Dimension / Aspect",
+      "alternatives": [
+        "ಅಳತೆ",
+        "ಮುಖ",
+        "ನೆಲೆ"
+      ]
+    },
+    {
+      "word": "ರಂಗವಿನ್ಯಾಸ",
+      "meaning": "Stage design / set layout",
+      "alternatives": [
+        "ಆಟದ ರಂಗದ ಏರ್ಪಾಡು"
+      ]
+    },
+    {
+      "word": "ಮಂತ್ರಮುಗ್ಧ",
+      "meaning": "Spellbound / Enchanted",
+      "alternatives": [
+        "ಮರುಳಾದ",
+        "ಮೋಡಿಯಾದ"
+      ]
+    },
+    {
+      "word": "ಬೌದ್ಧಿಕ",
+      "meaning": "Intellectual",
+      "alternatives": [
+        "ಅರಿವಿನ",
+        "ಯೋಚನೆಯ"
+      ]
+    },
+    {
+      "word": "ಪೂರ್ವಾಗ್ರಹ",
+      "meaning": "Prejudice / Preconception",
+      "alternatives": [
+        "ಮೊದಲೇ ಕಟ್ಟಿದ ತೀರ್ಪು"
+      ]
+    },
+    {
+      "word": "ನಿಷ್ಪಕ್ಷಪಾತವಾಗಿ",
+      "meaning": "Impartially / Fairly",
+      "alternatives": [
+        "ಯಾರ ಪರವೂ ಇಲ್ಲದೆ",
+        "ನೇರವಾಗಿ"
+      ]
+    },
+    {
+      "word": "ತಂತ್ರಕೌಶಲ್ಯ",
+      "meaning": "Technical skill / craft",
+      "alternatives": [
+        "ಕೈಚಳಕದ ಜಾಣ್ಮೆ"
+      ]
+    },
+    {
+      "word": "ಭಾವತರಂಗಗಳು",
+      "meaning": "Waves of emotion",
+      "alternatives": [
+        "ಮನದ ಅಲೆಗಳು",
+        "ಭಾವದ ಅಲೆಗಳು"
+      ]
+    },
+    {
+      "word": "ಪುನರುಜ್ಜೀವನ",
+      "meaning": "Revival / Resurgence",
+      "alternatives": [
+        "ಮತ್ತೆ ಹುಟ್ಟಿಸುವಿಕೆ",
+        "ಎಬ್ಬಿಸುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಸಂಕೀರ್ಣತೆಗಳು",
+      "meaning": "Complexities",
+      "alternatives": [
+        "ತೊಡಕುಗಳು",
+        "ಸಿಕ್ಕುಗಳು"
+      ]
+    },
+    {
+      "word": "ಸ್ವಂತಿಕೆ",
+      "meaning": "Originality / Own identity",
+      "alternatives": [
+        "ತನ್ನತನ",
+        "ಸ್ವಂತತನ"
+      ]
+    },
+    {
+      "word": "ಉತ್ತರದಾಯಿತ್ವ",
+      "meaning": "Accountability",
+      "alternatives": [
+        "ಹೊಣೆಗಾರಿಕೆ",
+        "ಉತ್ತರ ಕೊಡುವ ಹೊಣೆ"
+      ]
+    },
+    {
+      "word": "ನ್ಯಾಯದಾನ",
+      "meaning": "Dispensation of justice",
+      "alternatives": [
+        "ತೀರ್ಪು ನೀಡುವಿಕೆ",
+        "ನ್ಯಾಯ ನೀಡಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಸ್ವಾಯತ್ತ",
+      "meaning": "Autonomous",
+      "alternatives": [
+        "ತನ್ನದೇ ಆಳ್ವಿಕೆಯ",
+        "ಸ್ವತಂತ್ರ"
+      ]
+    },
+    {
+      "word": "ತಳಮಟ್ಟ",
+      "meaning": "Grassroots / Ground level",
+      "alternatives": [
+        "ಕೆಳಮಟ್ಟ",
+        "ನೆಲಮಟ್ಟ"
+      ]
+    },
+    {
+      "word": "ಪರಂಪರೆಯ ಸತ್ವ",
+      "meaning": "Essence of heritage",
+      "alternatives": [
+        "ಬಳುವಳಿಯ ತಿರುಳು"
+      ]
+    },
+    {
+      "word": "ದಿಟ್ಟವಾಗಿ",
+      "meaning": "Boldly / Courageously",
+      "alternatives": [
+        "ಎದೆಗಾರಿಕೆಯಿಂದ",
+        "ಅಂಜದೆ"
+      ]
+    },
+    {
+      "word": "ಪ್ರಜಾಸತ್ತೆ",
+      "meaning": "Democracy",
+      "alternatives": [
+        "ಜನರ ಆಳ್ವಿಕೆ",
+        "ಪ್ರಜಾಪ್ರಭುತ್ವ"
+      ]
+    },
+    {
+      "word": "ಜೀವಾಳ",
+      "meaning": "Lifeblood / Core essence",
+      "alternatives": [
+        "ಉಸಿರು",
+        "ತಿರುಳು",
+        "ಮೂಲ"
+      ]
+    },
+    {
+      "word": "ಭಾಷಿಕ",
+      "meaning": "Linguistic / Language-related",
+      "alternatives": [
+        "ನುಡಿಯ",
+        "ಮಾತಿಗೆ ಸಂಬಂಧಿಸಿದ"
+      ]
+    },
+    {
+      "word": "ಬೌದ್ಧಿಕ ಏಳಿಗೆ",
+      "meaning": "Intellectual upliftment / growth",
+      "alternatives": [
+        "ಅರಿವಿನ ಬೆಳವಣಿಗೆ"
+      ]
+    },
+    {
+      "word": "ಸಾಮಾಜಿಕ ಬಂಡವಾಳ",
+      "meaning": "Social capital",
+      "alternatives": [
+        "ಊರಿನ ಒಗ್ಗಟ್ಟು",
+        "ಜನರ ನಂಟು"
+      ]
+    },
+    {
+      "word": "ಜನಸ್ನೇಹಿ",
+      "meaning": "People-friendly",
+      "alternatives": [
+        "ಜನರಿಗೆ ಹತ್ತಿರದ",
+        "ಜನಪರ"
+      ]
+    },
+    {
+      "word": "ಕಳಕಳಿ",
+      "meaning": "Concern / Empathy",
+      "alternatives": [
+        "ಕಾಳಜಿ",
+        "ಮರುಕ",
+        "ಒಳಮಿಡಿತ"
+      ]
+    },
+    {
+      "word": "ಜೀವಂತಿಕೆ",
+      "meaning": "Livelines / Vitality",
+      "alternatives": [
+        "ಉಸಿರು",
+        "ಚುರುಕುತನ"
+      ]
+    },
+    {
+      "word": "ಅಪಘಾತಗಳು",
+      "meaning": "Accidents",
+      "alternatives": [
+        "ದುರಂತಗಳು",
+        "ಅನಾಹುತಗಳು"
+      ]
+    },
+    {
+      "word": "ಪೌಷ್ಟಿಕತೆ",
+      "meaning": "Nutrition / Nourishment",
+      "alternatives": [
+        "ಸತ್ವ",
+        "ಮೈಗೆ ಬಲ ನೀಡುವ ಗುಣ"
+      ]
+    },
+    {
+      "word": "ಅಂತರ್ಜಲ",
+      "meaning": "Groundwater",
+      "alternatives": [
+        "ನೆಲದೊಳಗಿನ ನೀರು",
+        "ಒಳನೀರು"
+      ]
+    },
+    {
+      "word": "ಸರಕು-ಸೇವೆಗಳು",
+      "meaning": "Goods and services",
+      "alternatives": [
+        "ಸಾಮಾನು-ಕೆಲಸಗಳು",
+        "ಸರಕುಗಳು"
+      ]
+    },
+    {
+      "word": "ಸೌಹಾರ್ದತೆ",
+      "meaning": "Cordiality / Amity",
+      "alternatives": [
+        "ಒಲವು",
+        "ಹೊಂದಾಣಿಕೆ",
+        "ನೆಮ್ಮದಿ"
+      ]
+    },
+    {
+      "word": "ಪೋಷಿಸುತ್ತವೆ",
+      "meaning": "Nurture / Foster",
+      "alternatives": [
+        "ಬೆಳೆಸುತ್ತವೆ",
+        "ಸಲಹುತ್ತವೆ"
+      ]
+    },
+    {
+      "word": "ಹಸನಾಗುತ್ತದೆ",
+      "meaning": "Improves / Prospers",
+      "alternatives": [
+        "ಚೆನ್ನಾಗುತ್ತದೆ",
+        "ಸೊಗಸಾಗುತ್ತದೆ"
+      ]
+    },
+    {
+      "word": "ಸಾಮಾಜಿಕ ಒಗ್ಗಟ್ಟು",
+      "meaning": "Social cohesion / unity",
+      "alternatives": [
+        "ಊರಿನ ಒಗ್ಗಟ್ಟು",
+        "ಜನರ ಒಗ್ಗಟ್ಟು"
+      ]
+    },
+    {
+      "word": "ಭೂತಕಾಲದ ಮೋಹ",
+      "meaning": "Nostalgia / Obsession with past",
+      "alternatives": [
+        "ಹಿಂದಿನ ಕಾಲದ ಗೀಳು"
+      ]
+    },
+    {
+      "word": "ಕಟ್ಟಕಡೆಯ",
+      "meaning": "Lastmost / Marginalized",
+      "alternatives": [
+        "ತೀರಾ ಕೊನೆಯ",
+        "ಕಡೆಯ"
+      ]
+    },
+    {
+      "word": "ಆಪ್ತ ಸಮಾಲೋಚನೆ",
+      "meaning": "Counseling",
+      "alternatives": [
+        "ಹತ್ತಿರದ ಮಾತುಕತೆ",
+        "ಮನದ ನೆರವು"
+      ]
+    },
+    {
+      "word": "ಸುಪ್ತ ಪ್ರತಿಭೆ",
+      "meaning": "Latent talent",
+      "alternatives": [
+        "ಅಡಗಿರುವ ಜಾಣ್ಮೆ",
+        "ಒಳಗಿರುವ ಕಲೆ"
+      ]
+    },
+    {
+      "word": "ವಿವಾದ ಪರಿಹಾರ",
+      "meaning": "Dispute resolution",
+      "alternatives": [
+        "ಜಗಳ ಬಗೆಹರಿಸುವಿಕೆ",
+        "ತಕರಾರು ತೀರ್ಮಾನ"
+      ]
+    },
+    {
+      "word": "ಅನಾವರಣಗೊಳಿಸುತ್ತವೆ",
+      "meaning": "Unveil / Reveal",
+      "alternatives": [
+        "ತೆರೆದಿಡುತ್ತವೆ",
+        "ಬಯಲು ಮಾಡುತ್ತವೆ"
+      ]
+    },
+    {
+      "word": "ತಾತ್ವಿಕ ಚಿಂತನೆ",
+      "meaning": "Philosophical thought",
+      "alternatives": [
+        "ಆಳವಾದ ಯೋಚನೆ",
+        "ತತ್ವದ ಯೋಚನೆ"
+      ]
+    },
+    {
+      "word": "ಸಂಯಮ",
+      "meaning": "Restraint / Moderation",
+      "alternatives": [
+        "ಹಿಡಿತ",
+        "ತಾಳ್ಮೆ"
+      ]
+    },
+    {
+      "word": "ಪೂರ್ಣತೆ",
+      "meaning": "Completeness / Fulfillment",
+      "alternatives": [
+        "ತುಂಬುವಿಕೆ",
+        "ಪೂರ್ತಿತನ"
+      ]
+    },
+    {
+      "word": "ಚಾಲಕಶಕ್ತಿ",
+      "meaning": "Driving force",
+      "alternatives": [
+        "ಮುನ್ನಡೆಸುವ ಬಲ"
+      ]
+    },
+    {
+      "word": "ಸಮರ್ಪಕ",
+      "meaning": "Adequate / Proper",
+      "alternatives": [
+        "ಸರಿಯಾದ",
+        "ತಕ್ಕದಾದ"
+      ]
+    },
+    {
+      "word": "ಕ್ಷೇತ್ರ ಅಧ್ಯಯನ",
+      "meaning": "Field study",
+      "alternatives": [
+        "ಹೊರಗಿನ ಹುಡುಕಾಟ",
+        "ನೆಲದ ಕಲಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಪುನರ್ನಿರ್ಮಾಣ",
+      "meaning": "Reconstruction / Rebuilding",
+      "alternatives": [
+        "ಮತ್ತೆ ಕಟ್ಟುವಿಕೆ"
       ]
     }
   ]

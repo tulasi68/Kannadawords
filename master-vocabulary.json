@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "entryCount": 7823,
+  "entryCount": 7896,
   "entries": [
     {
       "word": "ಕ್ಷೀರ",
@@ -8440,7 +8440,8 @@
         "ಸೊಬಗು",
         "ಸೊಬಗು (Cheluvu",
         "Anda",
-        "Sobagu)"
+        "Sobagu)",
+        "ಸೊಗಸು"
       ]
     },
     {
@@ -13592,7 +13593,8 @@
         "ಕೆಲಸದ ದಾರಿ",
         "ದುಡಿಮೆ ಅವಕಾಶ",
         "ಕೆಲಸದ ಎಡೆ",
-        "ದುಡಿಮೆಯ ಅವಕಾಶ"
+        "ದುಡಿಮೆಯ ಅವಕಾಶ",
+        "ಕೆಲಸದ ಹಾದಿ"
       ]
     },
     {
@@ -53237,7 +53239,8 @@
         "ಕೂಡಿ ಬಾಳುವಿಕೆ",
         "ಜೊತೆಬದುಕು",
         "ಒಟ್ಟಾಗಿ ಬಾಳುವುದು",
-        "ಜೊತೆಯ ಬಾಳು"
+        "ಜೊತೆಯ ಬಾಳು",
+        "ಒಟ್ಟಿಗೆ ಬಾಳುವುದು"
       ]
     },
     {
@@ -59868,7 +59871,8 @@
       "meaning": "Self-reliance",
       "alternatives": [
         "ತನ್ನತನ",
-        "ಸ್ವಂತ ಬಲ"
+        "ಸ್ವಂತ ಬಲ",
+        "ತನ್ನ ಕಾಲ ಮೇಲೆ ನಿಲ್ಲುವಿಕೆ"
       ]
     },
     {
@@ -60009,7 +60013,8 @@
       "meaning": "Scientific temper",
       "alternatives": [
         "ಅರಿವಿನ ನೋಟ",
-        "ತಿಳಿವಿನ ಬಗೆ"
+        "ತಿಳಿವಿನ ಬಗೆ",
+        "ವಿಚಾರಿಸುವ ಮನಸ್ಸು"
       ]
     },
     {
@@ -61830,7 +61835,8 @@
       "meaning": "Comprehensive development",
       "alternatives": [
         "ಎಲ್ಲಾ ಬಗೆಯ ಏಳಿಗೆ",
-        "ಪೂರ್ಣ ಏಳಿಗೆ"
+        "ಪೂರ್ಣ ಏಳಿಗೆ",
+        "ಎಲ್ಲರನ್ನೂ ಒಳಗೊಂಡ ಬೆಳವಣಿಗೆ"
       ]
     },
     {
@@ -63655,7 +63661,8 @@
       "meaning": "Rumors",
       "alternatives": [
         "ಸುಳ್ಳು ಸುದ್ದಿಗಳು",
-        "ಗಾಳಿಸುದ್ದಿಗಳು"
+        "ಗಾಳಿಸುದ್ದಿಗಳು",
+        "ಗಾಳಿಮಾತುಗಳು"
       ]
     },
     {
@@ -64058,7 +64065,8 @@
       "alternatives": [
         "ಒಳಿತು",
         "ನೆಮ್ಮದಿ",
-        "ಕ್ಷೇಮ"
+        "ಕ್ಷೇಮ",
+        "ಒಳಿತು-ನೆಮ್ಮದಿ"
       ]
     },
     {
@@ -64066,7 +64074,8 @@
       "meaning": "Civil society",
       "alternatives": [
         "ಊರಿನ ಜನರ ಕೂಟ",
-        "ನಾಗರಿಕ ಸಮಾಜ"
+        "ನಾಗರಿಕ ಸಮಾಜ",
+        "ಊರಿನ ಕೂಟ"
       ]
     },
     {
@@ -65947,7 +65956,8 @@
       "meaning": "Reliability / Credibility",
       "alternatives": [
         "ನಂಬಿಕೆಯ ತನ",
-        "ನಂಬತಕ್ಕದ್ದು"
+        "ನಂಬತಕ್ಕದ್ದು",
+        "ನಂಬಿಕೆಯ ಗುಣ"
       ]
     },
     {
@@ -66277,7 +66287,8 @@
       "meaning": "Democracy",
       "alternatives": [
         "ಜನರ ಆಳ್ವಿಕೆ",
-        "ಪ್ರಜಾಪ್ರಭುತ್ವ"
+        "ಪ್ರಜಾಪ್ರಭುತ್ವ",
+        "ಜನರಾಳ್ವಿಕೆ"
       ]
     },
     {
@@ -66301,7 +66312,8 @@
       "word": "ಬೌದ್ಧಿಕ ಏಳಿಗೆ",
       "meaning": "Intellectual upliftment / growth",
       "alternatives": [
-        "ಅರಿವಿನ ಬೆಳವಣಿಗೆ"
+        "ಅರಿವಿನ ಬೆಳವಣಿಗೆ",
+        "ಅರಿವಿನ ಏಳಿಗೆ"
       ]
     },
     {
@@ -66309,7 +66321,8 @@
       "meaning": "Social capital",
       "alternatives": [
         "ಊರಿನ ಒಗ್ಗಟ್ಟು",
-        "ಜನರ ನಂಟು"
+        "ಜನರ ನಂಟು",
+        "ಒಗ್ಗಟ್ಟಿನ ಸೊತ್ತು"
       ]
     },
     {
@@ -66422,7 +66435,8 @@
       "meaning": "Counseling",
       "alternatives": [
         "ಹತ್ತಿರದ ಮಾತುಕತೆ",
-        "ಮನದ ನೆರವು"
+        "ಮನದ ನೆರವು",
+        "ಹತ್ತಿರದ ಮಾತು"
       ]
     },
     {
@@ -66501,6 +66515,537 @@
       "meaning": "Reconstruction / Rebuilding",
       "alternatives": [
         "ಮತ್ತೆ ಕಟ್ಟುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಸಂಶೋಧನಾ ಕ್ಷೇತ್ರ",
+      "meaning": "Research field",
+      "alternatives": [
+        "ಹುಡುಕಾಟದ ನೆಲೆ",
+        "ಅರಕೆಯ ರಂಗ"
+      ]
+    },
+    {
+      "word": "ಅತಿಯಾದ ಬಳಕೆ",
+      "meaning": "Excessive use",
+      "alternatives": [
+        "ಹೆಚ್ಚಿನ ಬಳಕೆ",
+        "ಮಿತಿಮೀರಿದ ಬಳಕೆ"
+      ]
+    },
+    {
+      "word": "ಆಧ್ಯಾತ್ಮಿಕ ಶಾಂತಿ",
+      "meaning": "Spiritual peace",
+      "alternatives": [
+        "ಒಳನೆಮ್ಮದಿ",
+        "ಮನದ ಶಾಂತಿ"
+      ]
+    },
+    {
+      "word": "ನೈತಿಕ ಶಿಸ್ತು",
+      "meaning": "Moral discipline",
+      "alternatives": [
+        "ಒಳ್ಳೆಯ ನಡೆಯ ಕಟ್ಟು"
+      ]
+    },
+    {
+      "word": "ಜನಪರ ಕಾಳಜಿ",
+      "meaning": "People-centric concern",
+      "alternatives": [
+        "ಜನರ ಒಳಿತಿನ ಕಾಳಜಿ"
+      ]
+    },
+    {
+      "word": "ಸಾಂಸ್ಕೃತಿಕ ಆತ್ಮ",
+      "meaning": "Cultural soul",
+      "alternatives": [
+        "ನಡೆನುಡಿಯ ಜೀವ",
+        "ಬಳುವಳಿಯ ಉಸಿರು"
+      ]
+    },
+    {
+      "word": "ಮಾನವೀಯ ವಿವೇಚನೆ",
+      "meaning": "Humane discernment",
+      "alternatives": [
+        "ಮನುಷ್ಯತನದ ತಿಳಿವಳಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಪರಿಸರ ಹಿತ",
+      "meaning": "Environmental good",
+      "alternatives": [
+        "ನೆಲ-ಗಾಳಿಯ ಒಳಿತು"
+      ]
+    },
+    {
+      "word": "ಬೌದ್ಧಿಕ ಪ್ರಗತಿ",
+      "meaning": "Intellectual progress",
+      "alternatives": [
+        "ಅರಿವಿನ ಮುನ್ನಡೆ",
+        "ತಿಳಿವಳಿಕೆಯ ಏಳಿಗೆ"
+      ]
+    },
+    {
+      "word": "ನೈಸರ್ಗಿಕ ಸಂಪನ್ಮೂಲ",
+      "meaning": "Natural resource",
+      "alternatives": [
+        "ನೆಲ-ಕಾಡು-ನೀರಿನ ಸೊತ್ತು"
+      ]
+    },
+    {
+      "word": "ಹವಾಮಾನ ನಿಯಂತ್ರಣ",
+      "meaning": "Climate control / regulation",
+      "alternatives": [
+        "ಗಾಳಿ-ಮಳೆಯ ಏರುಪೇರಿನ ಹತೋಟಿ"
+      ]
+    },
+    {
+      "word": "ಮಾನವೀಯ ಸಂವೇದನೆ",
+      "meaning": "Humane sensitivity",
+      "alternatives": [
+        "ಮನುಷ್ಯನ ಒಳಮಿಡಿತ"
+      ]
+    },
+    {
+      "word": "ಸತ್ಯನಿಷ್ಠೆ",
+      "meaning": "Integrity / Truthfulness",
+      "alternatives": [
+        "ದಿಟಕ್ಕೆ ನಿಲ್ಲುವ ಗುಣ"
+      ]
+    },
+    {
+      "word": "ಪ್ರಸ್ತುತವಾಗಿರುತ್ತವೆ",
+      "meaning": "Remain relevant",
+      "alternatives": [
+        "ಇಂದಿಗೂ ಹೊಂದುತ್ತವೆ",
+        "ಜೀವಂತವಾಗಿರುತ್ತವೆ"
+      ]
+    },
+    {
+      "word": "ಅಭಿವ್ಯಕ್ತಿಸುವುದು",
+      "meaning": "Expressing",
+      "alternatives": [
+        "ಹೇಳಿಕೊಳ್ಳುವುದು",
+        "ಹೊರಹಾಕುವುದು"
+      ]
+    },
+    {
+      "word": "ಆಲೋಚನೆಗಳು",
+      "meaning": "Thoughts",
+      "alternatives": [
+        "ಯೋಚನೆಗಳು",
+        "ಅನಿಸಿಕೆಗಳು"
+      ]
+    },
+    {
+      "word": "ಸಮೃದ್ಧ ಸಮಾಜ",
+      "meaning": "Prosperous society",
+      "alternatives": [
+        "ಸೊಗಸಾದ ಕೂಟ",
+        "ತುಂಬಿದ ಊರು"
+      ]
+    },
+    {
+      "word": "ಸಾಮಾಜಿಕ ಸ್ಥಿರತೆ",
+      "meaning": "Social stability",
+      "alternatives": [
+        "ಊರಿನ ನೆಮ್ಮದಿ",
+        "ಗಟ್ಟಿ ನೆಲೆ"
+      ]
+    },
+    {
+      "word": "ಅರ್ಥಪೂರ್ಣವಾಗಿರುತ್ತದೆ",
+      "meaning": "Is meaningful",
+      "alternatives": [
+        "ತಿರುಳು ತುಂಬಿರುತ್ತದೆ"
+      ]
+    },
+    {
+      "word": "ಪರಿಹಾರಕರು",
+      "meaning": "Problem solvers",
+      "alternatives": [
+        "ಬಗೆಹರಿಸುವವರು",
+        "ತೀರುವವರು"
+      ]
+    },
+    {
+      "word": "ಆರ್ಥಿಕ ಬಿಕ್ಕಟ್ಟು",
+      "meaning": "Economic crisis / crunch",
+      "alternatives": [
+        "ಹಣದ ಇಕ್ಕಟ್ಟು",
+        "ದುಡ್ಡಿನ ತೊಂದರೆ"
+      ]
+    },
+    {
+      "word": "ಮಾರುಕಟ್ಟೆ ಏರಿಳಿತ",
+      "meaning": "Market fluctuations",
+      "alternatives": [
+        "ಕೊಂಡುಕೊಳ್ಳುವ ನೆಲೆಯ ಏರುಪೇರು"
+      ]
+    },
+    {
+      "word": "ಮೂಲಭೂತ ಸೌಲಭ್ಯ",
+      "meaning": "Basic facilities",
+      "alternatives": [
+        "ಅಡಿಪಾಯದ ಅನುಕೂಲಗಳು"
+      ]
+    },
+    {
+      "word": "ಮೇಲ್ದರ್ಜೆಗೇರಬೇಕು",
+      "meaning": "Must upgrade / rise to higher level",
+      "alternatives": [
+        "ಮೇಲಿನ ಮಟ್ಟಕ್ಕೆ ಏರಬೇಕು"
+      ]
+    },
+    {
+      "word": "ಸರಳವಾಗಿ",
+      "meaning": "Simply / Easily",
+      "alternatives": [
+        "ಸುಲಭವಾಗಿ",
+        "ಸಲೀಸಾಗಿ"
+      ]
+    },
+    {
+      "word": "ಪೂರ್ವಸಿದ್ಧತೆ",
+      "meaning": "Advance preparedness",
+      "alternatives": [
+        "ಮೊದಲೇ ಮಾಡುವ ಸಿದ್ಧತೆ"
+      ]
+    },
+    {
+      "word": "ವಾಸ್ತವಗಳು",
+      "meaning": "Realities / Facts",
+      "alternatives": [
+        "ನಿಜಗಳು",
+        "ಇರುವ ಸಂಗತಿಗಳು"
+      ]
+    },
+    {
+      "word": "ಆಶೋತ್ತರಗಳು",
+      "meaning": "Aspirations",
+      "alternatives": [
+        "ಆಸೆ-ಕನಸುಗಳು",
+        "ಬಯಕೆಗಳು"
+      ]
+    },
+    {
+      "word": "ಜನಸ್ನೇಹಿ ಧೋರಣೆ",
+      "meaning": "People-friendly approach",
+      "alternatives": [
+        "ಜನರಿಗೆ ಒಲವಾಗುವ ಬಗೆ",
+        "ಜನಪರ ನಡೆ"
+      ]
+    },
+    {
+      "word": "ಐತಿಹಾಸಿಕ ಅಸ್ಮಿತೆ",
+      "meaning": "Historical identity",
+      "alternatives": [
+        "ಹಳೆಯ ಕಾಲದ ತನ್ನತನ"
+      ]
+    },
+    {
+      "word": "ವಿಭಿನ್ನ ದೃಷ್ಟಿಕೋನ",
+      "meaning": "Different perspective",
+      "alternatives": [
+        "ಬೇರೆಬೇರೆ ನೋಟ"
+      ]
+    },
+    {
+      "word": "ಆಧುನಿಕ ಸವಾಲುಗಳು",
+      "meaning": "Modern challenges",
+      "alternatives": [
+        "ಇಂದಿನ ಕಾಲದ ಎದುರಾಟಗಳು",
+        "ಇಂದಿನ ತೊಡಕುಗಳು"
+      ]
+    },
+    {
+      "word": "ಸುಸ್ಥಿರ ಸಮಾಜ",
+      "meaning": "Sustainable society",
+      "alternatives": [
+        "ಗಟ್ಟಿಯಾಗಿ ನಿಲ್ಲುವ ಊರು"
+      ]
+    },
+    {
+      "word": "ನಿರಂತರ ಪರಿಶ್ರಮ",
+      "meaning": "Continuous hard work",
+      "alternatives": [
+        "ಎಡೆಬಿಡದ ದುಡಿಮೆ",
+        "ಬಿಡದ ದುಡಿಮೆ"
+      ]
+    },
+    {
+      "word": "ಮಾನವಿಕ ವಿಷಯಗಳು",
+      "meaning": "Humanities subjects",
+      "alternatives": [
+        "ಮನುಷ್ಯ ಬದುಕಿನ ಕಲಿಕೆಗಳು"
+      ]
+    },
+    {
+      "word": "ಸಂಪತ್ತಿನ ಸೃಷ್ಟಿ",
+      "meaning": "Wealth creation",
+      "alternatives": [
+        "ಸೊತ್ತಿನ ಹುಟ್ಟುವಳಿ",
+        "ಸೊತ್ತು ಹುಟ್ಟಿಸುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಸೇವಾ ಮನೋಭಾವ",
+      "meaning": "Service mindset",
+      "alternatives": [
+        "ನೆರವಿನ ಮನಸ್ಸು",
+        "ನೆರವಾಗುವ ಮನಸ್ಸು"
+      ]
+    },
+    {
+      "word": "ಹೊಂದಾಣಿಕೆ ಸಾಮರ್ಥ್ಯ",
+      "meaning": "Adaptability",
+      "alternatives": [
+        "ಹೊಂದಿಕೊಳ್ಳುವ ಬಲ"
+      ]
+    },
+    {
+      "word": "ಬೌದ್ಧಿಕ ವಿಕಾಸ",
+      "meaning": "Intellectual development",
+      "alternatives": [
+        "ಅರಿವಿನ ಬೆಳವಣಿಗೆ"
+      ]
+    },
+    {
+      "word": "ಬಹುಭಾಷಾ ಪ್ರಾವೀಣ್ಯತೆ",
+      "meaning": "Multilingual proficiency",
+      "alternatives": [
+        "ಹಲವು ನುಡಿಗಳ ಜಾಣ್ಮೆ"
+      ]
+    },
+    {
+      "word": "ಆರ್ಥಿಕ ಸಬಲೀಕರಣ",
+      "meaning": "Economic empowerment",
+      "alternatives": [
+        "ಹಣದ ಬಲ ತುಂಬುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ನಿರ್ಧಾರ ಪ್ರಕ್ರಿಯೆ",
+      "meaning": "Decision-making process",
+      "alternatives": [
+        "ತೀರ್ಮಾನಿಸುವ ನಡೆ"
+      ]
+    },
+    {
+      "word": "ಸಮಗ್ರ ಪ್ರಗತಿ",
+      "meaning": "All-round progress",
+      "alternatives": [
+        "ಎಲ್ಲರ ಏಳಿಗೆ"
+      ]
+    },
+    {
+      "word": "ವಾಣಿಜ್ಯ ಚಟುವಟಿಕೆ",
+      "meaning": "Commercial activity",
+      "alternatives": [
+        "ವ್ಯಾಪಾರದ ಓಡಾಟ"
+      ]
+    },
+    {
+      "word": "ನೈತಿಕತೆ",
+      "meaning": "Morality / Ethics",
+      "alternatives": [
+        "ಒಳ್ಳೆಯ ನಡೆ"
+      ]
+    },
+    {
+      "word": "ಗ್ರಾಹಕ ಹಿತರಕ್ಷಣೆ",
+      "meaning": "Consumer protection",
+      "alternatives": [
+        "ಕೊಳ್ಳುವವರ ಒಳಿತು ಕಾಪು"
+      ]
+    },
+    {
+      "word": "ದೀರ್ಘಕಾಲೀನ ವಿಶ್ವಾಸ",
+      "meaning": "Long-term trust",
+      "alternatives": [
+        "ಬಹುಕಾಲದ ನಂಬಿಕೆ"
+      ]
+    },
+    {
+      "word": "ವಲಸೆಯ ಒತ್ತಡ",
+      "meaning": "Migration pressure",
+      "alternatives": [
+        "ಊರು ಬಿಡುವ ಭಾರ"
+      ]
+    },
+    {
+      "word": "ಸ್ಪರ್ಧಾತ್ಮಕ ಜಗತ್ತು",
+      "meaning": "Competitive world",
+      "alternatives": [
+        "ಪೈಪೋಟಿಯ ಜಗತ್ತು"
+      ]
+    },
+    {
+      "word": "ನಿರಂತರ ಕಲಿಕೆ",
+      "meaning": "Continuous learning",
+      "alternatives": [
+        "ಎಡೆಬಿಡದ ಕಲಿಕೆ"
+      ]
+    },
+    {
+      "word": "ದೃಢ ಸಂಕಲ್ಪ",
+      "meaning": "Firm determination",
+      "alternatives": [
+        "ಗಟ್ಟಿ ಪಣ"
+      ]
+    },
+    {
+      "word": "ಸಾಮಾಜಿಕ ಜಾಲತಾಣ",
+      "meaning": "Social media / network",
+      "alternatives": [
+        "ಜನರ ಕೂಟದ ಬಲೆ"
+      ]
+    },
+    {
+      "word": "ಸುಳ್ಳು ಸುದ್ದಿಗಳು",
+      "meaning": "False news / rumors",
+      "alternatives": [
+        "ಹುಸಿ ಸುದ್ದಿಗಳು"
+      ]
+    },
+    {
+      "word": "ದೇಶೀಯ ಉತ್ಪಾದನೆ",
+      "meaning": "Domestic production",
+      "alternatives": [
+        "ಒಳನಾಡಿನ ಹುಟ್ಟುವಳಿ"
+      ]
+    },
+    {
+      "word": "ದುರ್ಬಲ ವರ್ಗಗಳು",
+      "meaning": "Vulnerable groups",
+      "alternatives": [
+        "ಸೊರಗಿದ ಜನ"
+      ]
+    },
+    {
+      "word": "ಹಿಂದುಳಿದ ವರ್ಗಗಳು",
+      "meaning": "Backward classes",
+      "alternatives": [
+        "ಹಿಂದೆ ಉಳಿದವರು"
+      ]
+    },
+    {
+      "word": "ಸಮಾನ ಅವಕಾಶ",
+      "meaning": "Equal opportunity",
+      "alternatives": [
+        "ಸಮವಾದ ಹಾದಿ"
+      ]
+    },
+    {
+      "word": "ಮಾನಸಿಕ ಆರೋಗ್ಯ",
+      "meaning": "Mental health",
+      "alternatives": [
+        "ಮನದ ನೆಮ್ಮದಿ"
+      ]
+    },
+    {
+      "word": "ಸಮತೋಲಿತ ಜೀವನಶೈಲಿ",
+      "meaning": "Balanced lifestyle",
+      "alternatives": [
+        "ಹದವಾದ ಬದುಕಿನ ನಡೆ"
+      ]
+    },
+    {
+      "word": "ಮುಕ್ತ ಚರ್ಚೆ",
+      "meaning": "Open discussion",
+      "alternatives": [
+        "ಬಿಚ್ಚು ಮಾತುಕತೆ"
+      ]
+    },
+    {
+      "word": "ಸಾಂಪ್ರದಾಯಿಕ ಕೌಶಲ್ಯ",
+      "meaning": "Traditional skill",
+      "alternatives": [
+        "ಹಳೆಯ ಕೈಚಳಕ"
+      ]
+    },
+    {
+      "word": "ನೂತನ ಮಾದರಿಗಳು",
+      "meaning": "New models / patterns",
+      "alternatives": [
+        "ಹೊಸ ಬಗೆಯ ಅಚ್ಚುಗಳು"
+      ]
+    },
+    {
+      "word": "ಸಕ್ರಿಯ ಪಾಲ್ಗೊಳ್ಳುವಿಕೆ",
+      "meaning": "Active participation",
+      "alternatives": [
+        "ಚುರುಕಾದ ಒಳಗೊಳ್ಳುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಸಾಮಾಜಿಕ ನ್ಯಾಯ",
+      "meaning": "Social justice",
+      "alternatives": [
+        "ಸಮವಾದ ತೀರ್ಪು"
+      ]
+    },
+    {
+      "word": "ಜ್ಞಾನ ಸಮಾಜ",
+      "meaning": "Knowledge society",
+      "alternatives": [
+        "ಅರಿವಿನ ಕೂಟ"
+      ]
+    },
+    {
+      "word": "ನೈತಿಕ ಹೊಣೆ",
+      "meaning": "Moral responsibility",
+      "alternatives": [
+        "ಒಳ್ಳೆಯ ಹೊಣೆ"
+      ]
+    },
+    {
+      "word": "ಕಾನೂನಿನ ಸಮಾನತೆ",
+      "meaning": "Equality before law",
+      "alternatives": [
+        "ಕಟ್ಟಳೆಯ ಮುಂದೆ ಸಮತೆ"
+      ]
+    },
+    {
+      "word": "ನೈತಿಕ ವಿವೇಚನೆ",
+      "meaning": "Moral discernment",
+      "alternatives": [
+        "ಒಳ್ಳೆಯ ತಿಳಿವಳಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಆಂತರಿಕ ತೊಳಲಾಟ",
+      "meaning": "Inner turmoil",
+      "alternatives": [
+        "ಒಳಗಿನ ತೊಳಲಾಟ"
+      ]
+    },
+    {
+      "word": "ಜೀವಹಾನಿ",
+      "meaning": "Loss of life",
+      "alternatives": [
+        "ಸಾವು"
+      ]
+    },
+    {
+      "word": "ಆಹಾರ ಭದ್ರತೆ",
+      "meaning": "Food security",
+      "alternatives": [
+        "ಊಟದ ಕಾಪು"
+      ]
+    },
+    {
+      "word": "ಸ್ವಯಂಪ್ರೇರಿತ ಸೇವೆ",
+      "meaning": "Voluntary service",
+      "alternatives": [
+        "ತಾನಾಗಿಯೇ ಮಾಡುವ ನೆರವು"
+      ]
+    },
+    {
+      "word": "ಸಮಸ್ಯೆ ಪರಿಹಾರಕರು",
+      "meaning": "Problem solvers",
+      "alternatives": [
+        "ತೊಡಕು ಬಿಡಿಸುವವರು"
       ]
     }
   ]

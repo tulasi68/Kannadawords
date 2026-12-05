@@ -3,6 +3,12 @@
 // Each entry starts with the Sanskrit-derived form used in Kannada, then compares
 // native Kannada, Tamil, Tulu and (only where sourced) Halegannada equivalents.
 
+### 2. Updated `app.js`
+
+// Sanskrit-first comparative Kannada vocabulary explorer.
+// Each entry starts with the Sanskrit-derived form used in Kannada, then compares
+// native Kannada, Tamil, Tulu and (only where sourced) Halegannada equivalents.
+
 const STORAGE_KEY = "kannada_desi_v3";
 const grid = document.getElementById("grid");
 const categorySelect = document.getElementById("category");
@@ -26,8 +32,6 @@ function loadState() {
     state.votes = state.votes || {};
     state.suggestions = state.suggestions || {};
     state.voteSelections = state.voteSelections || {};
-    // Earlier builds allowed one browser to increment every option independently.
-    // Those counts cannot be reconciled into single-choice votes, so reset them once.
     if (state.votingModelVersion !== 2) {
       state.votes = {};
       state.voteSelections = {};
@@ -129,28 +133,7 @@ function escapeHtml(value) {
 }
 function languageRows(entry, alts) {
   const nativeAlternatives = alts.filter(alt => !alt.isOriginal && alt.word);
-  // Show every distinct Kannada equivalent on the card. The voting controls below
-  // render each alternative as its own independently selectable option.
   const nativeDisplay = nativeAlternatives.map(alt => alt.word).join(" · ") || "—";
-  // Comparative evidence belongs to a Kannada candidate, not just to the first
-  // candidate in the card. Show every candidate's sourced forms so valid evidence
-  // on later alternatives is not silently hidden.
-  const evidenceFor = language => alts.flatMap(alt =>
-    (alt.comparativeEvidence || [])
-      .filter(item => item.language === language && item.form)
-      .map(item => ({ ...item, candidateForm: alt.word || "Candidate" }))
-  );
-  const evidenceValue = language => {
-    const seen = new Set();
-    return evidenceFor(language).map(item => {
-      const value = item.candidateForm + ": " + item.form;
-      if (seen.has(value)) return null;
-      seen.add(value);
-      return value;
-    }).filter(Boolean).join(" · ");
-  };
-  // Tamil and Tulu comparisons remain in the research data, but are intentionally
-  // masked in the public word-card interface.
   const rows = [
     ["Native Kannada", nativeDisplay, null, []]
   ];
@@ -248,7 +231,6 @@ function render(entries, totalEntries = entries.length) {
     }] : [];
     const alts = [...nativeAlts, ...originalOption];
     const totalVotes = alts.reduce((sum, alt) => sum + getAltVoteCount(entry,alt),0);
-    const first = alts[0] || {};
     const rows = languageRows(entry, alts);
     const voteHtml = alts.map(alt => {
       const count = getAltVoteCount(entry,alt);
@@ -443,14 +425,8 @@ function renderContextual() {
 }
 window.voteContext = voteContext;
 
-function achchaAlternativeKind(alt) {
- if (alt.reviewStatus !== "verified") return "uncertain";
- const classification = alt.originClassification;
- return ["verified_dravidian","tadbhava","coined_from_dravidian","uncertain"].includes(classification) ? classification : "uncertain";
-}
 function getAchchaEditorText(element) {
   if (!element) return "";
-  // textContent stays exact when the editor wraps matched words in spans.
   return String(element.textContent || "").replace(/\u00a0/g, " ");
 }
 function setAchchaEditorText(element, value) {
@@ -464,6 +440,18 @@ function buildAchchaLexicon(text = "") {
     : [];
 }
 window.buildAchchaLexicon = buildAchchaLexicon;
+
+function resolveInflectedCandidates(entry, suffix) {
+  const inflect = window.KannadaLexiconStore?.inflectCandidateWord;
+  return (entry.candidates || [])
+    .filter(c => c && c.word)
+    .map(c => ({
+      ...c,
+      baseWord: c.word,
+      word: suffix && typeof inflect === "function" ? inflect(c.word, suffix) : c.word
+    }));
+}
+
 function showAchchaResult(result,original){
  document.getElementById("achcha-original").textContent=original;
  document.getElementById("achcha-result").textContent=result.rewrittenKannada||original;
@@ -495,7 +483,7 @@ function showAchchaResult(result,original){
  }
  if(!result.changed)addLine("ಗಮನಿಸಿ:","ಮೂಲ ಪಠ್ಯದಲ್ಲೇ ಉಳಿಸಲಾಗಿದೆ; ನಂಬಿಕೆಯಿಂದ ಬದಲಾಯಿಸಬಹುದಾದ ಪದವನ್ನು ಎಂಜಿನ್ ಗುರುತಿಸಲಿಲ್ಲ.");
 }
-// --- Word-by-word Achcha Kannada rewrite (lexicon-based) ---
+
 let achchaMatchState = [];
 let achchaDiscoveryState = [];
 let achchaDiscoveryData = null;
@@ -510,56 +498,6 @@ async function loadAchchaDiscoveryData() {
  if(data.entries.some(entry=>!entry.id||!Array.isArray(entry.forms)||!entry.forms.length||entry.originStatus!=="candidate")) throw new Error("ಸಂಸ್ಕೃತ ಮೂಲದ ಅಭ್ಯರ್ಥಿ ಪಟ್ಟಿಯಲ್ಲಿ ತಪ್ಪಾದ ದಾಖಲೆ ಇದೆ.");
  achchaExcludedForms=data.excludedForms.map(form=>String(form).normalize("NFC"));
  achchaDiscoveryData=data.entries; return achchaDiscoveryData;
-}
-function addAchchaDiscoveryUnderlines(preview, original, knownMatches, entries) {
- achchaDiscoveryState=[];
- const blocked=knownMatches.map(m=>[m.start,m.end]);
- const forms=[];
- entries.forEach(entry=>(entry.forms||[]).forEach(form=>{if(typeof form==="string"&&form)forms.push({form:form.normalize("NFC"),entry});}));
- forms.sort((a,b)=>b.form.length-a.form.length);
- const source=original.normalize("NFC"), lower=source.toLocaleLowerCase();
- const isWord=ch=>!!ch&&/[\p{L}\p{M}\p{N}_]/u.test(ch);
- forms.forEach(item=>{
-  const needle=item.form.toLocaleLowerCase(); let from=0;
-  while(from<lower.length){
-   const at=lower.indexOf(needle,from); if(at<0)break;
-   const end=at+item.form.length;
-   const boundary=(at===0||!isWord(source[at-1]))&&(end===source.length||!isWord(source[end]));
-   const overlap=blocked.some(([s,e])=>at<e&&end>s);
-   if(boundary&&!overlap&&!achchaDiscoveryState.some(x=>x.start===at&&x.end===end)){
-    achchaDiscoveryState.push({source:source.slice(at,end),start:at,end,id:item.entry.id,selected:true}); blocked.push([at,end]);
-   }
-   from=at+1;
-  }
- });
- achchaDiscoveryState.sort((a,b)=>a.start-b.start);
- if(!achchaDiscoveryState.length){
-  if(achchaPreserveGapResults){
-   const panel=document.getElementById("achcha-gap-panel"), words=document.getElementById("achcha-gap-words"), button=document.getElementById("achcha-gap-ai"), status=document.getElementById("achcha-gap-status");
-   if(panel)panel.classList.remove("hidden"); if(words)words.replaceChildren(); if(button)button.disabled=true;
-   if(status)status.textContent="ಈ ಪಠ್ಯದಲ್ಲಿ ಉಳಿದ ನೀಲಿ ಗುರುತಿನ ಪದಗಳಿಲ್ಲ. ಕೆಳಗೆ ಅಳವಡಿಸಿದ ಸಲಹೆಗಳನ್ನು ನೋಡಬಹುದು.";
-  }
-  return;
- }
- // Replace text nodes only; existing red lexicon hits are deliberately excluded.
- const walker=document.createTreeWalker(preview,NodeFilter.SHOW_TEXT), nodes=[];
- while(walker.nextNode()){const n=walker.currentNode;if(n.nodeValue&&n.parentElement&&!n.parentElement.closest(".achcha-hit"))nodes.push(n);}
- let docOffset=0;
- nodes.forEach(node=>{
-  const value=node.nodeValue, startOffset=original.normalize("NFC").indexOf(value,docOffset);
-  if(startOffset<0){docOffset+=value.length;return;}
-  const local=[];
-  achchaDiscoveryState.forEach((m,index)=>{if(m.start>=startOffset&&m.end<=startOffset+value.length)local.push({index,start:m.start-startOffset,end:m.end-startOffset});});
-  docOffset=startOffset+value.length;
-  if(!local.length)return;
-  local.sort((a,b)=>a.start-b.start);
-  const fragment=document.createDocumentFragment();let cursor=0;
-  local.forEach(hit=>{if(hit.start<cursor)return;fragment.append(document.createTextNode(value.slice(cursor,hit.start)));const span=document.createElement("span");span.className="achcha-discovery-underline";span.title="Possible Sanskrit-derived word · AI review";span.textContent=value.slice(hit.start,hit.end);fragment.append(span);cursor=hit.end;});
-  fragment.append(document.createTextNode(value.slice(cursor)));node.parentNode.replaceChild(fragment,node);
- });
- const panel=document.getElementById("achcha-gap-panel"), words=document.getElementById("achcha-gap-words"), button=document.getElementById("achcha-gap-ai");
- if(panel&&words){panel.classList.remove("hidden");words.innerHTML=achchaDiscoveryState.map((m,i)=>'<label class="inline-flex items-center gap-2 rounded-lg border border-sky-200 bg-sky-50 px-3 py-2"><input type="checkbox" data-gap-index="'+i+'" checked class="accent-sky-700"><span class="kn text-sm font-semibold text-sky-900">'+escapeHtmlAchcha(m.source)+'</span></label>').join("");}
- if(button)button.disabled=false;
 }
 
 function escapeHtmlAchcha(value) {
@@ -632,39 +570,6 @@ function initAchchaEditorHistory() {
   });
 }
 
-function decorateAchchaEditor(text, matches) {
-  const editor = document.getElementById("achcha-input");
-  if (!editor) return;
-  const fragment = document.createDocumentFragment();
-  let cursor = 0;
-  matches.forEach((match, index) => {
-    if (match.start > cursor) fragment.appendChild(document.createTextNode(text.slice(cursor, match.start)));
-    const hit = document.createElement("span");
-    hit.className = "achcha-hit achcha-underline kn";
-    hit.dataset.match = String(index);
-    hit.tabIndex = 0;
-    hit.setAttribute("role", "button");
-    hit.title = "Choose a Kannada alternative";
-    hit.textContent = text.slice(match.start, match.end);
-    const activate = () => {
-      const card = document.getElementById("achcha-match-" + index);
-      if (card) {
-        card.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        card.classList.add("ring-2", "ring-amber-500");
-        setTimeout(() => card.classList.remove("ring-2", "ring-amber-500"), 1200);
-      }
-    };
-    hit.addEventListener("click", activate);
-    hit.addEventListener("keydown", event => {
-      if (event.key === "Enter" || event.key === " ") { event.preventDefault(); activate(); }
-    });
-    fragment.appendChild(hit);
-    cursor = match.end;
-  });
-  if (cursor < text.length) fragment.appendChild(document.createTextNode(text.slice(cursor)));
-  editor.replaceChildren(fragment);
-}
-
 function applyAchchaReplacement(index, word) {
   const match = achchaMatchState[index];
   const editor = document.getElementById("achcha-input");
@@ -685,103 +590,10 @@ function applyAchchaReplacement(index, word) {
   setAchchaEditorText(editor, updated);
   editor.focus();
   if (status) status.textContent = "ಬದಲಾವಣೆ ಮಾಡಲಾಗಿದೆ: " + match.source + " → " + word;
-  findAchchaWords();
+  window.findAchchaWords();
 }
 window.applyAchchaReplacement = applyAchchaReplacement;
 
-async function findAchchaWords() {
-  initAchchaEditorHistory();
-  const status = document.getElementById("achcha-find-status");
-  const editor = document.getElementById("achcha-input");
-  if (!editor) return;
-  const original = getAchchaEditorText(editor);
-  if (!original.trim()) { editor.focus(); resetAchchaMatchUI(""); return; }
-  try {
-    await window.KannadaLexiconStore.ready();
-  } catch (error) {
-    if (status) status.textContent = "Vocabulary could not load: " + (error.message || "Please retry.");
-    return;
-  }
-  const searchable = original.normalize("NFC");
-  if (searchable !== original) setAchchaEditorText(editor, searchable);
-  const foldedText = searchable.toLocaleLowerCase();
-  const forms = [];
-  buildAchchaLexicon(searchable).forEach(entry => {
-    (entry.sourceForms || []).forEach(sourceForm => {
-      if (sourceForm && sourceForm.length >= 2) forms.push({ form: sourceForm.normalize("NFC"), entry });
-    });
-  });
-  forms.sort((left, right) => right.form.length - left.form.length);
-  const isWordCharacter = char => !!char && /[\p{L}\p{M}\p{N}_]/u.test(char);
-  const occupied = new Array(searchable.length).fill(false);
-  const matches = [];
-  for (const { form, entry } of forms) {
-    const needle = form.toLocaleLowerCase();
-    let from = 0;
-    while (from < searchable.length) {
-      const start = foldedText.indexOf(needle, from);
-      if (start < 0) break;
-      const end = start + form.length;
-      const boundaries = (start === 0 || !isWordCharacter(searchable[start - 1])) &&
-        (end === searchable.length || !isWordCharacter(searchable[end]));
-      let overlap = false;
-      for (let pos = start; pos < end; pos++) if (occupied[pos]) { overlap = true; break; }
-      if (boundaries && !overlap) {
-        const candidates = (entry.candidates || []).filter(candidate => candidate.word);
-        if (candidates.length) {
-          for (let pos = start; pos < end; pos++) occupied[pos] = true;
-          matches.push({ source: searchable.slice(start, end), meaning: entry.meaning || "", candidates, start, end });
-        }
-      }
-      from = start + 1;
-    }
-  }
-  matches.sort((left, right) => left.start - right.start);
-  achchaMatchState = matches;
-  const container = document.getElementById("achcha-matches");
-  if (!matches.length) {
-    clearAchchaMatchDecorations();
-    if (container) { container.replaceChildren(); container.classList.add("hidden"); }
-    if (status) status.textContent = "No known vocabulary matches. You can still edit the text or use Advanced research for a selected word.";
-    return;
-  }
-  decorateAchchaEditor(searchable, matches);
-  if (status) status.textContent = matches.length + " word" + (matches.length === 1 ? "" : "s") + " found. Click an underlined word or choose an alternative below; the text changes immediately.";
-  if (container) {
-    container.classList.remove("hidden");
-    container.replaceChildren();
-    matches.forEach((match, index) => {
-      const card = document.createElement("article");
-      card.id = "achcha-match-" + index;
-      card.className = "rounded-lg border border-amber-200 bg-amber-50/60 p-3 mb-2";
-      const heading = document.createElement("div");
-      heading.className = "flex flex-wrap items-baseline gap-2 mb-2";
-      const source = document.createElement("span");
-      source.className = "kn font-semibold text-red-900 underline decoration-red-700 decoration-2 underline-offset-4";
-      source.textContent = match.source;
-      heading.appendChild(source);
-      if (match.meaning) {
-        const meaning = document.createElement("span");
-        meaning.className = "text-xs text-stone-500";
-        meaning.textContent = match.meaning;
-        heading.appendChild(meaning);
-      }
-      card.appendChild(heading);
-      const options = document.createElement("div");
-      options.className = "flex flex-wrap gap-2";
-      match.candidates.forEach(candidate => {
-        const button = document.createElement("button");
-        button.type = "button";
-        button.className = "achcha-opt kn";
-        button.textContent = candidate.word;
-        button.addEventListener("click", () => applyAchchaReplacement(index, candidate.word));
-        options.appendChild(button);
-      });
-      card.appendChild(options);
-      container.appendChild(card);
-    });
-  }
-}
 let achchaRewriteRun = 0;
 let achchaRewriteController = null;
 
@@ -828,9 +640,6 @@ async function translateAchchaKannada() {
   if (status) status.textContent = "ಪಠ್ಯದ ಅರ್ಥ, ಪದಗಳ ಬಳಕೆ, ವ್ಯಾಕರಣ ಮತ್ತು ಸಹಜ ಕನ್ನಡ ರೂಪವನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…";
   try {
     await window.KannadaLexiconStore.ready();
-    // Send only lexicon entries relevant to this passage. Sending the entire
-    // vocabulary made the model prompt unnecessarily large and could leave the
-    // mobile UI appearing to wait indefinitely.
     const timeoutId = setTimeout(() => controller.abort(), 75000);
     let response;
     let payload;
@@ -864,20 +673,8 @@ async function translateAchchaKannada() {
   }
 }
 window.clearAchchaInput = clearAchchaInput;
-window.findAchchaWords = findAchchaWords;
-
-
 window.translateAchchaKannada = translateAchchaKannada;
-window.translateAchchaGapWords = translateAchchaGapWords;
 
-function showTab(tab) {
- const tabs=["words","sentences","coinages","translate"];
- const panels=["words-panel","sentences-panel","coinages-panel","translate-panel"];
- tabs.forEach((name,index)=>{
-  document.getElementById(panels[index]).classList.toggle("hidden",name!==tab);
-  document.getElementById(name==="words"?"word-tab":name==="sentences"?"sentence-tab":name==="coinages"?"coinage-tab":"translate-tab").classList.toggle("main-choice-active",name===tab);
- });
-}
 const projectInfo = {
   enidu: {
     kicker: "Enidu · What is this?",
@@ -931,7 +728,6 @@ function submitSentenceReview(event) {
   renderContextual();
   alert("Your sentence review has been added on this device.");
 }
-window.showTab = showTab;
 window.toggleSentenceForm = toggleSentenceForm;
 window.submitSentenceReview = submitSentenceReview;
 
@@ -940,10 +736,6 @@ let masterRows = null;
 let wordDatasetMode = "unified";
 let unifiedRows = null;
 const wordSearchInput = document.getElementById("word-search");
-const datasetDescription = document.getElementById("word-dataset-description");
-const canonicalDatasetButton = document.getElementById("canonical-dataset-button");
-const landingDatasetButton = document.getElementById("landing-dataset-button");
-const masterDatasetButton = document.getElementById("master-dataset-button");
 
 function setWordDataset() {
   wordDatasetMode = "unified";
@@ -955,8 +747,6 @@ window.setWordDataset = setWordDataset;
 function parseAlternativeList(value) {
   const raw = String(value ?? "").trim();
   if (!raw) return [];
-  // Some imported spreadsheet cells contain a JSON array wrapped in CSV quotes.
-  // Decode the doubled CSV quotes before parsing the array into separate options.
   const candidates = [raw];
   if (raw.startsWith('"') && raw.endsWith('"')) {
     candidates.unshift(raw.slice(1, -1).replace(/""/g, '"'));
@@ -979,7 +769,6 @@ function getUserFacingCategories(entry) {
   const values = entry.categories || [entry.category || "Uncategorized"];
   return [...new Set(values
     .map(value => String(value || "").trim())
-    // These are source/provenance labels, not useful vocabulary categories.
     .filter(value => value && value !== "Merged Master Vocabulary" && value !== "Uncategorized")
     .map(value => value.startsWith("Newspaper / ") ? value.slice("Newspaper / ".length).trim() : value)
     .filter(Boolean))];
@@ -1135,8 +924,6 @@ async function loadUnifiedRows() {
   const grouped = new Map();
   const normalizeDisplayKey = value => String(value ?? "").normalize("NFC").replace(/\s+/g," ").trim();
   for (const entry of all) {
-    // Consolidate exact source-word + meaning matches for browsing only.
-    // Different meanings stay separate; every original record remains untouched.
     const key = normalizeDisplayKey(entry.sanskrit) + "\u0000" + normalizeDisplayKey(entry.meaning);
     let group = grouped.get(key);
     if (!group) {
@@ -1190,24 +977,6 @@ function getFilteredUnifiedRows() {
   );
 }
 
-function getFilteredMasterRows() {
-  if (!masterRows) return [];
-  const category = categorySelect.value || "all";
-  const query = (wordSearchInput?.value || "").trim().toLocaleLowerCase();
-  return masterRows.filter(row =>
-    (category === "all" || (row.fields[4] || "Uncategorized") === category) &&
-    (!query || row.fields.some(value => String(value ?? "").toLocaleLowerCase().includes(query)))
-  );
-}
-function getFilteredLandingRows() {
-  if (!landingRows) return [];
-  const domain = categorySelect.value || "all";
-  const query = (wordSearchInput?.value || "").trim().toLocaleLowerCase();
-  return landingRows.filter(row =>
-    (domain === "all" || row[4] === domain) &&
-    (!query || row.some(value => String(value).toLocaleLowerCase().includes(query)))
-  );
-}
 async function filterAndRender() {
   const request = ++lexiconPageRequest;
   try {
@@ -1259,9 +1028,9 @@ async function openAdminGate() {
     if (!response.ok) throw new Error(data.error || "Administrator verification failed.");
     adminToken = data.token;
     sessionStorage.setItem("kannadaAdminToken",adminToken);
-    adminPanel.classList.remove("hidden");
+    adminPanel?.classList.remove("hidden");
     await loadPendingSuggestions();
-    adminPanel.scrollIntoView({behavior:"smooth",block:"start"});
+    adminPanel?.scrollIntoView({behavior:"smooth",block:"start"});
   } catch(error) { alert(error.message || "Administrator access failed."); }
 }
 async function adminRequest(path, options={}) {
@@ -1269,7 +1038,7 @@ async function adminRequest(path, options={}) {
   const data = await response.json();
   if (response.status === 401) {
     adminToken = ""; sessionStorage.removeItem("kannadaAdminToken");
-    adminPanel.classList.add("hidden");
+    adminPanel?.classList.add("hidden");
     throw new Error("Administrator session expired. Open Admin mode again.");
   }
   if (!response.ok) throw new Error(data.error || "Request failed.");
@@ -1277,6 +1046,7 @@ async function adminRequest(path, options={}) {
 }
 async function loadPendingSuggestions() {
   const list=document.getElementById("admin-pending-list");
+  if (!list) return;
   list.innerHTML='<p class="text-sm text-stone-500">Loading pending suggestions…</p>';
   try {
     const data=await adminRequest("/api/admin/pending");
@@ -1300,7 +1070,7 @@ async function reviewCommunitySuggestion(button,action) {
   } catch(error) { alert(error.message); }
 }
 function closeAdminMode() {
-  adminToken=""; sessionStorage.removeItem("kannadaAdminToken"); adminPanel.classList.add("hidden");
+  adminToken=""; sessionStorage.removeItem("kannadaAdminToken"); adminPanel?.classList.add("hidden");
 }
 const brandTitle=document.querySelector("header h1");
 if(brandTitle) brandTitle.addEventListener("click",()=>{
@@ -1313,11 +1083,10 @@ window.reviewCommunitySuggestion=reviewCommunitySuggestion;
 window.closeAdminMode=closeAdminMode;
 window.loadPendingSuggestions=loadPendingSuggestions;
 
-
-
 // ---------------- Coinage review workspace (simplified reviewer form) ----------------
 function coinageScoreControls() {
   const host = document.getElementById("coin-score-inputs");
+  if (!host || typeof coinageReviewData === "undefined") return;
   const dimensions = coinageReviewData.scorecard.dimensions;
   host.innerHTML = dimensions.map(d => {
     const options = d.id === "short" ? [[0,"Not assessed · 0"],[5,"1–2 syllables · 5"],[4,"3 syllables · 4"],[3,"4 syllables · 3"],[2,"5 syllables · 2"],[1,"6+ syllables · 1"]] : [[0,"Not assessed · 0"],[5,"Strong · 5"],[3,"Partial · 3"],[1,"Weak · 1"]];
@@ -1364,7 +1133,6 @@ function evaluateCoinage() {
   const allKannada=letters.length>0 && letters.every(ch=>/[\u0C80-\u0CFF]/u.test(ch));
   if (!allKannada) {
     const out={verdict:"FAIL",scores:{total:0,total_max:20},auto_fail:["Candidate must be written entirely in Kannada script; Latin-script or non-Kannada text is rejected before scoring."]};
-    const output=document.getElementById("coin-result");
     output.className="text-sm font-semibold text-red-700";
     output.textContent="FAIL · 0/20 · Candidate is not written in Kannada script.";
     window.lastCoinageEvaluation=out; return null;
@@ -1387,7 +1155,8 @@ function resetCoinageForm() {
 }
 function renderCoinageRecords() {
   const host=document.getElementById("coinage-records");
-  if (!host || typeof coinageReviewData === "undefined") return;
+  const doNot=document.getElementById("coinage-do-not-attempt");
+  if (!host || !doNot || typeof coinageReviewData === "undefined") return;
   const tier=document.getElementById("coin-tier-filter")?.value || "all";
   const records=coinageReviewData.tamilParallels.filter(r=>tier==="all"||r.tier===tier);
   host.innerHTML=records.map(r=>{
@@ -1397,7 +1166,6 @@ function renderCoinageRecords() {
     const morphemes=r.morphemes.length?'<p class="text-xs text-stone-500 mt-2">Morphemes: '+r.morphemes.map(m=>escapeHtml(m.form)+' ('+escapeHtml(m.origin)+')').join(' + ')+'</p>':'';
     return '<article class="rounded-xl border border-stone-200 bg-white p-4"><div class="flex flex-wrap items-center justify-between gap-2"><span class="text-xs rounded-full px-2 py-1 '+badge+'">Tier '+r.tier+' · '+tierLabel+'</span><span class="text-xs font-semibold text-stone-600">'+escapeHtml(r.verdict)+(r.score!==null?' · '+r.score+'/20':'')+'</span></div><p class="kn text-sm font-semibold text-red-800 mt-3">'+escapeHtml(r.source)+'</p><p class="text-xs text-stone-500">'+escapeHtml(r.gloss)+'</p>'+candidate+morphemes+'<p class="text-xs text-stone-600 mt-3">'+escapeHtml(r.note)+'</p></article>';
   }).join("");
-  const doNot=document.getElementById("coinage-do-not-attempt");
   doNot.innerHTML=coinageReviewData.doNotAttempt.map(r=>'<div class="grid grid-cols-1 sm:grid-cols-[1fr_2fr] gap-1 border-b border-stone-100 pb-2 last:border-0"><span class="kn font-semibold">'+escapeHtml(r.kannada)+'</span><span class="text-xs text-stone-500">'+escapeHtml(r.reason)+'</span></div>').join("");
 }
 function showTab(tab) {
@@ -1419,6 +1187,7 @@ window.resetCoinageForm=resetCoinageForm;
 window.renderCoinageRecords=renderCoinageRecords;
 coinageScoreControls();
 renderCoinageRecords();
+
 let achchaGapBaseText = "";
 let achchaGapPrefix = "";
 let achchaGapSuffix = "";
@@ -1533,7 +1302,7 @@ async function translateAchchaGapWords(){
  if(status)status.textContent=groups.size+" ಪದಗಳ ಪರ್ಯಾಯಗಳು ಸಿದ್ಧವಾಗಿವೆ.";
  button.disabled=false;
 }
-
+window.translateAchchaGapWords = translateAchchaGapWords;
 
 // Tab 4 inline editor: one editable surface, inline word popovers, one applied result.
 (() => {
@@ -1569,7 +1338,10 @@ async function translateAchchaGapWords(){
     const choices = unique.map(word=>'<button type="button" class="achcha-opt kn'+(item.selected===word?" achcha-opt-active":"")+'" data-kind="'+item.kind+'" data-index="'+item.index+'" data-word="'+escapeHtmlAchcha(word)+'">'+escapeHtmlAchcha(word)+'</button>').join("");
     const empty = item.kind === "blue" && !unique.length
       ? '<span class="text-xs text-stone-500">No AI alternative returned for this word.</span>' : "";
-    return '<span class="achcha-pop" contenteditable="false"><span class="achcha-pop-title">'+(item.kind==="red"?"Kannada alternatives":"Origin candidate")+' for <strong class="kn">'+escapeHtmlAchcha(item.source)+'</strong></span><span class="achcha-pop-opts">'+keep+choices+'</span>'+empty+'</span>';
+    const stemBadge = item.inflected && item.matchedStem
+      ? '<span class="achcha-pop-meaning"> · stem: <span class="kn">'+escapeHtmlAchcha(item.matchedStem)+'</span>'+(item.matchedSuffix?' (+<span class="kn">'+escapeHtmlAchcha(item.matchedSuffix)+'</span>)':'')+'</span>'
+      : "";
+    return '<span class="achcha-pop" contenteditable="false"><span class="achcha-pop-title">'+(item.kind==="red"?"Kannada alternatives":"Origin candidate")+' for <strong class="kn">'+escapeHtmlAchcha(item.source)+'</strong>'+stemBadge+'</span><span class="achcha-pop-opts">'+keep+choices+'</span>'+empty+'</span>';
   };
   function renderEditor() {
     const text = sourceText;
@@ -1578,7 +1350,6 @@ async function translateAchchaGapWords(){
     all.forEach(item => {
       if (item.start < cursor || item.end > text.length) return;
       html += escapeHtmlAchcha(text.slice(cursor,item.start));
-      const chosen = item.selected || item.source;
       const klass = item.kind==="red" ? "achcha-underline" : "achcha-discovery-underline";
       html += '<span class="achcha-hit" contenteditable="false" tabindex="0" data-kind="'+item.kind+'" data-index="'+item.index+'"><span class="'+klass+' kn">'+escapeHtmlAchcha(item.source)+'</span>'+optionsHtml(item)+'</span>';
       cursor = item.end;
@@ -1587,8 +1358,6 @@ async function translateAchchaGapWords(){
     editor.innerHTML = html.replace(/\n/g,"<br>");
     editor.dataset.rendered = "true";
   }
-  // Count the editor's plain-text characters before a DOM position. Unlike
-  // Range.toString(), this also accounts for BR and block boundaries.
   function plainTextLength(node) {
     let length = 0;
     const walk = current => {
@@ -1638,8 +1407,6 @@ async function translateAchchaGapWords(){
     achchaMatchState = [];
     achchaDiscoveryState = [];
     document.getElementById("achcha-output")?.classList.add("hidden");
-    // Do not replace the editable DOM during IME composition; doing so can
-    // interrupt Kannada input methods. Flatten once composition is complete.
     if (!event.isComposing) flattenEditor(text);
   });
   editor.addEventListener("compositionend", () => {
@@ -1662,8 +1429,6 @@ async function translateAchchaGapWords(){
     if (!item) return;
     const chosen = option.dataset.word || item.source;
     if (chosen !== item.source) {
-      // Apply the choice to the actual editable source immediately. Merely
-      // changing item.selected only updates the popup and leaves the text intact.
       const before = sourceText;
       if (before.slice(item.start, item.end) !== item.source) {
         sourceText = readPlain(editor).normalize("NFC");
@@ -1716,12 +1481,63 @@ async function translateAchchaGapWords(){
     const originCandidateForms=new Set(discoveryEntries.flatMap(entry=>entry.forms||[]).map(form=>String(form).normalize("NFC")));
     const isOriginCandidate=form=>originCandidateForms.has(String(form||"").normalize("NFC"));
     const lexicon = buildAchchaLexicon(original);
+
+    // Map normalized form -> entry for O(1) exact and inflected stem lookup.
+    const exactEntryByForm = new Map();
+    lexicon.forEach(entry => {
+      (entry.sourceForms || []).forEach(form => {
+        const norm = String(form || "").normalize("NFC");
+        if (norm && norm.length >= 2 && !isExcluded(norm) && !isOriginCandidate(norm) && !exactEntryByForm.has(norm)) {
+          exactEntryByForm.set(norm, entry);
+        }
+      });
+    });
+
+    const occupied = new Array(original.length).fill(false);
+    const getStems = window.KannadaLexiconStore.getStemCandidates || (t => [{ stem: t, suffix: "", inflected: false }]);
+
+    // Pass 1: Scan word tokens so inflected forms like 'ಹಿತಕ್ಕೆ' or 'ಆವಿಷ್ಕಾರಗಳಿಗೆ'
+    // resolve to their base headword and carry over the suffix cleanly.
+    const tokenRegex = /[\u0C80-\u0CFF]+/gu;
+    let tokenMatch;
+    while ((tokenMatch = tokenRegex.exec(original)) !== null) {
+      const token = tokenMatch[0];
+      const at = tokenMatch.index;
+      const end = at + token.length;
+      if (token.length < 2 || isExcluded(token) || isOriginCandidate(token)) continue;
+      let overlap = false;
+      for (let n = at; n < end; n++) if (occupied[n]) { overlap = true; break; }
+      if (overlap) continue;
+
+      for (const cand of getStems(token)) {
+        const entry = exactEntryByForm.get(cand.stem);
+        if (entry) {
+          const candidates = resolveInflectedCandidates(entry, cand.suffix);
+          if (candidates.length) {
+            for (let n = at; n < end; n++) occupied[n] = true;
+            achchaMatchState.push({
+              source: token,
+              matchedStem: cand.stem,
+              matchedSuffix: cand.suffix,
+              inflected: cand.inflected,
+              meaning: entry.meaning || "",
+              candidates,
+              selected: token,
+              start: at,
+              end
+            });
+            break;
+          }
+        }
+      }
+    }
+
+    // Pass 2: Multi-word / remaining exact sourceForms in lexicon.
     const forms = [];
     lexicon.forEach(entry=>(entry.sourceForms||[]).forEach(form=>{
       if(form && form.length>=2 && !isExcluded(form) && !isOriginCandidate(form)) forms.push({form:form.normalize("NFC"),entry});
     }));
     forms.sort((a,b)=>b.form.length-a.form.length);
-    const occupied = new Array(original.length).fill(false);
     const isWord = ch => !!ch && /[\p{L}\p{M}\p{N}_]/u.test(ch);
     const folded = original.toLocaleLowerCase();
     for (const {form,entry} of forms) {
@@ -1734,12 +1550,23 @@ async function translateAchchaGapWords(){
         if(boundary&&!overlap&&!isExcluded(original.slice(at,end))&&!isOriginCandidate(original.slice(at,end))) {
           for(let n=at;n<end;n++)occupied[n]=true;
           const candidates=(entry.candidates||[]).filter(c=>c.word);
-          if(candidates.length) achchaMatchState.push({source:original.slice(at,end),meaning:entry.meaning||"",candidates,selected:original.slice(at,end),start:at,end});
+          if(candidates.length) achchaMatchState.push({
+            source:original.slice(at,end),
+            matchedStem:original.slice(at,end),
+            matchedSuffix:"",
+            inflected:false,
+            meaning:entry.meaning||"",
+            candidates,
+            selected:original.slice(at,end),
+            start:at,
+            end
+          });
         }
         from=at+1;
       }
     }
     achchaMatchState.sort((a,b)=>a.start-b.start);
+
     const blueForms=[];
     discoveryEntries.forEach(entry=>(entry.forms||[]).forEach(form=>{if(form&&!isExcluded(form))blueForms.push({form:form.normalize("NFC"),entry});}));
     blueForms.sort((a,b)=>b.form.length-a.form.length);
@@ -1765,8 +1592,7 @@ async function translateAchchaGapWords(){
     if (!sourceText) await window.findAchchaWords();
     if (!achchaDiscoveryState.length) return;
     const button=document.getElementById("achcha-ai-scan");
-    button.disabled=true;
-    button.textContent="Searching…";
+    if (button) { button.disabled=true; button.textContent="Searching…"; }
     try {
       const unique=[...new Set(achchaDiscoveryState.map(item=>item.source))];
       for (const word of unique) {
@@ -1783,8 +1609,7 @@ async function translateAchchaGapWords(){
       }
       renderEditor();
     } finally {
-      button.disabled=false;
-      button.textContent="AI search";
+      if (button) { button.disabled=false; button.textContent="AI search"; }
     }
   };
 
@@ -1801,9 +1626,11 @@ async function translateAchchaGapWords(){
     edits.forEach(edit=>{result=result.slice(0,edit.start)+edit.replacement+result.slice(edit.end);});
     const output=document.getElementById("achcha-output");
     const field=document.getElementById("achcha-result-text");
-    field.value=result;
-    output.classList.remove("hidden");
-    output.scrollIntoView({behavior:"smooth",block:"nearest"});
+    if (field) field.value=result;
+    if (output) {
+      output.classList.remove("hidden");
+      output.scrollIntoView({behavior:"smooth",block:"nearest"});
+    }
   };
 
   window.clearAchchaInput = function() {

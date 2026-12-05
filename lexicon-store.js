@@ -8,7 +8,6 @@
   let writingIndex = null;
   let initPromise = null;
 
-  // Ordered longest-first so compound plural+case suffixes match before shorter ones.
   const KANNADA_SUFFIXES = [
     "ಗಳೊಂದಿಗೆ",
     "ಗಳನ್ನು",
@@ -47,7 +46,6 @@
           seen.add(key);
           results.push({ stem, suffix, inflected: true });
         }
-        // Account for stems where final 'ು' / 'ಉ' elides before a vowel-initial suffix.
         if (/^[ಅ-ೡ]/.test(suffix)) {
           const uStem = stem + "ು";
           const uKey = uStem + "||" + suffix;
@@ -65,9 +63,7 @@
     const baseWord = normalizeKnToken(candidateWord);
     const cleanSuffix = normalizeKnToken(suffix);
     if (!baseWord || !cleanSuffix) return baseWord;
-    // Avoid double-appending if the candidate already ends with the suffix.
     if (baseWord.endsWith(cleanSuffix)) return baseWord;
-    // Avoid awkward multi-word phrase inflection unless single-word.
     if (/\s/.test(baseWord)) return baseWord;
     if (/^[ಅ-ೡ]/.test(cleanSuffix) && baseWord.endsWith("ು")) {
       return baseWord.slice(0, -1) + cleanSuffix;
@@ -158,7 +154,7 @@
         if (mergedData.schemaVersion !== 1 || !Array.isArray(mergedData.entries) ||
             mergedData.entryCount !== mergedData.entries.length ||
             mergedData.entries.some(row => typeof row.word !== "string" || !row.word.trim() ||
-              typeof row.meaning !== "string" || !Array.isArray(mergedData.entries) ||
+              typeof row.meaning !== "string" || !Array.isArray(row.alternatives) ||
               row.alternatives.some(word => typeof word !== "string" || !word.trim()))) {
           throw new Error("Merged master vocabulary structure or row count is invalid.");
         }
@@ -505,8 +501,6 @@
     if (!writingIndex) return [];
     const query = String(text || "").normalize("NFC");
     const foldedQuery = query.toLocaleLowerCase();
-    // Expand query tokens with stripped suffix/sandhi stems so inflected forms
-    // like 'ಹಿತಕ್ಕೆ' or 'ಆವಿಷ್ಕಾರಗಳಿಗೆ' match base forms like 'ಹಿತ' or 'ಆವಿಷ್ಕಾರ'.
     const expandedNeedles = new Set();
     if (foldedQuery) {
       expandedNeedles.add(foldedQuery);

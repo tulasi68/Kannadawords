@@ -1,5 +1,3 @@
-### 3. Updated `mobile-assistant.js`
-
 /* KannadaWords mobile-first inline assistant for the existing Tab 4 editor.
    Local-only matching: no text is sent to a server while typing. */
 (() => {

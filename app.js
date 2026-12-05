@@ -1,10 +1,3 @@
-
-// Sanskrit-first comparative Kannada vocabulary explorer.
-// Each entry starts with the Sanskrit-derived form used in Kannada, then compares
-// native Kannada, Tamil, Tulu and (only where sourced) Halegannada equivalents.
-
-### 2. Updated `app.js`
-
 // Sanskrit-first comparative Kannada vocabulary explorer.
 // Each entry starts with the Sanskrit-derived form used in Kannada, then compares
 // native Kannada, Tamil, Tulu and (only where sourced) Halegannada equivalents.
@@ -509,12 +502,6 @@ let achchaRedoStack = [];
 let achchaBeforeInputText = null;
 let achchaHistoryReady = false;
 
-function clearAchchaMatchDecorations() {
-  const editor = document.getElementById("achcha-input");
-  if (!editor) return;
-  editor.querySelectorAll(".achcha-hit").forEach(span => span.replaceWith(document.createTextNode(span.textContent || "")));
-  editor.normalize();
-}
 function resetAchchaMatchUI(message = "") {
   achchaMatchState = [];
   const matches = document.getElementById("achcha-matches");
@@ -694,6 +681,7 @@ const projectInfo = {
 };
 function showInfo(key) {
   const panel = document.getElementById("project-info");
+  if (!panel) return;
   if (!key) { panel.classList.add("hidden"); return; }
   const info = projectInfo[key];
   if (!info) return;
@@ -706,8 +694,9 @@ function showInfo(key) {
 window.showInfo = showInfo;
 function toggleSentenceForm() {
   const form = document.getElementById("sentence-form");
+  if (!form) return;
   form.classList.toggle("hidden");
-  if (!form.classList.contains("hidden")) document.getElementById("review-title").focus();
+  if (!form.classList.contains("hidden")) document.getElementById("review-title")?.focus();
 }
 function submitSentenceReview(event) {
   event.preventDefault();
@@ -731,8 +720,6 @@ function submitSentenceReview(event) {
 window.toggleSentenceForm = toggleSentenceForm;
 window.submitSentenceReview = submitSentenceReview;
 
-let landingRows = null;
-let masterRows = null;
 let wordDatasetMode = "unified";
 let unifiedRows = null;
 const wordSearchInput = document.getElementById("word-search");
@@ -775,6 +762,7 @@ function getUserFacingCategories(entry) {
 }
 
 function populateCategoryOptions() {
+  if (!categorySelect) return;
   const selected = categorySelect.value || "all";
   const categories = [...new Set((unifiedRows || []).flatMap(getUserFacingCategories))];
   categories.sort((a,b) => {
@@ -968,7 +956,7 @@ async function loadUnifiedRows() {
 }
 function getFilteredUnifiedRows() {
   if (!unifiedRows) return [];
-  const category = categorySelect.value || "all";
+  const category = categorySelect?.value || "all";
   const query = (wordSearchInput?.value || "").trim().toLocaleLowerCase();
   return unifiedRows.filter(entry =>
     (category === "all" || (entry.categories || [entry.category || "Uncategorized"]).includes(category)) &&
@@ -991,20 +979,24 @@ async function filterAndRender() {
     if (request !== lexiconPageRequest) return;
     votingEntries = pageEntries;
     render(pageEntries,filtered.length);
-    stats.textContent = filtered.length+" entries in one unified word list" +
-      (categorySelect.value === "all" ? "" : " · "+categorySelect.value);
+    if (stats) {
+      stats.textContent = filtered.length+" entries in one unified word list" +
+        ((categorySelect?.value || "all") === "all" ? "" : " · "+categorySelect.value);
+    }
   } catch (error) {
     if (request !== lexiconPageRequest) return;
     votingEntries = [];
-    grid.innerHTML = '<div class="col-span-full rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-800"><strong>Vocabulary could not be loaded.</strong><p class="mt-1">'+escapeHtml(error.message || "Please check your connection.")+'</p><button type="button" class="mt-3 rounded-lg border border-red-300 bg-white px-3 py-2" onclick="filterAndRender()">Retry</button></div>';
-    stats.textContent = "Vocabulary unavailable";
+    if (grid) {
+      grid.innerHTML = '<div class="col-span-full rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-800"><strong>Vocabulary could not be loaded.</strong><p class="mt-1">'+escapeHtml(error.message || "Please check your connection.")+'</p><button type="button" class="mt-3 rounded-lg border border-red-300 bg-white px-3 py-2" onclick="filterAndRender()">Retry</button></div>';
+    }
+    if (stats) stats.textContent = "Vocabulary unavailable";
     updateWordPagination(0);
     console.error("KannadaWords unified lexicon load failed:",error);
   }
 }
 
 window.castVote=castVote; window.toggleImproveForm=toggleImproveForm; window.submitSuggestion=submitSuggestion; window.cancelImproveForm=cancelImproveForm;
-categorySelect.addEventListener("change",() => { currentWordPage = 0; filterAndRender(); });
+categorySelect?.addEventListener("change",() => { currentWordPage = 0; filterAndRender(); });
 wordSearchInput?.addEventListener("input",() => { currentWordPage = 0; filterAndRender(); });
 filterAndRender();
 renderContextual();
@@ -1148,10 +1140,10 @@ function exportCoinageEvaluation() {
   a.href=url; a.download=(result.proposed_coinage||"coinage-evaluation")+".json"; document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
 }
 function resetCoinageForm() {
-  ["coin-source","coin-gloss","coin-candidate"].forEach(id=>document.getElementById(id).value="");
-  ["coin-type","coin-origin","coin-hale-status","coin-meaning-fit","coin-collision","coin-autofail"].forEach(id=>document.getElementById(id).selectedIndex=0);
+  ["coin-source","coin-gloss","coin-candidate"].forEach(id=>{const el=document.getElementById(id);if(el)el.value="";});
+  ["coin-type","coin-origin","coin-hale-status","coin-meaning-fit","coin-collision","coin-autofail"].forEach(id=>{const el=document.getElementById(id);if(el)el.selectedIndex=0;});
   document.querySelectorAll("[data-coin-score]").forEach(el=>el.value="0");
-  const out=document.getElementById("coin-result"); out.textContent=""; out.className="text-sm font-semibold"; window.lastCoinageEvaluation=null;
+  const out=document.getElementById("coin-result"); if(out){out.textContent=""; out.className="text-sm font-semibold";} window.lastCoinageEvaluation=null;
 }
 function renderCoinageRecords() {
   const host=document.getElementById("coinage-records");
@@ -1170,14 +1162,14 @@ function renderCoinageRecords() {
 }
 function showTab(tab) {
   const words=tab==="words", sentences=tab==="sentences", coinages=tab==="coinages", translate=tab==="translate";
-  document.getElementById("words-panel").classList.toggle("hidden",!words);
-  document.getElementById("sentences-panel").classList.toggle("hidden",!sentences);
-  document.getElementById("coinages-panel").classList.toggle("hidden",!coinages);
-  document.getElementById("translate-panel").classList.toggle("hidden",!translate);
-  document.getElementById("word-tab").classList.toggle("main-choice-active",words);
-  document.getElementById("sentence-tab").classList.toggle("main-choice-active",sentences);
-  document.getElementById("coinage-tab").classList.toggle("main-choice-active",coinages);
-  document.getElementById("translate-tab").classList.toggle("main-choice-active",translate);
+  document.getElementById("words-panel")?.classList.toggle("hidden",!words);
+  document.getElementById("sentences-panel")?.classList.toggle("hidden",!sentences);
+  document.getElementById("coinages-panel")?.classList.toggle("hidden",!coinages);
+  document.getElementById("translate-panel")?.classList.toggle("hidden",!translate);
+  document.getElementById("word-tab")?.classList.toggle("main-choice-active",words);
+  document.getElementById("sentence-tab")?.classList.toggle("main-choice-active",sentences);
+  document.getElementById("coinage-tab")?.classList.toggle("main-choice-active",coinages);
+  document.getElementById("translate-tab")?.classList.toggle("main-choice-active",translate);
   if(coinages) renderCoinageRecords();
 }
 window.showTab=showTab;
@@ -1241,14 +1233,17 @@ async function translateAchchaGapWords(){
   groups.get(item.source).push({start:item.start,end:item.end});
  });
  groups.forEach((occurrences,source)=>achchaGapSelectionState.set(source,{occurrences,replacement:source}));
- button.disabled=true;
- results.classList.remove("hidden");
- results.replaceChildren();
- const heading=document.createElement("h3");
- heading.className="text-sm font-semibold text-stone-800 mb-2";
- heading.textContent="ಪದಗಳು ಮತ್ತು ಪರ್ಯಾಯಗಳು · Words & alternatives";
- results.append(heading);
+ if (button) button.disabled=true;
+ if (results) {
+  results.classList.remove("hidden");
+  results.replaceChildren();
+  const heading=document.createElement("h3");
+  heading.className="text-sm font-semibold text-stone-800 mb-2";
+  heading.textContent="ಪದಗಳು ಮತ್ತು ಪರ್ಯಾಯಗಳು · Words & alternatives";
+  results.append(heading);
+ }
  const add=(word,payload,error,index)=>{
+  if (!results) return;
   const card=document.createElement("section");
   card.className="rounded-lg border border-stone-200 bg-white px-3 py-3";
   const source=document.createElement("h4");
@@ -1300,7 +1295,7 @@ async function translateAchchaGapWords(){
   index++;
  }
  if(status)status.textContent=groups.size+" ಪದಗಳ ಪರ್ಯಾಯಗಳು ಸಿದ್ಧವಾಗಿವೆ.";
- button.disabled=false;
+ if (button) button.disabled=false;
 }
 window.translateAchchaGapWords = translateAchchaGapWords;
 
@@ -1482,7 +1477,6 @@ window.translateAchchaGapWords = translateAchchaGapWords;
     const isOriginCandidate=form=>originCandidateForms.has(String(form||"").normalize("NFC"));
     const lexicon = buildAchchaLexicon(original);
 
-    // Map normalized form -> entry for O(1) exact and inflected stem lookup.
     const exactEntryByForm = new Map();
     lexicon.forEach(entry => {
       (entry.sourceForms || []).forEach(form => {
@@ -1496,8 +1490,6 @@ window.translateAchchaGapWords = translateAchchaGapWords;
     const occupied = new Array(original.length).fill(false);
     const getStems = window.KannadaLexiconStore.getStemCandidates || (t => [{ stem: t, suffix: "", inflected: false }]);
 
-    // Pass 1: Scan word tokens so inflected forms like 'ಹಿತಕ್ಕೆ' or 'ಆವಿಷ್ಕಾರಗಳಿಗೆ'
-    // resolve to their base headword and carry over the suffix cleanly.
     const tokenRegex = /[\u0C80-\u0CFF]+/gu;
     let tokenMatch;
     while ((tokenMatch = tokenRegex.exec(original)) !== null) {
@@ -1532,7 +1524,6 @@ window.translateAchchaGapWords = translateAchchaGapWords;
       }
     }
 
-    // Pass 2: Multi-word / remaining exact sourceForms in lexicon.
     const forms = [];
     lexicon.forEach(entry=>(entry.sourceForms||[]).forEach(form=>{
       if(form && form.length>=2 && !isExcluded(form) && !isOriginCandidate(form)) forms.push({form:form.normalize("NFC"),entry});

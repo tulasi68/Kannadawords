@@ -1,64 +1,39 @@
 # KannadaWords — ಕನ್ನಡ ದೇಸಿ
 
-KannadaWords is a Kannada vocabulary and writing-support project. It helps writers recognise Sanskrit-derived vocabulary in Kannada and discover suitable native Kannada / Dravidian alternatives, with attention to meaning, context, historical evidence and editorial confidence.
+KannadaWords is the **main vocabulary and native-Kannada rewriting application**. It helps writers explore Sanskrit-derived Kannada vocabulary and choose suitable native Kannada / Dravidian alternatives, with attention to meaning, context, historical evidence and editorial confidence.
 
-The project has two connected experiences:
+**Live application:** https://kannadawords.vercel.app/
 
-1. **KannadaWords vocabulary studio** — explore words, meanings, alternatives and comparative evidence.
-2. **KannadaWords Writing Assistant** — a Grammarly-like browser writing assistant that identifies Sanskrit-derived words while a person writes Kannada, underlines them, and offers contextual native-Kannada replacements.
+This repository owns the curated vocabulary, its evidence and editorial workflow, and the main KannadaWords web application. It is the source of truth for vocabulary data.
 
-The Writing Assistant is an extension of KannadaWords, not a replacement for the existing website.
+## Two related projects — different jobs
 
-## Product vision: Grammarly for Kannada vocabulary
+KannadaWords and the browser extension are connected, but they are not the same product:
 
-The central interaction is inline vocabulary assistance, not automatic paragraph rewriting.
+1. **KannadaWords (this repository):** the full vocabulary application. Users can search and study entries, compare alternatives and evidence, and use the existing **“ಅಚ್ಚ ಕನ್ನಡದಲ್ಲಿ ಮರುಹೇಳಿ” / “Rewrite in Native Kannada”** experience to rewrite selected passages.
+2. **KannadaWords Browser Writing Assistant** ([separate repository](https://github.com/tulasi68/kannada-browser-extension)): a lightweight companion for supported browser editors. Its intended first workflow is word-level assistance: identify a word covered by the curated vocabulary, show its approved alternatives, and replace it only when the writer explicitly chooses one.
 
-A writer types normally in a supported web editor. KannadaWords identifies words in the text that are listed as Sanskrit-derived or otherwise marked for editorial review. It places a subtle underline beneath those words. When the writer points to or clicks an underlined word, a small suggestion panel appears with appropriate Kannada alternatives. The writer chooses whether to replace the word.
+The extension is **not** the KannadaWords website, a second vocabulary project, a general grammar checker, or an automatic paragraph rewriter. It should reuse the vocabulary and approved suggestion data maintained here.
 
-Example (illustrative):
+## Product principles
 
-- Written word: **ಸಮಸ್ಯೆ**
-- Possible alternatives: **ತೊಡಕು**, **ಇಕ್ಕಟ್ಟು**
-- The writer chooses the alternative that best preserves the intended meaning and tone.
+- Preserve meaning, sentence structure, punctuation and formatting.
+- Never silently replace a writer's text. Replacement requires an explicit choice.
+- Never invent a native equivalent. Use the curated vocabulary; show multiple alternatives when the entry is ambiguous.
+- Keep editorial status and evidence visible where relevant. A contributor proposal or uncertain candidate must not be presented as verified.
+- Keep the user's writing private. Local matching is preferred; do not transmit text merely because someone is typing.
 
-The extension must never replace text automatically. A suggestion is only applied after the writer explicitly chooses it. The original sentence and surrounding text should remain unchanged.
+## Relationship with the browser extension
 
-### Intended user experience
+The two projects have complementary responsibilities:
 
-1. **Write:** The user types Kannada normally in a supported editor.
-2. **Identify:** KannadaWords recognises Sanskrit-derived words and relevant inflected forms.
-3. **Underline:** Recognised words receive a subtle, non-disruptive underline, similar to a writing assistant's spelling or grammar marks.
-4. **Inspect:** Hovering over or clicking an underline opens a suggestion popover anchored to that word.
-5. **Choose:** The popover shows one or more alternatives, with short context notes or confidence labels where useful.
-6. **Replace:** Clicking an alternative replaces only that word or inflected form, preserving the rest of the text.
-7. **Dismiss:** The user can ignore or dismiss a suggestion without changing the text.
+- This repository remains authoritative for vocabulary records, candidate alternatives, meanings, evidence, review status and the full-passage rewrite experience.
+- The extension repository owns browser integration, editor detection, underlines, suggestion popovers and safe word-level replacement.
+- The extension should consume a generated, versioned vocabulary payload or a stable shared data contract from this project. It must not maintain an independently curated or conflicting dictionary.
+- The extension's first target is Chrome support for ordinary text inputs, textareas and compatible contenteditable editors. Complex editors require separate compatibility testing.
+- The initial extension rollout is deliberately limited. Start with one or two editor types, validate them with real Kannada writing, and expand only after reliable behaviour is demonstrated.
 
-The interface should be keyboard-accessible as well as mouse-accessible. Hover must not be the only way to open suggestions; click and keyboard focus should also work.
-
-### Word recognition and inflection
-
-Matching only the exact dictionary headword is insufficient. The assistant should recognise common Kannada inflections, for example:
-
-- ಸಮಸ್ಯೆ
-- ಸಮಸ್ಯೆಯನ್ನು
-- ಸಮಸ್ಯೆಗಳು
-- ಸಮಸ್ಯೆಯಿಂದ
-- ಸಮಸ್ಯೆಗಳಿಗೆ
-
-A replacement must fit the grammatical role and inflection of the original word. The system should not blindly substitute a headword into a sentence. Where a safe inflected equivalent cannot be determined, it should show the base alternative with an uncertainty note or ask the context service for help.
-
-Word boundaries, punctuation, Kannada combining marks, spacing and mixed Kannada/English text must be handled carefully. The assistant should avoid false matches inside unrelated words.
-
-## Relationship with the existing KannadaWords website
-
-The current vocabulary studio and its existing tabs remain in place.
-
-- The existing **Tab 4 — “ಅಚ್ಚ ಕನ್ನಡದಲ್ಲಿ ಮರುಹೇಳಿ” / “Rewrite in Native Kannada”** remains the full-sentence and full-paragraph rewriting experience.
-- The browser extension provides inline, word-level suggestions while the user writes in other web editors.
-- Both experiences should ultimately use the same vocabulary data, matching rules, editorial status and AI service contract.
-- The extension must not become a separate dictionary with a second, inconsistent copy of the word list.
-
-Tab 4 and the extension serve complementary purposes: Tab 4 rewrites a passage; the extension helps the writer make individual vocabulary choices in place.
+The website's passage-rewriting feature and the extension's word-level assistant must remain distinct. Do not route every extension match through the paragraph rewrite service.
 
 ## Vocabulary, evidence and editorial standards
 
@@ -138,13 +113,13 @@ Do not put provider secrets or model credentials in extension code. Keep inferen
 
 ## Current implementation status
 
-The repository contains an early Chrome extension preview under `extension/`.
+The `extension/` directory in this repository is not the standalone browser extension project. The maintained companion extension lives in [tulasi68/kannada-browser-extension](https://github.com/tulasi68/kannada-browser-extension). Check that repository's README for its current implementation status. The main KannadaWords application remains the vocabulary and full-passage rewriting experience.
 
 Preview 0.1 currently provides a floating **ಅಚ್ಚ ಕನ್ನಡದಲ್ಲಿ ಮರುಬರೆಯಿರಿ** action for selected Kannada text in supported fields. It sends the selected passage to the existing Cloudflare Worker and lets the user review, copy or explicitly replace the selection.
 
 **This preview is not yet the intended Grammarly-like inline assistant.** It does not yet underline individual Sanskrit-derived words or show a word-level suggestion popover. It also currently sends an empty lexicon array, so it does not yet have the same reviewed vocabulary assistance as Tab 4.
 
-The next implementation should focus on the inline word-level experience described above. Do not treat the preview's floating rewrite button as the final product design.
+The browser companion's next implementation should focus on safe word-level suggestions. Do not confuse its editor integration with the full-passage rewrite feature in this application.
 
 ## Development roadmap
 

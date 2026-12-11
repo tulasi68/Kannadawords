@@ -67075,10 +67075,11 @@
     },
     {
       "word": "ಅಂಕುಶ",
-      "meaning": "Elephant goad / Restraint",
+      "meaning": "Elephant goad / Restraint / Goad",
       "alternatives": [
         "ಆನೆಗೋಲು",
-        "ತೊಡಕುಗೋಲು"
+        "ತೊಡಕುಗೋಲು",
+        "ಅಂಕುಶ"
       ]
     },
     {
@@ -67624,10 +67625,13 @@
     },
     {
       "word": "ಅಜ್ಞಾತ",
-      "meaning": "Unknown / Undisclosed",
+      "meaning": "Unknown / Undisclosed / Unknown person / Stranger",
       "alternatives": [
         "ತಿಳಿಯದ ತಾಣ",
-        "ಮರೆಯಾಗಿರುವಿಕೆ"
+        "ಮರೆಯಾಗಿರುವಿಕೆ",
+        "ತಿಳಿಯದವನು",
+        "ಅಪರಿಚಿತ",
+        "ಗುರುತಿಲ್ಲದವನು"
       ]
     },
     {
@@ -67948,10 +67952,13 @@
     },
     {
       "word": "ಅನುಕೂಲತೆ",
-      "meaning": "Suitability / Adaptability",
+      "meaning": "Suitability / Adaptability / Convenience / Suitability",
       "alternatives": [
         "ಒಗ್ಗುವಂಥದು",
-        "ಹೊಂದಿಕೊಳ್ಳುವಿಕೆ"
+        "ಹೊಂದಿಕೊಳ್ಳುವಿಕೆ",
+        "ಅನುಕೂಲ",
+        "ವೀಲು",
+        "ಒಗ್ಗುವಿಕೆ"
       ]
     },
     {
@@ -67998,10 +68005,12 @@
     },
     {
       "word": "ಅಪವಾದ",
-      "meaning": "Blame / Accusation / Exception",
+      "meaning": "Blame / Accusation / Exception / Blame / Scandal",
       "alternatives": [
         "ದೂಷಣೆ",
-        "ಕೆಟ್ಟ ಮಾತು"
+        "ಕೆಟ್ಟ ಮಾತು",
+        "ಕಳಂಕ",
+        "ಸುಳ್ಳು ಆಪಾದನೆ"
       ]
     },
     {
@@ -71407,11 +71416,13 @@
     },
     {
       "word": "ಅನ್ಯ",
-      "meaning": "Other / Different / Foreign",
+      "meaning": "Other / Different / Foreign / Outsider / Stranger",
       "alternatives": [
         "ಬೇರೆ",
         "ಇತರ",
-        "ಮತ್ತೊಂದು"
+        "ಮತ್ತೊಂದು",
+        "ಬೇರೆಯವನು",
+        "ಇತರನು"
       ]
     },
     {

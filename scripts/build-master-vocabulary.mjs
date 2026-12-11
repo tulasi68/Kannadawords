@@ -179,6 +179,27 @@ addMergedMasterCsv();
 // Newspaper-extracted words are kept as a separate, traceable source collection.
 // Repeated source words have already been consolidated; exact source matches merge
 // their distinct alternatives into the existing master vocabulary record.
+// User-supplied English-gloss vocabulary is an additive source.
+// Exact source-word duplicates are deliberately skipped; existing records are never overwritten.
+const additionalPath = path.join(root,"additional-vocabulary.json");
+if (fs.existsSync(additionalPath)) {
+  const additional = readJson("additional-vocabulary.json");
+  if (additional.schemaVersion !== 1 || additional.sourceFile !== "kannada_vocabulary_with_english_meanings.txt" ||
+      !Array.isArray(additional.entries) || additional.entryCount !== additional.entries.length) {
+    throw new Error("Additional vocabulary source structure or row count is invalid.");
+  }
+  const additionalSeen = new Set();
+  for (const row of additional.entries) {
+    const word = String(row.word || "").trim().normalize("NFC");
+    if (!word || additionalSeen.has(word) || !Array.isArray(row.alternatives) || !row.alternatives.length) {
+      throw new Error("Additional vocabulary contains an empty/duplicate word or invalid alternatives: " + word);
+    }
+    additionalSeen.add(word);
+    if (merged.has(word)) continue;
+    add(word, row.meaning, row.alternatives);
+  }
+}
+
 const newspaperPath = path.join(root,"newspaper-vocabulary.json");
 if (fs.existsSync(newspaperPath)) {
   const newspaper = readJson("newspaper-vocabulary.json");

@@ -139,8 +139,8 @@
       try {
         const landingUrl = new URL("../landing-words.json", base);
         const landingData = await getJson(landingUrl, "no-cache");
-        if (!Array.isArray(landingData) || landingData.length !== 173 ||
-            landingData.some(row => !Array.isArray(row) || row.length !== 6)) {
+        if (!Array.isArray(landingData) ||
+            landingData.some(row => !Array.isArray(row) || row.length !== 6 || row.some(value => typeof value !== "string"))) {
           throw new Error("Landing vocabulary structure or row count is invalid.");
         }
         landingWritingIndex = buildLandingWritingIndex(landingData);

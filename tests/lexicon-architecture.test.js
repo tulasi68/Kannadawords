@@ -22,13 +22,15 @@ test("unified word list includes the canonical lexicon and preserves signboard p
   assert.match(app,/a === "Public Signboards"/);
 });
 
-test("the 173 civic, media and education entries remain in the unified collection", () => {
+test("the civic, media and education collection preserves all appended landing entries", () => {
   const app = read("app.js");
   const rows = JSON.parse(read("landing-words.json"));
-  assert.equal(rows.length,173);
+  assert.ok(rows.length >= 173);
+  assert.ok(rows.every(row => Array.isArray(row) && row.length === 6 && row.every(value => typeof value === "string")));
+  assert.equal(new Set(rows.map(row => row[0])).size, rows.length);
   assert.ok(app.includes('fetch("./landing-words.json"'));
   assert.match(app,/const landingEntries = landingData\.map/);
-});
+});;
 
 test("textbook words are added as a separate unreviewed category", () => {
   const app = read("app.js");

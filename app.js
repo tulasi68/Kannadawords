@@ -801,8 +801,8 @@ async function loadUnifiedRows() {
       masterData.entries.some(row => !row.id || !Array.isArray(row.fields) || row.fields.length !== 8)) {
     throw new Error("The master word list failed its integrity check.");
   }
-  if (!Array.isArray(landingData) || landingData.length !== 173 ||
-      landingData.some(row => !Array.isArray(row) || row.length !== 6)) {
+  if (!Array.isArray(landingData) ||
+      landingData.some(row => !Array.isArray(row) || row.length !== 6 || row.some(value => typeof value !== "string"))) {
     throw new Error("The civic, media and education list failed its integrity check.");
   }
   if (textbookData.schemaVersion !== 1 || textbookData.sourceFile !== "newwords.txt" ||

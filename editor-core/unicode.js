@@ -49,11 +49,26 @@
     }
   }
 
+  function mergeKannadaConjuncts(segments) {
+    const merged = [];
+    for (const segment of segments) {
+      const previous = merged[merged.length - 1] || "";
+      const previousEndsInVirama = /\\u0CCD[\\u200C\\u200D]?$/u.test(previous);
+      const startsWithKannadaConsonant = /^[\\u0C95-\\u0CB9\\u0CDE]/u.test(segment);
+      if (previousEndsInVirama && startsWithKannadaConsonant) {
+        merged[merged.length - 1] += segment;
+      } else {
+        merged.push(segment);
+      }
+    }
+    return merged;
+  }
+
   function splitGraphemes(value) {
     const text = normalizeText(value);
     if (!text) return [];
     if (segmenter) {
-      return Array.from(segmenter.segment(text), item => item.segment);
+      return mergeKannadaConjuncts(Array.from(segmenter.segment(text), item => item.segment));
     }
 
     // Conservative fallback for older runtimes: keep combining marks,

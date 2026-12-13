@@ -1,6 +1,6 @@
-const test = require("node:test");
-const assert = require("node:assert/strict");
-const Unicode = require("../editor-core/unicode.js");
+import test from "node:test";
+import assert from "node:assert/strict";
+import Unicode from "../editor-core/unicode.js";
 
 test("normalizes line endings and canonical Unicode to NFC", () => {
   assert.equal(Unicode.normalizeText("one\r\ntwo\rthree"), "one\ntwo\nthree");

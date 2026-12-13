@@ -53,8 +53,14 @@
     const merged = [];
     for (const segment of segments) {
       const previous = merged[merged.length - 1] || "";
-      const previousEndsInVirama = /\\u0CCD[\\u200C\\u200D]?$/u.test(previous);
-      const startsWithKannadaConsonant = /^[\\u0C95-\\u0CB9\\u0CDE]/u.test(segment);
+      const previousLast = previous.at(-1) || "";
+      const previousBeforeJoiner = previousLast === "\u200C" || previousLast === "\u200D"
+        ? previous.slice(0, -1).at(-1) || ""
+        : previousLast;
+      const previousEndsInVirama = previousBeforeJoiner === "\u0CCD";
+      const firstCodePoint = segment.codePointAt(0);
+      const startsWithKannadaConsonant =
+        (firstCodePoint >= 0x0C95 && firstCodePoint <= 0x0CB9) || firstCodePoint === 0x0CDE;
       if (previousEndsInVirama && startsWithKannadaConsonant) {
         merged[merged.length - 1] += segment;
       } else {

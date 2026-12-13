@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "entryCount": 8575,
+  "entryCount": 8865,
   "entries": [
     {
       "word": "ಕ್ಷೀರ",
@@ -72701,6 +72701,2181 @@
       "alternatives": [
         "ಗುಂಡಿಗೆ ಬಡಿತ",
         "ಎದೆನಡುಕ"
+      ]
+    },
+    {
+      "word": "ಸುಂಕ",
+      "meaning": "Toll / Duty / Fee",
+      "alternatives": [
+        "ತೆರಿಗೆ",
+        "ದಾರಿಗಪ್ಪ"
+      ]
+    },
+    {
+      "word": "ಖಜಾನೆ",
+      "meaning": "Treasury",
+      "alternatives": [
+        "ಬೊಕ್ಕಸ"
+      ]
+    },
+    {
+      "word": "ವಜಾ",
+      "meaning": "Dismissal / Cancellation",
+      "alternatives": [
+        "ತೆಗೆದುಹಾಕುವಿಕೆ",
+        "ರದ್ದು"
+      ]
+    },
+    {
+      "word": "ಅಮಾನತು",
+      "meaning": "Suspension",
+      "alternatives": [
+        "ತಡೆಹಿಡಿಯುವಿಕೆ",
+        "ನಿಲ್ಲಿಸುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಬಡ್ತಿ",
+      "meaning": "Promotion",
+      "alternatives": [
+        "ಮೇಲೇರಿಕೆ",
+        "ಏಳಿಗೆ"
+      ]
+    },
+    {
+      "word": "ಸಾರ್ವಭೌಮತ್ವ",
+      "meaning": "Sovereignty",
+      "alternatives": [
+        "ಸ್ವತಂತ್ರ ಆಳ್ವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ವಸಾಹತು",
+      "meaning": "Colony",
+      "alternatives": [
+        "ನೆಲೆವೀಡು",
+        "ಪರದೇಶದ ಹಿಡಿತದ ನೆಲ"
+      ]
+    },
+    {
+      "word": "ಕಾಂತ",
+      "meaning": "Magnet",
+      "alternatives": [
+        "ಸೆಳೆಗಲ್ಲು"
+      ]
+    },
+    {
+      "word": "ಗುರುತ್ವ",
+      "meaning": "Gravity",
+      "alternatives": [
+        "ನೆಲಸೆಳೆತ",
+        "ಭೂಮಿಯ ಸೆಳೆತ"
+      ]
+    },
+    {
+      "word": "ದ್ರವ",
+      "meaning": "Liquid",
+      "alternatives": [
+        "ಹರಿವ ವಸ್ತು"
+      ]
+    },
+    {
+      "word": "ಅನಿಲ",
+      "meaning": "Gas",
+      "alternatives": [
+        "ಗಾಳಿರೂಪ",
+        "ಆವಿ"
+      ]
+    },
+    {
+      "word": "ಆವಿ",
+      "meaning": "Steam / Vapour",
+      "alternatives": [
+        "ಹಬೆ",
+        "ಉಗಿ"
+      ]
+    },
+    {
+      "word": "ಧಾತು",
+      "meaning": "Element",
+      "alternatives": [
+        "ಒಂದೇ ಬಗೆಯ ತಿರುಳಿನ ವಸ್ತು"
+      ]
+    },
+    {
+      "word": "ಸಂಯುಕ್ತ",
+      "meaning": "Compound",
+      "alternatives": [
+        "ಬೆರಕೆವಸ್ತು",
+        "ಕೂಡುವಸ್ತು"
+      ]
+    },
+    {
+      "word": "ಕ್ಷಾರ",
+      "meaning": "Alkali / Base",
+      "alternatives": [
+        "ಉಪ್ಪಿನ ಗುಣದ ವಸ್ತು"
+      ]
+    },
+    {
+      "word": "ಅಲೋಹ",
+      "meaning": "Non-metal",
+      "alternatives": [
+        "ಲೋಹವಲ್ಲದ ವಸ್ತು"
+      ]
+    },
+    {
+      "word": "ಗಣಿ",
+      "meaning": "Mine",
+      "alternatives": [
+        "ಅಗೆತದ ನೆಲ"
+      ]
+    },
+    {
+      "word": "ಪಳೆಯುಳಿಕೆ",
+      "meaning": "Fossil",
+      "alternatives": [
+        "ಕಲ್ಲಾದ ಹಳೆಯ ಕುರುಹು"
+      ]
+    },
+    {
+      "word": "ಜೀವಕೋಶ",
+      "meaning": "Cell",
+      "alternatives": [
+        "ಜೀವದ ಕಣ"
+      ]
+    },
+    {
+      "word": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ",
+      "meaning": "Photosynthesis",
+      "alternatives": [
+        "ಬೆಳಕಿನಿಂದ ಆಹಾರ ತಯಾರಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಮೊಳಕೆ",
+      "meaning": "Germination / Sprout",
+      "alternatives": [
+        "ಮೊಳೆಯುವಿಕೆ",
+        "ಚಿಗುರು"
+      ]
+    },
+    {
+      "word": "ಪರಿಸರ ವ್ಯವಸ್ಥೆ",
+      "meaning": "Ecosystem",
+      "alternatives": [
+        "ಸುತ್ತಣದ ಬದುಕು ವ್ಯವಸ್ಥೆ"
+      ]
+    },
+    {
+      "word": "ಜ್ವಾಲಾಮುಖಿ",
+      "meaning": "Volcano",
+      "alternatives": [
+        "ಬೆಂಕಿಬೆಟ್ಟ",
+        "ಕೆಂಡ ಉಗುಳುವ ಬೆಟ್ಟ"
+      ]
+    },
+    {
+      "word": "ಮಳೆಬಿಲ್ಲು",
+      "meaning": "Rainbow",
+      "alternatives": [
+        "ಕಾಮನಬಿಲ್ಲು",
+        "ಇಂದ್ರಧನುಸ್ಸು"
+      ]
+    },
+    {
+      "word": "ನಕ್ಷತ್ರಪುಂಜ",
+      "meaning": "Constellation",
+      "alternatives": [
+        "ಚುಕ್ಕೆಗಳ ಗುಂಪು",
+        "ತಾರೆಗಳ ಗೊಂಚಲು"
+      ]
+    },
+    {
+      "word": "ಆಕಾಶಗಂಗೆ",
+      "meaning": "Milky Way",
+      "alternatives": [
+        "ಹಾಲುಹಾದಿ",
+        "ತಾರೆಗಳ ಹಾದಿ"
+      ]
+    },
+    {
+      "word": "ಸೌರವ್ಯೂಹ",
+      "meaning": "Solar System",
+      "alternatives": [
+        "ನೇಸರನ ಬಳಗ",
+        "ಸೂರ್ಯನ ಕುಟುಂಬ"
+      ]
+    },
+    {
+      "word": "ಗಾಯ",
+      "meaning": "Wound / Injury",
+      "alternatives": [
+        "ಹುಣ್ಣು",
+        "ಏಟು",
+        "ಪೆಟ್ಟು"
+      ]
+    },
+    {
+      "word": "ನೋವು",
+      "meaning": "Pain",
+      "alternatives": [
+        "ಬೇನೆ",
+        "ಸಂಕಟ",
+        "ಉರಿ"
+      ]
+    },
+    {
+      "word": "ಕೆಮ್ಮು",
+      "meaning": "Cough",
+      "alternatives": [
+        "ಕೆಮ್ಮು",
+        "ಗಂಟಲು ಕೆರೆತ"
+      ]
+    },
+    {
+      "word": "ತಲೆನೋವು",
+      "meaning": "Headache",
+      "alternatives": [
+        "ತಲೆಬೇನೆ",
+        "ಮಂಡೆನೋವು"
+      ]
+    },
+    {
+      "word": "ಹೊಟ್ಟೆನೋವು",
+      "meaning": "Stomach ache",
+      "alternatives": [
+        "ಹೊಟ್ಟೆಬೇನೆ",
+        "ಕಿಬ್ಬೊಟ್ಟೆ ನೋವು"
+      ]
+    },
+    {
+      "word": "ವಾಂತಿ",
+      "meaning": "Vomiting",
+      "alternatives": [
+        "ಕಕ್ಕುವಿಕೆ",
+        "ಓಕರಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಭೇದಿ",
+      "meaning": "Diarrhea",
+      "alternatives": [
+        "ಹೊಟ್ಟೆಹೋಗುವಿಕೆ",
+        "ನೀರಿನ ಹೊಟ್ಟೆಹೋಗುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಮಲಬದ್ಧತೆ",
+      "meaning": "Constipation",
+      "alternatives": [
+        "ಹೊಟ್ಟೆಕಟ್ಟುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ರಕ್ತಹೀನತೆ",
+      "meaning": "Anemia",
+      "alternatives": [
+        "ನೆತ್ತರು ಕೊರತೆ"
+      ]
+    },
+    {
+      "word": "ಪಾರ್ಶ್ವವಾಯು",
+      "meaning": "Paralysis",
+      "alternatives": [
+        "ಮೈಬಿದ್ದುಹೋಗುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಮಲೇರಿಯಾ",
+      "meaning": "Malaria",
+      "alternatives": [
+        "ಮಲೇರಿಯಾ ಜ್ವರ"
+      ]
+    },
+    {
+      "word": "ಕಾಮಾಲೆ",
+      "meaning": "Jaundice",
+      "alternatives": [
+        "ಹಳದಿ ಬೇನೆ"
+      ]
+    },
+    {
+      "word": "ವಾಸನೆ",
+      "meaning": "Smell",
+      "alternatives": [
+        "ಕಂಪು"
+      ]
+    },
+    {
+      "word": "ಮಿದುಳು",
+      "meaning": "Brain",
+      "alternatives": [
+        "ತಲೆಯೊಳಗಿನ ತಿರುಳು"
+      ]
+    },
+    {
+      "word": "ನರ",
+      "meaning": "Nerve",
+      "alternatives": [
+        "ನರ",
+        "ಮೈಯ ಎಳೆ"
+      ]
+    },
+    {
+      "word": "ಮೂಳೆ",
+      "meaning": "Bone",
+      "alternatives": [
+        "ಎಲುಬು"
+      ]
+    },
+    {
+      "word": "ಕೀಲು",
+      "meaning": "Joint",
+      "alternatives": [
+        "ಎಲುಬು ಕೂಡುವೆಡೆ"
+      ]
+    },
+    {
+      "word": "ಮಾಂಸಖಂಡ",
+      "meaning": "Muscle",
+      "alternatives": [
+        "ಮಾಂಸದ ಕಟ್ಟು"
+      ]
+    },
+    {
+      "word": "ರೋಮ",
+      "meaning": "Body hair",
+      "alternatives": [
+        "ಕೂದಲು",
+        "ಮೈಗೂದಲು"
+      ]
+    },
+    {
+      "word": "ಉಗುರು",
+      "meaning": "Nail",
+      "alternatives": [
+        "ಉಗುರು"
+      ]
+    },
+    {
+      "word": "ಹಲ್ಲು",
+      "meaning": "Tooth",
+      "alternatives": [
+        "ಹಲ್ಲು"
+      ]
+    },
+    {
+      "word": "ನಾಲಿಗೆ",
+      "meaning": "Tongue",
+      "alternatives": [
+        "ನಾಲಗೆ"
+      ]
+    },
+    {
+      "word": "ಗಂಟಲು",
+      "meaning": "Throat",
+      "alternatives": [
+        "ಕೊರಳು",
+        "ಗಂಟಲು"
+      ]
+    },
+    {
+      "word": "ಶ್ವಾಸಕೋಶ",
+      "meaning": "Lung",
+      "alternatives": [
+        "ಉಸಿರುಚೀಲ"
+      ]
+    },
+    {
+      "word": "ಯಕೃತ್ತು",
+      "meaning": "Liver",
+      "alternatives": [
+        "ಕಲಿಜ"
+      ]
+    },
+    {
+      "word": "ಮೂತ್ರಪಿಂಡ",
+      "meaning": "Kidney",
+      "alternatives": [
+        "ನೆತ್ತರು ಸೋಸುವ ಅಂಗ"
+      ]
+    },
+    {
+      "word": "ಕರುಳು",
+      "meaning": "Intestine",
+      "alternatives": [
+        "ಕರುಳು"
+      ]
+    },
+    {
+      "word": "ಪೂರ್ವಜರು",
+      "meaning": "Ancestors",
+      "alternatives": [
+        "ಹಿರಿಯರು",
+        "ಹಿಂದಿನವರು",
+        "ತಾತ-ಮುತ್ತಾತಂದಿರು"
+      ]
+    },
+    {
+      "word": "ವಂಶಸ್ಥರು",
+      "meaning": "Descendants",
+      "alternatives": [
+        "ಮುಂದಿನ ತಲೆಮಾರು"
+      ]
+    },
+    {
+      "word": "ದಂಪತಿ",
+      "meaning": "Couple",
+      "alternatives": [
+        "ಗಂಡಹೆಂಡತಿ",
+        "ಜೋಡಿ"
+      ]
+    },
+    {
+      "word": "ಪಿತಾಮಹ",
+      "meaning": "Paternal grandfather",
+      "alternatives": [
+        "ತಾತ",
+        "ಅಜ್ಜ"
+      ]
+    },
+    {
+      "word": "ಪಿತಾಮಹಿ",
+      "meaning": "Paternal grandmother",
+      "alternatives": [
+        "ಅಜ್ಜಿ",
+        "ಅವ್ವ"
+      ]
+    },
+    {
+      "word": "ಮಾತಾಮಹ",
+      "meaning": "Maternal grandfather",
+      "alternatives": [
+        "ತಾಯಿಯ ತಂದೆ",
+        "ತಾತ"
+      ]
+    },
+    {
+      "word": "ಮಾತಾಮಹಿ",
+      "meaning": "Maternal grandmother",
+      "alternatives": [
+        "ತಾಯಿಯ ತಾಯಿ",
+        "ಅಜ್ಜಿ"
+      ]
+    },
+    {
+      "word": "ಮಾವ",
+      "meaning": "Uncle / Father-in-law",
+      "alternatives": [
+        "ಮಾವ",
+        "ಸೋದರಮಾವ"
+      ]
+    },
+    {
+      "word": "ಅತ್ತೆ",
+      "meaning": "Aunt / Mother-in-law",
+      "alternatives": [
+        "ಅತ್ತೆ",
+        "ಸೋದರತ್ತೆ"
+      ]
+    },
+    {
+      "word": "ಅಳಿಯ",
+      "meaning": "Son-in-law / Nephew",
+      "alternatives": [
+        "ಅಳಿಯ",
+        "ಸೋದರಳಿಯ"
+      ]
+    },
+    {
+      "word": "ಸೊಸೆ",
+      "meaning": "Daughter-in-law / Niece",
+      "alternatives": [
+        "ಸೊಸೆ",
+        "ಸೋದರಸೊಸೆ"
+      ]
+    },
+    {
+      "word": "ಬಾಂಧವ್ಯ",
+      "meaning": "Relationship / Bond",
+      "alternatives": [
+        "ನಂಟು"
+      ]
+    },
+    {
+      "word": "ಹಬ್ಬ",
+      "meaning": "Festival",
+      "alternatives": [
+        "ಹಬ್ಬ",
+        "ಸಂಭ್ರಮ"
+      ]
+    },
+    {
+      "word": "ಅತಿಥಿಸತ್ಕಾರ",
+      "meaning": "Hospitality",
+      "alternatives": [
+        "ನೆಂಟರ ಆದರ"
+      ]
+    },
+    {
+      "word": "ಕಾದಂಬರಿ",
+      "meaning": "Novel",
+      "alternatives": [
+        "ನೀಳ್ಗತೆ",
+        "ದೊಡ್ಡ ಕತೆ"
+      ]
+    },
+    {
+      "word": "ನಟ",
+      "meaning": "Actor",
+      "alternatives": [
+        "ಆಟಗಾರ",
+        "ವೇಷಧಾರಿ"
+      ]
+    },
+    {
+      "word": "ನಟಿ",
+      "meaning": "Actress",
+      "alternatives": [
+        "ವೇಷ ಹಾಕುವವಳು"
+      ]
+    },
+    {
+      "word": "ಚಿತ್ರಕಾರ",
+      "meaning": "Painter / Artist",
+      "alternatives": [
+        "ಚಿತ್ರ ಬರೆಯುವವರು",
+        "ಬಣ್ಣಗಾರ"
+      ]
+    },
+    {
+      "word": "ಬಡವ",
+      "meaning": "Poor person",
+      "alternatives": [
+        "ಬಡವ",
+        "ಇಲ್ಲದವನು"
+      ]
+    },
+    {
+      "word": "ಕಚ್ಚಾವಸ್ತು",
+      "meaning": "Raw material",
+      "alternatives": [
+        "ಹಸಿ ಸರಕು"
+      ]
+    },
+    {
+      "word": "ಅಡಮಾನ",
+      "meaning": "Mortgage / Pledge",
+      "alternatives": [
+        "ಒತ್ತೆ",
+        "ಇಡುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಸಾಗಣೆ",
+      "meaning": "Transport",
+      "alternatives": [
+        "ಹೊತ್ತೊಯ್ಯುವಿಕೆ",
+        "ಸಾಗಾಟ"
+      ]
+    },
+    {
+      "word": "ಬೆಳೆ",
+      "meaning": "Crop",
+      "alternatives": [
+        "ಬೆಳೆ",
+        "ಫಸಲು"
+      ]
+    },
+    {
+      "word": "ಗೊಬ್ಬರ",
+      "meaning": "Fertilizer / Manure",
+      "alternatives": [
+        "ನೆಲದ ಬಲ"
+      ]
+    },
+    {
+      "word": "ಕಟಾವು",
+      "meaning": "Harvest",
+      "alternatives": [
+        "ಕೊಯ್ಲು"
+      ]
+    },
+    {
+      "word": "ಮೀನುಗಾರಿಕೆ",
+      "meaning": "Fisheries",
+      "alternatives": [
+        "ಮೀನು ಹಿಡಿಯುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ನೇಕಾರಿಕೆ",
+      "meaning": "Weaving",
+      "alternatives": [
+        "ನೇಯ್ಗೆ"
+      ]
+    },
+    {
+      "word": "ಕುಂಬಾರಿಕೆ",
+      "meaning": "Pottery",
+      "alternatives": [
+        "ಮಡಕೆ ಮಾಡುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಕಮ್ಮಾರಿಕೆ",
+      "meaning": "Blacksmithy",
+      "alternatives": [
+        "ಕಬ್ಬಿಣದ ಕೆಲಸ"
+      ]
+    },
+    {
+      "word": "ಬಡಗಿ",
+      "meaning": "Carpenter",
+      "alternatives": [
+        "ಮರಗೆಲಸದವನು"
+      ]
+    },
+    {
+      "word": "ಅಕ್ಕಸಾಲಿಗ",
+      "meaning": "Goldsmith",
+      "alternatives": [
+        "ಚಿನ್ನದ ಕೆಲಸದವನು"
+      ]
+    },
+    {
+      "word": "ಆಳ",
+      "meaning": "Depth",
+      "alternatives": [
+        "ಆಳ",
+        "ತಳ"
+      ]
+    },
+    {
+      "word": "ಅಗಲ",
+      "meaning": "Width / Breadth",
+      "alternatives": [
+        "ಅಗಲ",
+        "ವಿಸ್ತಾರ"
+      ]
+    },
+    {
+      "word": "ಉದ್ದ",
+      "meaning": "Length",
+      "alternatives": [
+        "ಉದ್ದ",
+        "ನೀಳ"
+      ]
+    },
+    {
+      "word": "ತೂಕ",
+      "meaning": "Weight",
+      "alternatives": [
+        "ಭಾರ",
+        "ತೂಕ"
+      ]
+    },
+    {
+      "word": "ಬಣ್ಣ",
+      "meaning": "Color",
+      "alternatives": [
+        "ಬಣ್ಣ",
+        "ರಂಗು"
+      ]
+    },
+    {
+      "word": "ಕತ್ತಲೆ",
+      "meaning": "Darkness",
+      "alternatives": [
+        "ಕತ್ತಲು",
+        "ಇರುಳು"
+      ]
+    },
+    {
+      "word": "ನಿರಾಸೆ",
+      "meaning": "Disappointment",
+      "alternatives": [
+        "ಬೇಸರ",
+        "ಕನಸು ಭಂಗ"
+      ]
+    },
+    {
+      "word": "ಜಾಣ್ಮೆ",
+      "meaning": "Intelligence / Cleverness",
+      "alternatives": [
+        "ಚುರುಕುತನ",
+        "ತಿಳಿವಳಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಮೂರ್ಖತನ",
+      "meaning": "Foolishness",
+      "alternatives": [
+        "ದಡ್ಡತನ",
+        "ತಿಳಿಗೇಡಿತನ"
+      ]
+    },
+    {
+      "word": "ನೆನಪು",
+      "meaning": "Memory",
+      "alternatives": [
+        "ನೆನಪು",
+        "ಸ್ಮರಣೆ"
+      ]
+    },
+    {
+      "word": "ಮರೆವು",
+      "meaning": "Forgetfulness",
+      "alternatives": [
+        "ಮರೆವು",
+        "ಮರೆತುಹೋಗುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಉಪನಿಯಮ",
+      "meaning": "By-law / Sub-rule",
+      "alternatives": [
+        "ಒಳಕಟ್ಟಳೆ"
+      ]
+    },
+    {
+      "word": "ರಾಜಪತ್ರ",
+      "meaning": "Gazette",
+      "alternatives": [
+        "ನಾಡಿನ ಅರಿಕೆ ಪತ್ರ"
+      ]
+    },
+    {
+      "word": "ಜ್ಞಾಪನಾಪತ್ರ",
+      "meaning": "Memorandum",
+      "alternatives": [
+        "ನೆನಪೋಲೆ"
+      ]
+    },
+    {
+      "word": "ಮನವಿಪತ್ರ",
+      "meaning": "Petition / Appeal",
+      "alternatives": [
+        "ಬಿನ್ನಹ ಓಲೆ",
+        "ಕೋರಿಕೆ ಪತ್ರ"
+      ]
+    },
+    {
+      "word": "ದಸ್ತಾವೇಜು",
+      "meaning": "Document / Deed",
+      "alternatives": [
+        "ಬರಹದ ದಾಖಲೆ",
+        "ಕಾಗದಪತ್ರ"
+      ]
+    },
+    {
+      "word": "ಹಕ್ಕುಪತ್ರ",
+      "meaning": "Title deed",
+      "alternatives": [
+        "ಒಡೆತನದ ಓಲೆ",
+        "ಹಕ್ಕಿನ ಪತ್ರ"
+      ]
+    },
+    {
+      "word": "ವಿಲ್",
+      "meaning": "Will / Testament",
+      "alternatives": [
+        "ಕೊನೆಯ ಬಯಕೆ ಓಲೆ"
+      ]
+    },
+    {
+      "word": "ಉತ್ತರಾಧಿಕಾರಿ",
+      "meaning": "Heir / Successor",
+      "alternatives": [
+        "ಮುಂದಿನ ಒಡೆಯ"
+      ]
+    },
+    {
+      "word": "ಪಿತೃಾರ್ಜಿತ",
+      "meaning": "Ancestral",
+      "alternatives": [
+        "ಹಿರಿಯರಿಂದ ಬಂದ",
+        "ತಂದೆಯಿಂದ ಬಂದ"
+      ]
+    },
+    {
+      "word": "ಸ್ವಯಾರ್ಜಿತ",
+      "meaning": "Self-acquired",
+      "alternatives": [
+        "ತಾನೇ ದುಡಿದು ಗಳಿಸಿದ"
+      ]
+    },
+    {
+      "word": "ದೋಷಿ",
+      "meaning": "Guilty / Convict",
+      "alternatives": [
+        "ತಪ್ಪು ಮಾಡಿದವನು"
+      ]
+    },
+    {
+      "word": "ನಿರ್ದೋಷಿ",
+      "meaning": "Innocent",
+      "alternatives": [
+        "ತಪ್ಪಿಲ್ಲದವನು"
+      ]
+    },
+    {
+      "word": "ಮೇಲ್ಮನವಿ",
+      "meaning": "Appeal",
+      "alternatives": [
+        "ಮರುಕೋರಿಕೆ",
+        "ಮೇಲಿನವರಲ್ಲಿ ಬಿನ್ನಹ"
+      ]
+    },
+    {
+      "word": "ಪರಿಹಾರಧನ",
+      "meaning": "Compensation",
+      "alternatives": [
+        "ನಷ್ಟತುಂಬುವ ಹಣ",
+        "ತೆರುವ ಹಣ"
+      ]
+    },
+    {
+      "word": "ಗಡೀಪಾರು",
+      "meaning": "Exile / Deportation",
+      "alternatives": [
+        "ನಾಡಿನಿಂದ ಹೊರಹಾಕುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಪೌರತ್ವ",
+      "meaning": "Citizenship",
+      "alternatives": [
+        "ನಾಡಿನ ಸದಸ್ಯತ್ವ",
+        "ಪ್ರಜೆತನ"
+      ]
+    },
+    {
+      "word": "ಪೌರ",
+      "meaning": "Citizen",
+      "alternatives": [
+        "ನಾಡಿನವನು"
+      ]
+    },
+    {
+      "word": "ಮತಕ್ಷೇತ್ರ",
+      "meaning": "Constituency",
+      "alternatives": [
+        "ಮತದಾರರ ನೆಲ"
+      ]
+    },
+    {
+      "word": "ಚುನಾವಣಾಧಿಕಾರಿ",
+      "meaning": "Returning officer",
+      "alternatives": [
+        "ಆಯ್ಕೆ ನಡೆಸುವ ಹೊಣೆಗಾರ"
+      ]
+    },
+    {
+      "word": "ವಿರೋಧಪಕ್ಷ",
+      "meaning": "Opposition party",
+      "alternatives": [
+        "ಎದುರು ಗುಂಪು",
+        "ಎದುರು ಪಂಗಡ"
+      ]
+    },
+    {
+      "word": "ಆಡಳಿತಪಕ್ಷ",
+      "meaning": "Ruling party",
+      "alternatives": [
+        "ಆಳುವ ಗುಂಪು",
+        "ಅಧಿಕಾರದ ಪಂಗಡ"
+      ]
+    },
+    {
+      "word": "ಕೇಂದ್ರೀಕರಣ",
+      "meaning": "Centralization",
+      "alternatives": [
+        "ಒಂದೆಡೆ ಸೇರಿಸುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ರಾಜತಾಂತ್ರಿಕ",
+      "meaning": "Diplomatic",
+      "alternatives": [
+        "ನಾಡುಗಳ ನಡುವೆ ಮಾತುಕತೆ ನಡೆಸುವ"
+      ]
+    },
+    {
+      "word": "ರಾಯಭಾರಿ",
+      "meaning": "Ambassador / Envoy",
+      "alternatives": [
+        "ನಾಡಿನ ದೂತ"
+      ]
+    },
+    {
+      "word": "ಗಣತಂತ್ರ",
+      "meaning": "Republic",
+      "alternatives": [
+        "ಜನರಾಳ್ವಿಕೆಯ ನಾಡು"
+      ]
+    },
+    {
+      "word": "ಸಾಂದ್ರತೆ",
+      "meaning": "Density",
+      "alternatives": [
+        "ದಟ್ಟಣೆ",
+        "ಒತ್ತೊತ್ತಾಗಿರುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಜಡತ್ವ",
+      "meaning": "Inertia",
+      "alternatives": [
+        "ಅಲುಗಾಡದ ಗುಣ",
+        "ನಿಂತಲ್ಲೇ ನಿಲ್ಲುವ ಗುಣ"
+      ]
+    },
+    {
+      "word": "ತ್ವರಣ",
+      "meaning": "Acceleration",
+      "alternatives": [
+        "ವೇಗ ಹೆಚ್ಚಳ",
+        "ಬಿರುಸು ಏರಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಆವೇಗ",
+      "meaning": "Momentum / Impulse",
+      "alternatives": [
+        "ನುಗ್ಗುಬಲ",
+        "ರಭಸ"
+      ]
+    },
+    {
+      "word": "ತರಂಗಾಂತರ",
+      "meaning": "Wavelength",
+      "alternatives": [
+        "ಅಲೆಯ ಉದ್ದ"
+      ]
+    },
+    {
+      "word": "ಆವರ್ತನ",
+      "meaning": "Frequency",
+      "alternatives": [
+        "ಮರುಕಳಿಕೆಯ ಎಣಿಕೆ"
+      ]
+    },
+    {
+      "word": "ವಿಕಿರಣ",
+      "meaning": "Radiation",
+      "alternatives": [
+        "ಕಿರಣ ಹರಡುವಿಕೆ",
+        "ಸೂಸುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಉಷ್ಣವಾಹಕ",
+      "meaning": "Heat conductor",
+      "alternatives": [
+        "ಬಿಸಿ ಸಾಗಿಸುವ ವಸ್ತು"
+      ]
+    },
+    {
+      "word": "ಅವಾಹಕ",
+      "meaning": "Insulator",
+      "alternatives": [
+        "ಹರಿಯಗೊಡದ ವಸ್ತು"
+      ]
+    },
+    {
+      "word": "ವಿದ್ಯುತ್ಕಾಂತ",
+      "meaning": "Electromagnet",
+      "alternatives": [
+        "ಮಿಂಚಿನ ಸೆಳೆಗಲ್ಲು"
+      ]
+    },
+    {
+      "word": "ಮಂಡಲ",
+      "meaning": "Circuit / Orbit",
+      "alternatives": [
+        "ಸುತ್ತುವ ಹಾದಿ"
+      ]
+    },
+    {
+      "word": "ಕ್ಷುದ್ರಗ್ರಹ",
+      "meaning": "Asteroid",
+      "alternatives": [
+        "ಕಿರುಕಾಯ"
+      ]
+    },
+    {
+      "word": "ಖಗೋಳಶಾಸ್ತ್ರ",
+      "meaning": "Astronomy",
+      "alternatives": [
+        "ಬಾನಂಗಳದ ಅರಿಮೆ"
+      ]
+    },
+    {
+      "word": "ಭೂವಿಜ್ಞಾನ",
+      "meaning": "Geology",
+      "alternatives": [
+        "ನೆಲ-ಕಲ್ಲುಗಳ ಅರಿಮೆ"
+      ]
+    },
+    {
+      "word": "ಸೂಕ್ಷ್ಮಜೀವವಿಜ್ಞಾನ",
+      "meaning": "Microbiology",
+      "alternatives": [
+        "ಕಣ್ಣಿಗೆ ಕಾಣದ ಜೀವಿಗಳ ಅರಿಮೆ"
+      ]
+    },
+    {
+      "word": "ತಳಿಶಾಸ್ತ್ರ",
+      "meaning": "Genetics",
+      "alternatives": [
+        "ಪೀಳಿಗೆ ಗುಣಗಳ ಅರಿಮೆ"
+      ]
+    },
+    {
+      "word": "ವಿಕಾಸವಾದ",
+      "meaning": "Evolution",
+      "alternatives": [
+        "ಹಂತದ ಬೆಳವಣಿಗೆ",
+        "ಮಾರ್ಪಾಡು"
+      ]
+    },
+    {
+      "word": "ಕಿಣ್ವ",
+      "meaning": "Enzyme",
+      "alternatives": [
+        "ಜೀವದ ಕೆಲಸಕ್ಕೆ ನೆರವಾಗುವ ಕಣ"
+      ]
+    },
+    {
+      "word": "ಚಯಾಪಚಯ",
+      "meaning": "Metabolism",
+      "alternatives": [
+        "ಮೈಯೊಳಗಿನ ಅರಗುವಿಕೆ ಮತ್ತು ಶಕ್ತಿ ಕಟ್ಟುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ದ್ರಾವಣ",
+      "meaning": "Solution (chemical)",
+      "alternatives": [
+        "ಕರಗಿದ ಬೆರಕೆ"
+      ]
+    },
+    {
+      "word": "ದ್ರಾವಕ",
+      "meaning": "Solvent",
+      "alternatives": [
+        "ಕರಗಿಸುವ ದ್ರವ"
+      ]
+    },
+    {
+      "word": "ದ್ರಾವ್ಯ",
+      "meaning": "Solute",
+      "alternatives": [
+        "ಕರಗುವ ವಸ್ತು"
+      ]
+    },
+    {
+      "word": "ಬಟ್ಟಿ ಇಳಿಸುವಿಕೆ",
+      "meaning": "Distillation",
+      "alternatives": [
+        "ಹಬೆ ಹಿಡಿದು ತಿಳಿನೀರು ತೆಗೆಯುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಆವೀಕರಣ",
+      "meaning": "Evaporation",
+      "alternatives": [
+        "ಹಬೆಯಾಗುವಿಕೆ",
+        "ಆವಿಯಾಗಿ ಹಾರುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಸಾಂದ್ರೀಕರಣ",
+      "meaning": "Condensation",
+      "alternatives": [
+        "ಹಬೆ ತಣ್ಣಗಾಗಿ ಹನಿಯಾಗುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ದಹನ",
+      "meaning": "Combustion",
+      "alternatives": [
+        "ಉರಿಯುವಿಕೆ",
+        "ಸುಡುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ತುಕ್ಕು",
+      "meaning": "Rust / Corrosion",
+      "alternatives": [
+        "ಕಬ್ಬಿಣ ತಿನ್ನುವಿಕೆ",
+        "ಕಿಲುಬು"
+      ]
+    },
+    {
+      "word": "ಮಿಶ್ರಲೋಹ",
+      "meaning": "Alloy",
+      "alternatives": [
+        "ಬೆರಕೆ ಲೋಹ"
+      ]
+    },
+    {
+      "word": "ಪ್ರತಿಜೀವಕ",
+      "meaning": "Antibiotic",
+      "alternatives": [
+        "ಸೂಕ್ಷ್ಮಜೀವಿ ತಡೆಯುವ ಮದ್ದು"
+      ]
+    },
+    {
+      "word": "ನಂಜುನಿರೋಧಕ",
+      "meaning": "Antiseptic",
+      "alternatives": [
+        "ಹುಣ್ಣು ಕೆಡದಂತೆ ತಡೆಯುವ ಮದ್ದು"
+      ]
+    },
+    {
+      "word": "ಅರಿವಳಿಕೆ",
+      "meaning": "Anesthesia",
+      "alternatives": [
+        "ಮೈಮರೆಸುವ ಮದ್ದು",
+        "ನೋವು ತಿಳಿಯದಂತೆ ಮಾಡುವ ಮದ್ದು"
+      ]
+    },
+    {
+      "word": "ರಕ್ತದಾನ",
+      "meaning": "Blood donation",
+      "alternatives": [
+        "ನೆತ್ತರು ಕೊಡುಗೆ"
+      ]
+    },
+    {
+      "word": "ಶವಪರೀಕ್ಷೆ",
+      "meaning": "Autopsy / Post-mortem",
+      "alternatives": [
+        "ಹೆಣದ ಪರೀಕ್ಷೆ"
+      ]
+    },
+    {
+      "word": "ಗರ್ಭಧಾರಣೆ",
+      "meaning": "Pregnancy",
+      "alternatives": [
+        "ಬಸಿರಾಗುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಪ್ರಸವ",
+      "meaning": "Childbirth / Delivery",
+      "alternatives": [
+        "ಹೆರಿಗೆ"
+      ]
+    },
+    {
+      "word": "ಬಂಜೆತನ",
+      "meaning": "Infertility",
+      "alternatives": [
+        "ಮಕ್ಕಳಾಗದಿರುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ವಿಟಮಿನ್",
+      "meaning": "Vitamin",
+      "alternatives": [
+        "ಮೈಗೆ ಬೇಕಾದ ಕಸುವಿನ ಅಂಶ"
+      ]
+    },
+    {
+      "word": "ಪ್ರೋಟೀನ್",
+      "meaning": "Protein",
+      "alternatives": [
+        "ಮೈ ಕಟ್ಟುವ ಆಹಾರದ ಅಂಶ"
+      ]
+    },
+    {
+      "word": "ಕಾರ್ಬೋಹೈಡ್ರೇಟ್",
+      "meaning": "Carbohydrate",
+      "alternatives": [
+        "ಮೈಗೆ ಬಲ ಕೊಡುವ ಆಹಾರದ ಅಂಶ"
+      ]
+    },
+    {
+      "word": "ಕೊಬ್ಬು",
+      "meaning": "Fat / Lipid",
+      "alternatives": [
+        "ಜಿಡ್ಡು",
+        "ಕೊಬ್ಬು"
+      ]
+    },
+    {
+      "word": "ನಿರ್ಜಲೀಕರಣ",
+      "meaning": "Dehydration",
+      "alternatives": [
+        "ಮೈಯಲ್ಲಿ ನೀರು ಬತ್ತುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಸ್ಥೂಲಕಾಯ",
+      "meaning": "Obesity",
+      "alternatives": [
+        "ಮೈದಪ್ಪಗಾಗುವಿಕೆ",
+        "ಬೊಜ್ಜು"
+      ]
+    },
+    {
+      "word": "ನಿದ್ರಾಹೀನತೆ",
+      "meaning": "Insomnia",
+      "alternatives": [
+        "ನಿದ್ದೆ ಬಾರದಿರುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಖಿನ್ನತೆ",
+      "meaning": "Depression",
+      "alternatives": [
+        "ಮನಸ್ಸು ಕುಗ್ಗುವಿಕೆ",
+        "ದುಗುಡ"
+      ]
+    },
+    {
+      "word": "ಮನೋವಿಜ್ಞಾನ",
+      "meaning": "Psychology",
+      "alternatives": [
+        "ಮನಸ್ಸಿನ ಅರಿಮೆ"
+      ]
+    },
+    {
+      "word": "ಮನೋವೈದ್ಯ",
+      "meaning": "Psychiatrist",
+      "alternatives": [
+        "ಮನಸ್ಸಿನ ಬೇನೆಗೆ ಮದ್ದು ನೀಡುವವರು"
+      ]
+    },
+    {
+      "word": "ಸ್ಮರಣಶಕ್ತಿ",
+      "meaning": "Memory power",
+      "alternatives": [
+        "ನೆನಪಿನ ಕಸುವು"
+      ]
+    },
+    {
+      "word": "ಉಸಿರುಗಟ್ಟುವಿಕೆ",
+      "meaning": "Suffocation",
+      "alternatives": [
+        "ಉಸಿರು ಕಟ್ಟುವುದು",
+        "ಉಸಿರು ನಿಲ್ಲುವುದು"
+      ]
+    },
+    {
+      "word": "ವಿಷಾಹಾರ",
+      "meaning": "Food poisoning",
+      "alternatives": [
+        "ನಂಜಾದ ಊಟ"
+      ]
+    },
+    {
+      "word": "ಅಲರ್ಜಿ",
+      "meaning": "Allergy",
+      "alternatives": [
+        "ಮೈಗೆ ಒಗ್ಗದಿರುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ತುರಿಕೆ",
+      "meaning": "Itching",
+      "alternatives": [
+        "ನವೆ",
+        "ಕಡಿತ"
+      ]
+    },
+    {
+      "word": "ಬಾವು",
+      "meaning": "Swelling",
+      "alternatives": [
+        "ಊತ",
+        "ಬಾವು"
+      ]
+    },
+    {
+      "word": "ಕೀವು",
+      "meaning": "Pus",
+      "alternatives": [
+        "ಕೀವು",
+        "ಹುಣ್ಣಿನ ರಸ"
+      ]
+    },
+    {
+      "word": "ಮೊಡವೆ",
+      "meaning": "Pimple / Acne",
+      "alternatives": [
+        "ಮೊಡವೆ",
+        "ಮುಖದ ಗುಳ್ಳೆ"
+      ]
+    },
+    {
+      "word": "ಸುಕ್ಕು",
+      "meaning": "Wrinkle",
+      "alternatives": [
+        "ನೆರಿಗೆ",
+        "ಸುಕ್ಕು"
+      ]
+    },
+    {
+      "word": "ಬೋಳುತಲೆ",
+      "meaning": "Baldness",
+      "alternatives": [
+        "ಬೋಳುಮಂಡೆ",
+        "ಕೂದಲುದುರುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ದೃಷ್ಟಿದೋಷ",
+      "meaning": "Visual impairment",
+      "alternatives": [
+        "ಕಣ್ಣಿನ ತೊಂದರೆ",
+        "ಮಂಜುಗಣ್ಣು"
+      ]
+    },
+    {
+      "word": "ಕಿವುಡುತನ",
+      "meaning": "Deafness",
+      "alternatives": [
+        "ಕಿವಿ ಕೇಳದಿರುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಮೂಕತನ",
+      "meaning": "Muteness",
+      "alternatives": [
+        "ಮಾತು ಬಾರದಿರುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಉಗ್ಗು",
+      "meaning": "Stammering",
+      "alternatives": [
+        "ತೊದಲುವಿಕೆ",
+        "ಮಾತು ತಡೆಯುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಸಸ್ಯವರ್ಗ",
+      "meaning": "Flora / Vegetation",
+      "alternatives": [
+        "ಗಿಡಮರಗಳ ಬಳಗ"
+      ]
+    },
+    {
+      "word": "ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನ",
+      "meaning": "National park",
+      "alternatives": [
+        "ನಾಡಿನ ಕಾಪುಕಾಡು"
+      ]
+    },
+    {
+      "word": "ಅರಣ್ಯೀಕರಣ",
+      "meaning": "Afforestation",
+      "alternatives": [
+        "ಕಾಡು ಬೆಳೆಸುವಿಕೆ",
+        "ಮರ ನೆಡುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಮಣ್ಣಿನ ಸವಕಳಿ",
+      "meaning": "Soil erosion",
+      "alternatives": [
+        "ಮಣ್ಣು ಕೊಚ್ಚಿಹೋಗುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಬಂಜರು",
+      "meaning": "Barren / Infertile",
+      "alternatives": [
+        "ಬರಡು",
+        "ಬೆಳೆಯಾಗದ ನೆಲ"
+      ]
+    },
+    {
+      "word": "ಹುಲ್ಲುಗಾವಲು",
+      "meaning": "Grassland / Pasture",
+      "alternatives": [
+        "ಹುಲ್ಲುಬಯಲು",
+        "ಮೇವುನೆಲ"
+      ]
+    },
+    {
+      "word": "ಜೌಗು ಪ್ರದೇಶ",
+      "meaning": "Wetland / Marsh",
+      "alternatives": [
+        "ಜವುಗು ನೆಲ",
+        "ಕೆಸರುನೆಲ"
+      ]
+    },
+    {
+      "word": "ಪರ್ಯಾಯ ದ್ವೀಪ",
+      "meaning": "Peninsula",
+      "alternatives": [
+        "ಮೂರು ಕಡೆ ನೀರಿರುವ ನೆಲ"
+      ]
+    },
+    {
+      "word": "ಜಲಸಂಧಿ",
+      "meaning": "Strait",
+      "alternatives": [
+        "ಎರಡು ಕಡಲು ಕೂಡುವ ಕಿರುದಾರಿ"
+      ]
+    },
+    {
+      "word": "ಕೊಲ್ಲಿ",
+      "meaning": "Bay / Gulf",
+      "alternatives": [
+        "ಕಡಲ ತಿರುವು",
+        "ಒಳಚಾಚಿದ ಕಡಲು"
+      ]
+    },
+    {
+      "word": "ಮುಖಜ ಭೂಮಿ",
+      "meaning": "Delta",
+      "alternatives": [
+        "ಹೊಳೆ ಕಡಲು ಸೇರುವ ನೆಲ"
+      ]
+    },
+    {
+      "word": "ಹಿಮನದಿ",
+      "meaning": "Glacier",
+      "alternatives": [
+        "ಮಂಜಿನ ಹೊಳೆ"
+      ]
+    },
+    {
+      "word": "ಹಿಮಪಾತ",
+      "meaning": "Snowfall",
+      "alternatives": [
+        "ಮಂಜು ಬೀಳುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಮಂಜುಗಡ್ಡೆ",
+      "meaning": "Ice",
+      "alternatives": [
+        "ಗಡ್ಡಕಟ್ಟಿದ ನೀರು"
+      ]
+    },
+    {
+      "word": "ಇಬ್ಬನಿ",
+      "meaning": "Dew / Mist",
+      "alternatives": [
+        "ಮಂಜುಹನಿ",
+        "ಇಬ್ಬನಿ"
+      ]
+    },
+    {
+      "word": "ಮೋಡ",
+      "meaning": "Cloud",
+      "alternatives": [
+        "ಮುಗಿಲು",
+        "ಕಾರ್ಮುಗಿಲು"
+      ]
+    },
+    {
+      "word": "ಮಿಂಚು",
+      "meaning": "Lightning",
+      "alternatives": [
+        "ಮಿಂಚು",
+        "ಹೊಳಪು"
+      ]
+    },
+    {
+      "word": "ಗುಡುಗು",
+      "meaning": "Thunder",
+      "alternatives": [
+        "ಗುಡುಗು",
+        "ಮುಗಿಲ ಆರ್ಭಟ"
+      ]
+    },
+    {
+      "word": "ಬಿರುಗಾಳಿ",
+      "meaning": "Gale / Tempest",
+      "alternatives": [
+        "ಸುಳಿಗಾಳಿ",
+        "ರಭಸದ ಗಾಳಿ"
+      ]
+    },
+    {
+      "word": "ಬೇರು",
+      "meaning": "Root",
+      "alternatives": [
+        "ಬೇರು"
+      ]
+    },
+    {
+      "word": "ಕಾಂಡ",
+      "meaning": "Stem / Trunk",
+      "alternatives": [
+        "ದಂಟು",
+        "ಮರದ ದೇಹ"
+      ]
+    },
+    {
+      "word": "ಕೊಂಬೆ",
+      "meaning": "Branch",
+      "alternatives": [
+        "ರೆಂಬೆ",
+        "ಟೊಂಗೆ"
+      ]
+    },
+    {
+      "word": "ಎಲೆ",
+      "meaning": "Leaf",
+      "alternatives": [
+        "ಎಲೆ",
+        "ತಳಿರು"
+      ]
+    },
+    {
+      "word": "ಮೊಗ್ಗು",
+      "meaning": "Bud",
+      "alternatives": [
+        "ಮೊಗ್ಗು",
+        "ಚಿಗುರು"
+      ]
+    },
+    {
+      "word": "ಕಳೆ",
+      "meaning": "Weed",
+      "alternatives": [
+        "ಬೇಡದ ಗಿಡ",
+        "ಕಳೆ"
+      ]
+    },
+    {
+      "word": "ಸರೀಸೃಪ",
+      "meaning": "Reptile",
+      "alternatives": [
+        "ಹಾವು-ಹಲ್ಲಿ ಬಳಗ"
+      ]
+    },
+    {
+      "word": "ಉಭಯವಾಸಿ",
+      "meaning": "Amphibian",
+      "alternatives": [
+        "ನೆಲ-ನೀರು ಎರಡರಲ್ಲೂ ಬದುಕುವ ಜೀವಿ"
+      ]
+    },
+    {
+      "word": "ಸಸ್ತನಿ",
+      "meaning": "Mammal",
+      "alternatives": [
+        "ಹಾಲುಣಿಸುವ ಪ್ರಾಣಿ"
+      ]
+    },
+    {
+      "word": "ಪಕ್ಷಿಸಂಕುಲ",
+      "meaning": "Avian species",
+      "alternatives": [
+        "ಹಕ್ಕಿಗಳ ಬಳಗ"
+      ]
+    },
+    {
+      "word": "ಅಡಿಪಾಯ",
+      "meaning": "Foundation",
+      "alternatives": [
+        "ತಳಪಾಯ"
+      ]
+    },
+    {
+      "word": "ಗೋಡೆ",
+      "meaning": "Wall",
+      "alternatives": [
+        "ಗೋಡೆ"
+      ]
+    },
+    {
+      "word": "ಕಿಟಕಿ",
+      "meaning": "Window",
+      "alternatives": [
+        "ಕಿಂಡಿ",
+        "ಬೆಳಕಿಂಡಿ"
+      ]
+    },
+    {
+      "word": "ಅಂಗಳ",
+      "meaning": "Courtyard",
+      "alternatives": [
+        "ಅಂಗಳ",
+        "ಬಯಲು"
+      ]
+    },
+    {
+      "word": "ಉಪವನ",
+      "meaning": "Garden / Park",
+      "alternatives": [
+        "ತೋಟ",
+        "ಹೂದೋಟ"
+      ]
+    },
+    {
+      "word": "ಸುರಂಗ",
+      "meaning": "Tunnel",
+      "alternatives": [
+        "ಕೊರೆದ ದಾರಿ",
+        "ನೆಲದಡಿಯ ಹಾದಿ"
+      ]
+    },
+    {
+      "word": "ರೈಲು",
+      "meaning": "Train",
+      "alternatives": [
+        "ಕಂಬಿಬಂಡಿ"
+      ]
+    },
+    {
+      "word": "ಕಾಲುವೆ",
+      "meaning": "Canal",
+      "alternatives": [
+        "ನೀರುಹಾದಿ",
+        "ಕಾಲುವೆ"
+      ]
+    },
+    {
+      "word": "ಬಾವಿ",
+      "meaning": "Well",
+      "alternatives": [
+        "ಬಾವಿ",
+        "ನೀರಿನ ಕುಳಿ"
+      ]
+    },
+    {
+      "word": "ಕೊಳ",
+      "meaning": "Pond / Tank",
+      "alternatives": [
+        "ಕೆರೆ",
+        "ಹೊಂಡ"
+      ]
+    },
+    {
+      "word": "ವಸತಿಗೃಹ",
+      "meaning": "Hostel / Lodge",
+      "alternatives": [
+        "ತಂಗುದಾಣ",
+        "ಉಳಿಯುವ ಮನೆ"
+      ]
+    },
+    {
+      "word": "ಭೋಜನಾಲಯ",
+      "meaning": "Restaurant / Dining hall",
+      "alternatives": [
+        "ಊಟದ ಮನೆ",
+        "ತಿನಿಸುಮನೆ"
+      ]
+    },
+    {
+      "word": "ಅರಮನೆ",
+      "meaning": "Palace",
+      "alternatives": [
+        "ಅರಸರ ಮನೆ",
+        "ದೊಡ್ಡ ಮನೆ"
+      ]
+    },
+    {
+      "word": "ತತ್ವಶಾಸ್ತ್ರ",
+      "meaning": "Philosophy",
+      "alternatives": [
+        "ತಿಳಿವಿನ ಅರಿಮೆ",
+        "ಬದುಕಿನ ಒಳಗುಟ್ಟು"
+      ]
+    },
+    {
+      "word": "ಸದ್ಗುಣ",
+      "meaning": "Virtue",
+      "alternatives": [
+        "ಒಳ್ಳೆಯ ಗುಣ",
+        "ಸನ್ನಡತೆ"
+      ]
+    },
+    {
+      "word": "ದುರ್ಗುಣ",
+      "meaning": "Vice",
+      "alternatives": [
+        "ಕೆಟ್ಟ ನಡೆ"
+      ]
+    },
+    {
+      "word": "ಕೃತಜ್ಞತೆ",
+      "meaning": "Gratitude",
+      "alternatives": [
+        "ಮಾಡಿದ ಒಳಿತನ್ನು ನೆನಪಿಡುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಕೃತಘ್ನತೆ",
+      "meaning": "Ingratitude",
+      "alternatives": [
+        "ಮಾಡಿದ ಒಳಿತನ್ನು ಮರೆಯುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಸೇಡು",
+      "meaning": "Revenge",
+      "alternatives": [
+        "ಪ್ರತೀಕಾರ",
+        "ಮುಯ್ಯಿ"
+      ]
+    },
+    {
+      "word": "ದುರಾಸೆ",
+      "meaning": "Greed",
+      "alternatives": [
+        "ಅತಿಯಾಸೆ"
+      ]
+    },
+    {
+      "word": "ನಿಷ್ಠೆ",
+      "meaning": "Loyalty / Devotion",
+      "alternatives": [
+        "ನಂಬಿಕೆ ಉಳಿಸಿಕೊಳ್ಳುವ ಗುಣ"
+      ]
+    },
+    {
+      "word": "ಅಶಿಸ್ತು",
+      "meaning": "Indiscipline",
+      "alternatives": [
+        "ಕಟ್ಟುನಿಟ್ಟಿಲ್ಲದಿರುವಿಕೆ",
+        "ಅಡ್ಡಾದಿಡ್ಡಿ ನಡೆ"
+      ]
+    },
+    {
+      "word": "ಸೋಮಾರಿತನ",
+      "meaning": "Laziness",
+      "alternatives": [
+        "ಮೈಗಳ್ಳತನ",
+        "ಜಡತನ"
+      ]
+    },
+    {
+      "word": "ಶ್ಲಾಘನೆ",
+      "meaning": "Praise / Appreciation",
+      "alternatives": [
+        "ಮೆಚ್ಚುಗೆ",
+        "ಹೊಗಳಿಕೆ"
+      ]
+    },
+    {
+      "word": "ಛಂದಸ್ಸು",
+      "meaning": "Prosody / Meter",
+      "alternatives": [
+        "ಹಾಡಿನ ನಡೆ",
+        "ಪದ್ಯದ ಅಳತೆ"
+      ]
+    },
+    {
+      "word": "ರೂಪಕ",
+      "meaning": "Metaphor / Play",
+      "alternatives": [
+        "ಹೋಲಿಕೆ ನುಡಿ"
+      ]
+    },
+    {
+      "word": "ಪದ್ಯ",
+      "meaning": "Verse / Poetry",
+      "alternatives": [
+        "ಹಾಡು"
+      ]
+    },
+    {
+      "word": "ಗದ್ಯ",
+      "meaning": "Prose",
+      "alternatives": [
+        "ನೇರ ಬರಹ"
+      ]
+    },
+    {
+      "word": "ಪ್ರಬಂಧ",
+      "meaning": "Essay",
+      "alternatives": [
+        "ಬರಹ",
+        "ನುಡಿಕಟ್ಟು"
+      ]
+    },
+    {
+      "word": "ಪ್ರಕಾಶಕ",
+      "meaning": "Publisher",
+      "alternatives": [
+        "ಹೊರತರುವವರು",
+        "ಅಚ್ಚುಹಾಕಿಸುವವರು"
+      ]
+    },
+    {
+      "word": "ಮುದ್ರಣ",
+      "meaning": "Printing",
+      "alternatives": [
+        "ಅಚ್ಚುಹಾಕುವಿಕೆ"
+      ]
+    },
+    {
+      "word": "ತಾಮ್ರಪಟ",
+      "meaning": "Copper plate inscription",
+      "alternatives": [
+        "ತಾಮ್ರದ ಬರಹ"
+      ]
+    },
+    {
+      "word": "ನರ್ತಕಿ",
+      "meaning": "Female dancer",
+      "alternatives": [
+        "ಕುಣಿಯುವವಳು"
+      ]
+    },
+    {
+      "word": "ವೇಷಭೂಷಣ",
+      "meaning": "Costume",
+      "alternatives": [
+        "ಉಡುಗೆತೊಡುಗೆ"
+      ]
+    },
+    {
+      "word": "ರಸಿಕ",
+      "meaning": "Connoisseur / Art lover",
+      "alternatives": [
+        "ಕಲೆ ಮೆಚ್ಚುವವನು"
+      ]
+    },
+    {
+      "word": "ಉಪಾಹಾರ",
+      "meaning": "Breakfast / Snack",
+      "alternatives": [
+        "ತಿಂಡಿ"
+      ]
+    },
+    {
+      "word": "ಮಿಷ್ಟಾನ್ನ",
+      "meaning": "Sweet dish",
+      "alternatives": [
+        "ಸಿಹಿತಿನಿಸು"
+      ]
+    },
+    {
+      "word": "ವಸ್ತ್ರಾಭರಣ",
+      "meaning": "Clothing and ornaments",
+      "alternatives": [
+        "ಬಟ್ಟೆಬರೆ ಮತ್ತು ಒಡವೆ"
+      ]
+    },
+    {
+      "word": "ಕಿರೀಟ",
+      "meaning": "Crown",
+      "alternatives": [
+        "ತಲೆತೊಡಿಗೆ"
+      ]
+    },
+    {
+      "word": "ಹಾರ",
+      "meaning": "Garland / Necklace",
+      "alternatives": [
+        "ಮಾಲೆ",
+        "ಸರ",
+        "ದಂಡೆ"
+      ]
+    },
+    {
+      "word": "ವ್ಯಜನ",
+      "meaning": "Fan",
+      "alternatives": [
+        "ಬೀಸಣಿಗೆ"
+      ]
+    },
+    {
+      "word": "ಪೆಟ್ಟಿಗೆ",
+      "meaning": "Box / Chest",
+      "alternatives": [
+        "ಡಬ್ಬಿ"
+      ]
+    },
+    {
+      "word": "ಕೀಲಿಕೈ",
+      "meaning": "Key",
+      "alternatives": [
+        "ಬೀಗದ ಕೈ"
+      ]
+    },
+    {
+      "word": "ಸೂಜಿ",
+      "meaning": "Needle",
+      "alternatives": [
+        "ಸೂಜಿ"
+      ]
+    },
+    {
+      "word": "ತಂತು",
+      "meaning": "Thread / Fiber",
+      "alternatives": [
+        "ದಾರ",
+        "ನೂಲು",
+        "ಎಳೆ"
+      ]
+    },
+    {
+      "word": "ಹತ್ತಿ",
+      "meaning": "Cotton",
+      "alternatives": [
+        "ಹತ್ತಿ",
+        "ಅರಳೆ"
+      ]
+    },
+    {
+      "word": "ಉಣ್ಣೆ",
+      "meaning": "Wool",
+      "alternatives": [
+        "ಉಣ್ಣೆ",
+        "ಕುರಿತುಪ್ಪಟ"
+      ]
+    },
+    {
+      "word": "ಸುಗಂಧ",
+      "meaning": "Fragrance / Perfume",
+      "alternatives": [
+        "ಕಂಪು"
+      ]
+    },
+    {
+      "word": "ಧೂಪ",
+      "meaning": "Incense",
+      "alternatives": [
+        "ಕಂಪಿನ ಹೊಗೆ"
+      ]
+    },
+    {
+      "word": "ಶುಭ್ರ",
+      "meaning": "Bright / Clean",
+      "alternatives": [
+        "ಚೊಕ್ಕ",
+        "ತಿಳಿಯಾದ"
+      ]
+    },
+    {
+      "word": "ಸೌಮ್ಯ",
+      "meaning": "Mild / Gentle",
+      "alternatives": [
+        "ಮೆದುವಾದ",
+        "ತಣ್ಣಗಿನ"
+      ]
+    },
+    {
+      "word": "ಸಬಲ",
+      "meaning": "Strong / Capable",
+      "alternatives": [
+        "ಕಸುವುಳ್ಳ",
+        "ಬಲವುಳ್ಳ"
+      ]
+    },
+    {
+      "word": "ಅಸಮರ್ಥ",
+      "meaning": "Incapable / Incompetent",
+      "alternatives": [
+        "ಮಾಡಲಾಗದ",
+        "ಕೈಲಾಗದ"
+      ]
+    },
+    {
+      "word": "ಯೋಗ್ಯ",
+      "meaning": "Worthy / Suitable",
+      "alternatives": [
+        "ತಕ್ಕ"
+      ]
+    },
+    {
+      "word": "ಅಯೋಗ್ಯ",
+      "meaning": "Unworthy / Unfit",
+      "alternatives": [
+        "ತಕ್ಕುದಲ್ಲದ",
+        "ಬೇಡದ"
+      ]
+    },
+    {
+      "word": "ಗೌಪ್ಯ",
+      "meaning": "Secret / Confidential",
+      "alternatives": [
+        "ಗುಟ್ಟಿನ",
+        "ಮುಚ್ಚಿಟ್ಟ"
+      ]
+    },
+    {
+      "word": "ಗೌಣ",
+      "meaning": "Secondary / Minor",
+      "alternatives": [
+        "ಕಿರು",
+        "ಎರಡನೇ ಹಂತದ"
+      ]
+    },
+    {
+      "word": "ವಿರಳ",
+      "meaning": "Rare / Sparse",
+      "alternatives": [
+        "ಅಪರೂಪದ"
+      ]
+    },
+    {
+      "word": "ಭಯಾನಕ",
+      "meaning": "Terrible / Fearsome",
+      "alternatives": [
+        "ಹೆದರಿಕೆ ಹುಟ್ಟಿಸುವ"
+      ]
+    },
+    {
+      "word": "ಮುಂದುವರಿಸು",
+      "meaning": "To continue",
+      "alternatives": [
+        "ಸಾಗಿಸು",
+        "ನಡೆದುಕೊಂಡು ಹೋಗು"
+      ]
+    },
+    {
+      "word": "ಸ್ಥಗಿತಗೊಳಿಸು",
+      "meaning": "To halt / Suspend",
+      "alternatives": [
+        "ನಿಲ್ಲಿಸು",
+        "ತಡೆಹಿಡಿ"
+      ]
+    },
+    {
+      "word": "ಶಿಕ್ಷಿಸು",
+      "meaning": "To punish",
+      "alternatives": [
+        "ಬುದ್ಧಿ ಕಲಿಸು"
+      ]
+    },
+    {
+      "word": "ಆಹ್ವಾನಿಸು",
+      "meaning": "To invite",
+      "alternatives": [
+        "ಕರೆ",
+        "ಬರಮಾಡಿಕೊ"
+      ]
+    },
+    {
+      "word": "ವಂದಿಸು",
+      "meaning": "To greet / Salute",
+      "alternatives": [
+        "ಕೈಮುಗಿ"
+      ]
+    },
+    {
+      "word": "ಪ್ರಾರ್ಥಿಸು",
+      "meaning": "To pray / Request",
+      "alternatives": [
+        "ಬೇಡಿಕೊ",
+        "ಮೊರೆಯಿಡು"
+      ]
+    },
+    {
+      "word": "ಆಶೀರ್ವದಿಸು",
+      "meaning": "To bless",
+      "alternatives": [
+        "ಹರಸು",
+        "ಒಳಿತಾಗಲಿ ಎನ್ನು"
+      ]
+    },
+    {
+      "word": "ಶಪಿಸು",
+      "meaning": "To curse",
+      "alternatives": [
+        "ಹಿಡಿಶಾಪ ಹಾಕು",
+        "ಕೆಟ್ಟದಾಗಲಿ ಎನ್ನು"
+      ]
+    },
+    {
+      "word": "ಭಾಗವಹಿಸು",
+      "meaning": "To participate",
+      "alternatives": [
+        "ಸೇರಿಕೊ"
+      ]
+    },
+    {
+      "word": "ನಿಂದಿಸು",
+      "meaning": "To blame / Condemn",
+      "alternatives": [
+        "ಹೀಯಾಳಿಸು"
+      ]
+    },
+    {
+      "word": "ಪ್ರಶಂಸಿಸು",
+      "meaning": "To praise",
+      "alternatives": [
+        "ಹೊಗಳು",
+        "ಮೆಚ್ಚು"
+      ]
+    },
+    {
+      "word": "ಸಂಶೋಧಿಸು",
+      "meaning": "To research / Discover",
+      "alternatives": [
+        "ಹುಡುಕು",
+        "ಅರಸು"
+      ]
+    },
+    {
+      "word": "ಆವಿಷ್ಕರಿಸು",
+      "meaning": "To invent",
+      "alternatives": [
+        "ಹೊಸದಾಗಿ ಕಂಡುಹಿಡಿ"
+      ]
+    },
+    {
+      "word": "ಪಾಲಿಸು",
+      "meaning": "To obey / Observe",
+      "alternatives": [
+        "ಕಟ್ಟಳೆ ಮೀರದಿರು"
+      ]
+    },
+    {
+      "word": "ಪ್ರಯಾಣಿಸು",
+      "meaning": "To travel",
+      "alternatives": [
+        "ಪಯಣಿಸು"
+      ]
+    },
+    {
+      "word": "ಸ್ಥಳಾಂತರಿಸು",
+      "meaning": "To shift / Relocate",
+      "alternatives": [
+        "ಬೇರೆಡೆಗೆ ಒಯ್ಯು",
+        "ಜಾಗ ಬದಲಿಸು"
+      ]
+    },
+    {
+      "word": "ಹೂಡಿಕೆ ಮಾಡು",
+      "meaning": "To invest",
+      "alternatives": [
+        "ಹಣ ತೊಡಗಿಸು"
+      ]
+    },
+    {
+      "word": "ಉಳಿತಾಯ ಮಾಡು",
+      "meaning": "To save",
+      "alternatives": [
+        "ಕೂಡಿಡು",
+        "ಉಳಿಸು"
+      ]
+    },
+    {
+      "word": "ವ್ಯಯಿಸು",
+      "meaning": "To spend",
+      "alternatives": [
+        "ಹಣ ಹಾಕು"
+      ]
+    },
+    {
+      "word": "ಗಳಿಸು",
+      "meaning": "To earn",
+      "alternatives": [
+        "ದುಡಿದು ತರು"
+      ]
+    },
+    {
+      "word": "ಕಳೆದುಕೊಳ್ಳು",
+      "meaning": "To lose",
+      "alternatives": [
+        "ಕೈತಪ್ಪಿಸಿಕೊಳ್ಳು"
       ]
     }
   ]

@@ -176,3 +176,13 @@ Create separate fixtures for keyboard input, Unicode editing, legacy conversion 
 The KGP layout and legacy encoding are documented separately in public references. Use those references to verify behaviour, but implement the modules independently. Do not copy GPL-3.0 converter implementation code into this repository unless the project deliberately adopts compatible licensing and attribution obligations. Record the provenance and scope of every mapping table.
 
 The first supported legacy profile is Nudi 01 e, not an unqualified promise to convert every historical Kannada font.
+
+
+## Reference material used for verification
+
+- KGP/Nudi keyboard layout reference: https://nudiweb.com/kannada-nudi-typing-keyboard-chart/
+- KGP keyboard layout and input-method reference implementation: https://github.com/sanchaya/kannada-font-converter/blob/main/keyboards.html
+- Nudi legacy ASCII conversion overview and font-profile caveats: https://nudiweb.com/nudi-ascii-to-unicode/
+- Sanchaya converter source license: GPL-3.0. Its code is a research reference only; this project does not copy its implementation.
+
+These references describe different layers: the keyboard chart is for live typing; the legacy converter mapping is for decoding text stored using old font encodings. Both need separate regression fixtures.

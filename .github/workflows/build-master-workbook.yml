@@ -6,6 +6,10 @@ on:
     branches: [main]
     paths:
       - "master-lexicon.json"
+      - "imported-loanwords.json"
+      - "scripts/build-master-vocabulary.mjs"
+      - "app.js"
+      - "lexicon-store.js"
       - "lexicon-source/entries/**"
       - "exports/additional-173.csv"
       - "scripts/export-master-workbook.py"

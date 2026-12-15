@@ -11,6 +11,7 @@ on:
       - "root-families.json"
       - "textbook-words.json"
       - "newspaper-vocabulary.json"
+      - "imported-loanwords.json"
       - "lexicon-dist/**"
       - "scripts/**"
       - "package.json"

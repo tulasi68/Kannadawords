@@ -23,6 +23,7 @@ on:
       - "root-families.json"
       - "textbook-words.json"
       - "newspaper-vocabulary.json"
+      - "imported-loanwords.json"
       - ".github/workflows/lexicon.yml"
   pull_request:
     paths:

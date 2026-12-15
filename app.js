@@ -778,24 +778,27 @@ function populateCategoryOptions() {
 async function loadUnifiedRows() {
   if (unifiedRows) return unifiedRows;
   await window.KannadaLexiconStore.ready();
-  const [canonicalEntries, masterResponse, landingResponse, textbookResponse, mergedVocabularyResponse, newspaperVocabularyResponse] = await Promise.all([
+  const [canonicalEntries, masterResponse, landingResponse, textbookResponse, mergedVocabularyResponse, newspaperVocabularyResponse, importedLoansResponse] = await Promise.all([
     window.KannadaLexiconStore.loadAllEntries(),
     fetch("./master-lexicon.json",{cache:"no-cache"}),
     fetch("./landing-words.json",{cache:"no-cache"}),
     fetch("./textbook-words.json",{cache:"no-cache"}),
     fetch("./master-vocabulary.json",{cache:"no-cache"}),
-    fetch("./newspaper-vocabulary.json",{cache:"no-cache"})
+    fetch("./newspaper-vocabulary.json",{cache:"no-cache"}),
+    fetch("./imported-loanwords.json",{cache:"no-cache"})
   ]);
   if (!masterResponse.ok) throw new Error("The master word list could not be loaded ("+masterResponse.status+").");
   if (!landingResponse.ok) throw new Error("The civic, media and education words could not be loaded ("+landingResponse.status+").");
   if (!textbookResponse.ok) throw new Error("The textbook vocabulary could not be loaded ("+textbookResponse.status+").");
   if (!mergedVocabularyResponse.ok) throw new Error("The merged master vocabulary could not be loaded ("+mergedVocabularyResponse.status+").");
   if (!newspaperVocabularyResponse.ok) throw new Error("The newspaper vocabulary could not be loaded ("+newspaperVocabularyResponse.status+").");
+  if (!importedLoansResponse.ok) throw new Error("The imported loanword collection could not be loaded ("+importedLoansResponse.status+").");
   const masterData = await masterResponse.json();
   const landingData = await landingResponse.json();
   const textbookData = await textbookResponse.json();
   const mergedVocabularyData = await mergedVocabularyResponse.json();
   const newspaperVocabularyData = await newspaperVocabularyResponse.json();
+  const importedLoansData = await importedLoansResponse.json();
   if (masterData.schemaVersion !== 1 || masterData.sourceFile !== "2087words.xlsx" ||
       !Array.isArray(masterData.entries) || masterData.entries.length !== masterData.entryCount ||
       masterData.entries.some(row => !row.id || !Array.isArray(row.fields) || row.fields.length !== 8)) {
@@ -817,6 +820,16 @@ async function loadUnifiedRows() {
         typeof row.meaning !== "string" || !Array.isArray(row.alternatives) || !row.alternatives.length ||
         row.alternatives.some(value => typeof value !== "string" || !value.trim()))) {
     throw new Error("The merged master vocabulary failed its integrity check.");
+  }
+  if (importedLoansData.schemaVersion !== 1 || importedLoansData.entryCount !== 400 ||
+      !Array.isArray(importedLoansData.entries) || importedLoansData.entries.length !== 400 ||
+      importedLoansData.entries.some(row => !Number.isInteger(row.id) || !row.word || !row.nativeKannada ||
+        !Array.isArray(row.alternatives) || !row.alternatives.length || row.reviewStatus !== "needs_review")) {
+    throw new Error("The 400-entry imported loanword collection failed its integrity check.");
+  }
+  if (new Set(importedLoansData.entries.map(row => row.id)).size !== 400 ||
+      new Set(importedLoansData.entries.map(row => row.word.normalize("NFC"))).size !== 400) {
+    throw new Error("The imported loanword collection contains duplicate IDs or source words.");
   }
   const mergedVocabularyWords = mergedVocabularyData.entries.map(row => row.word.normalize("NFC"));
   if (new Set(mergedVocabularyWords).size !== mergedVocabularyWords.length) {
@@ -847,6 +860,14 @@ async function loadUnifiedRows() {
     target.meaning = meanings.join(" / ");
     target.alternatives = [...new Set([...target.alternatives,...row.alternatives.map(value=>value.normalize("NFC").trim()).filter(Boolean)])];
   }
+  const importedLoanByWord = new Map();
+  for (const row of importedLoansData.entries) {
+    const word = row.word.normalize("NFC").trim();
+    importedLoanByWord.set(word,row);
+    let target = combinedByWord.get(word);
+    if (!target) { target={word,meaning:"",alternatives:[]}; combinedByWord.set(word,target); }
+    target.alternatives = [...new Set([...target.alternatives,...row.alternatives.map(value=>value.normalize("NFC").trim()).filter(Boolean)])];
+  }
   const mergedMasterEntries = [...combinedByWord.values()].map(row => {
     const sourceWord = row.word;
     const stableId = [...sourceWord].map(character => character.codePointAt(0).toString(16)).join("-");
@@ -857,7 +878,7 @@ async function loadUnifiedRows() {
       id:"merged-master-"+stableId,
       sanskrit:sourceWord,
       meaning:row.meaning,
-      category:metadata ? "Newspaper / "+(metadata.category || "Uncategorized") : "Merged Master Vocabulary",
+      category:importedLoanByWord.has(sourceWord) ? importedLoansData.sectionTitle : (metadata ? "Newspaper / "+(metadata.category || "Uncategorized") : "Merged Master Vocabulary"),
       alternatives:row.alternatives.map(word => {
         const altId = [...word].map(character => character.codePointAt(0).toString(16)).join("-");
         return {
@@ -865,7 +886,7 @@ async function loadUnifiedRows() {
           word,
           unreviewed:true,
           viability:"proposed",
-          note:metadata && metadata.alternatives.includes(word) ? newspaperNote : "Merged master vocabulary suggestion; linguistic and contextual review is still required.",
+          note:importedLoanByWord.has(sourceWord) ? "Imported source row "+importedLoanByWord.get(sourceWord).id+"; source language: "+importedLoanByWord.get(sourceWord).sourceLanguage+". User-supplied native Kannada equivalent; linguistic and contextual review is pending." : (metadata && metadata.alternatives.includes(word) ? newspaperNote : "Merged master vocabulary suggestion; linguistic and contextual review is still required."),
           etymologyParts:[{form:word,etymology:"unknown"}]
         };
       }),

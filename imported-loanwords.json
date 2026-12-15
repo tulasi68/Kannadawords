@@ -16,7 +16,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 1 | ಅರ್ಜಿ | arji  | ಮನವಿ (*manavi*) | admin |"
     },
     {
       "id": 2,
@@ -30,7 +31,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 2 | ದಾಖಲೆ | dākhale  | ಉರುವು (*uruvu*) | admin |"
     },
     {
       "id": 3,
@@ -44,7 +46,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 3 | ತಾಲ್ಲೂಕು | tāllūku  | ನಾಡು (*nāḍu*) | admin |"
     },
     {
       "id": 4,
@@ -58,7 +61,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 4 | ವಸೂಲಿ | vasūli  | ಕೊಳ್ಳುವಿಕೆ (*koḷḷuvike*) | admin |"
     },
     {
       "id": 5,
@@ -72,7 +76,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 5 | ಸಹಿ | sahi  | ಕೈ-ಒಪ್ಪ (*kai-oppa*) | admin |"
     },
     {
       "id": 6,
@@ -86,7 +91,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 6 | ಕಾಗದ | kāgada  | ಹಾಳೆ (*hāḷe*) | admin |"
     },
     {
       "id": 7,
@@ -100,7 +106,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 7 | ರಸೀದಿ | rasīdi  | ಒಡಿ-ಚೀಟಿ (*oḍi-cīṭi*) | admin |"
     },
     {
       "id": 8,
@@ -114,7 +121,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 8 | ರಜೆ | raje  | ಬಿಡುವು (*biḍuvu*) | admin |"
     },
     {
       "id": 9,
@@ -128,7 +136,8 @@
       "meaning": "",
       "domain": "finance",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 9 | ಖರ್ಚು | kharcu  | ಸೆಲವು (*selavu*) | finance |"
     },
     {
       "id": 10,
@@ -142,7 +151,8 @@
       "meaning": "",
       "domain": "finance",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 10 | ಜಮಾ | jamā  | ಕೂಡುವಿಕೆ (*kūḍuvike*) | finance |"
     },
     {
       "id": 11,
@@ -156,7 +166,8 @@
       "meaning": "",
       "domain": "finance",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 11 | ಬಾಕಿ | bāki  | ಉಳಿದುದು (*uḷidudu*) | finance |"
     },
     {
       "id": 12,
@@ -170,7 +181,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 12 | ಹುಕೂಮು | hukūmu  | ಆಣೆ (*āṇe*) | admin |"
     },
     {
       "id": 13,
@@ -184,7 +196,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 13 | ಮಾಜಿ | mājī  | ಹಿಂದಿನ (*hindina*) | admin |"
     },
     {
       "id": 14,
@@ -198,7 +211,8 @@
       "meaning": "",
       "domain": "law",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 14 | ಜಾಮೀನು | jāminu  | ಹೊಣೆ (*hoṇe*) | law |"
     },
     {
       "id": 15,
@@ -212,7 +226,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 15 | ಹಾಜರು | hājaru  | ಇರುವಿಕೆ (*iruvike*) | admin |"
     },
     {
       "id": 16,
@@ -226,7 +241,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 16 | ಗೈರುಹಾಜರು | gairuhājaru  | ಇಲ್ಲದಿರುವಿಕೆ (*illadiruvike*) | admin |"
     },
     {
       "id": 17,
@@ -240,7 +256,8 @@
       "meaning": "",
       "domain": "law",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 17 | ಮುತ್ತಾಯಿದು | muttāyidu  | ಒಡಂಬಡಿಕೆ (*oḍambaḍike*) | law |"
     },
     {
       "id": 18,
@@ -254,7 +271,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 18 | ತಖೀದು | taqīdu  | ಎಚ್ಚರಿಕೆ (*eccaṟike*) | admin |"
     },
     {
       "id": 19,
@@ -268,7 +286,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 19 | ಮಾಮೂಲಿ | māmulī  | ವಾಡಿಕೆ (*vāḍike*) | daily |"
     },
     {
       "id": 20,
@@ -282,7 +301,8 @@
       "meaning": "",
       "domain": "time",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 20 | ತಾರೀಖು | tārīkhu  | ದಿಟ್ಟ (*diṭṭa*) | time |"
     },
     {
       "id": 21,
@@ -296,7 +316,8 @@
       "meaning": "",
       "domain": "time",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 21 | ವಖ್ತು | vakht  | ಹೊತ್ತು (*hoṭṭu*) | time |"
     },
     {
       "id": 22,
@@ -310,7 +331,8 @@
       "meaning": "",
       "domain": "measure",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 22 | ಜಾಸ್ತಿ | jāsti  | ಹೆಚ್ಚು (*heccu*) | measure |"
     },
     {
       "id": 23,
@@ -324,7 +346,8 @@
       "meaning": "",
       "domain": "measure",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 23 | ಖಾಲಿ | khāli  | ಬರಿ (*baṟi*) | measure |"
     },
     {
       "id": 24,
@@ -338,7 +361,8 @@
       "meaning": "",
       "domain": "time",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 24 | ಆಖರು | ākharu  | ಕೊನೆ (*kone*) | time |"
     },
     {
       "id": 25,
@@ -352,7 +376,8 @@
       "meaning": "",
       "domain": "measure",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 25 | ಹಿಸ್ಸಾ | hissā  | ಪಾಲು (*pālu*) | measure |"
     },
     {
       "id": 26,
@@ -366,7 +391,8 @@
       "meaning": "",
       "domain": "home",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 26 | ಕುರ್ಚಿ | kurci  | ಮಣೆ (*maṇe*) | home |"
     },
     {
       "id": 27,
@@ -380,7 +406,8 @@
       "meaning": "",
       "domain": "home",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 27 | ಸಾಬೂನು | sābūnu  | ನೊರೆಕಾಯಿ (*noṟekāyi*) | home |"
     },
     {
       "id": 28,
@@ -394,7 +421,8 @@
       "meaning": "",
       "domain": "clothing",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 28 | ಜೇಬು | jēbu  | ಕೀಸೆ (*kīse*) | clothing |"
     },
     {
       "id": 29,
@@ -408,7 +436,8 @@
       "meaning": "",
       "domain": "body",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 29 | ತಾಕತ್ತು | tākattu  | ಕಸುವು (*kasuvu*) | body |"
     },
     {
       "id": 30,
@@ -422,7 +451,8 @@
       "meaning": "",
       "domain": "trait",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 30 | ಹಿಮ್ಮತ್ತು | himmat  | ಎದೆಗಾರಿಕೆ (*edegārike*) | trait |"
     },
     {
       "id": 31,
@@ -436,7 +466,8 @@
       "meaning": "",
       "domain": "social",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 31 | ಇಜ್ಜತ್ತು | ijjatu  | ಮರ್ಯಾದೆ (*maṟyāde*) | social |"
     },
     {
       "id": 32,
@@ -450,7 +481,8 @@
       "meaning": "",
       "domain": "mind",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 32 | ಅಕ್ಕಲ್ | akkal  | ತಿಳುವು (*tiḷuvu*) | mind |"
     },
     {
       "id": 33,
@@ -464,7 +496,8 @@
       "meaning": "",
       "domain": "social",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 33 | ಗರೀಬು | garību  | ಬಡವ (*baḍava*) | social |"
     },
     {
       "id": 34,
@@ -478,7 +511,8 @@
       "meaning": "",
       "domain": "social",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 34 | ಅಮೀರು | amīru  | ಒಡೆಯ (*oḍeya*) | social |"
     },
     {
       "id": 35,
@@ -492,7 +526,8 @@
       "meaning": "",
       "domain": "trade",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 35 | ದುಕಾನು | dukānu  | ಅಂಗಡಿ (*aṅgaḍi*) | trade |"
     },
     {
       "id": 36,
@@ -506,7 +541,8 @@
       "meaning": "",
       "domain": "trade",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 36 | ನಫಾ | naphā  | ಉಳಿತಾಯ (*uḷitāya*) | trade |"
     },
     {
       "id": 37,
@@ -520,7 +556,8 @@
       "meaning": "",
       "domain": "trade",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 37 | ನುಕ್ಸಾನು | nuksānu  | ಹಾಳು (*hāḷu*) | trade |"
     },
     {
       "id": 38,
@@ -534,7 +571,8 @@
       "meaning": "",
       "domain": "finance",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 38 | ಉದಾರಿ | udāri  | ಸಾಲ (*sāla*) | finance |"
     },
     {
       "id": 39,
@@ -548,7 +586,8 @@
       "meaning": "",
       "domain": "place",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 39 | ಮಹಲ್ | mahal  | ಅರಮನೆ (*aramane*) | place |"
     },
     {
       "id": 40,
@@ -562,7 +601,8 @@
       "meaning": "",
       "domain": "place",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 40 | ಕಿಲ್ಲಾ | killā  | ಕೋಟೆ (*kōṭe*) | place |"
     },
     {
       "id": 41,
@@ -576,7 +616,8 @@
       "meaning": "",
       "domain": "health",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 41 | ದವಾ | davā  | ಮದ್ದು (*maddu*) | health |"
     },
     {
       "id": 42,
@@ -590,7 +631,8 @@
       "meaning": "",
       "domain": "health",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 42 | ದವಾಖಾನೆ | davākhāne  | ಮದ್ದಿನ ಮನೆ (*maddina mane*) | health |"
     },
     {
       "id": 43,
@@ -604,7 +646,8 @@
       "meaning": "",
       "domain": "health",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 43 | ಕಾಯಿಲೆ | kāyile  | ಬೇನೆ (*bēne*) | health |"
     },
     {
       "id": 44,
@@ -618,7 +661,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 44 | ಫಜೀತಿ | phajīti  | ತೊಡಕು (*toḍaku*) | daily |"
     },
     {
       "id": 45,
@@ -632,7 +676,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 45 | ಮುಸೀಬತ್ತು | musībattu  | ಕೇಡು (*kēḍu*) | daily |"
     },
     {
       "id": 46,
@@ -646,7 +691,8 @@
       "meaning": "",
       "domain": "life",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 46 | ಮೌತು | mautu  | ಸಾವು (*sāvu*) | life |"
     },
     {
       "id": 47,
@@ -660,7 +706,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 47 | ಗಲೀಜು | galīju  | ಕೊಳಕು (*koḷaku*) | daily |"
     },
     {
       "id": 48,
@@ -674,7 +721,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 48 | ಸಾಫ್ | sāph  | ಚೊಟ್ಟ (*coṭṭa*) | daily |"
     },
     {
       "id": 49,
@@ -688,7 +736,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 49 | ಬದಲು | badalu  | ಮಾರ್ಪಾಡು (*māṟpāḍu*) | daily |"
     },
     {
       "id": 50,
@@ -702,7 +751,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 50 | ಇನಾಮು | ināmu  | ಕೊಡುಗೆ (*koḍuge*) | admin |"
     },
     {
       "id": 51,
@@ -716,7 +766,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 51 | ಅಮಾನತು | amānatu  | ತಡೆ (*taḍe*) | admin |"
     },
     {
       "id": 52,
@@ -730,7 +781,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 52 | ಇಲಾಖೆ | ilākhe  | ಕಟ್ಟಳೆ-ಕೊಂಪೆ (*kaṭṭaḷe-kompe*) | admin |"
     },
     {
       "id": 53,
@@ -744,7 +796,8 @@
       "meaning": "",
       "domain": "law",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 53 | ಕಬೂಲು | kabūlu  | ಒಪ್ಪಿಗೆ (*oppige*) | law |"
     },
     {
       "id": 54,
@@ -758,7 +811,8 @@
       "meaning": "",
       "domain": "law",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 54 | ಕರಾರು | karāru  | ಒಡಂಬಡಿಕೆ (*oḍambaḍike*) | law |"
     },
     {
       "id": 55,
@@ -772,7 +826,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 55 | ಖಬರು | khabaru  | ಸುದ್ದಿ (*suddi*) | daily |"
     },
     {
       "id": 56,
@@ -786,7 +841,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 56 | ಖತರು | khataru  | ಅಪಾಯ-ತಡೆ (*apāya-taḍe* / *kēḍu*) | daily |"
     },
     {
       "id": 57,
@@ -800,7 +856,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 57 | ಗಜಬು | gajabu  | ಗದ್ದಲ (*gaddala*) | daily |"
     },
     {
       "id": 58,
@@ -814,7 +871,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 58 | ಜವಾಬು | javābu  | ಉತ್ತರ-ನುಡಿ (*uttara-nuḍi* / *badulu-nuḍi*) | daily |"
     },
     {
       "id": 59,
@@ -828,7 +886,8 @@
       "meaning": "",
       "domain": "law",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 59 | ತಕರಾರು | takrāru  | ತಗಾದೆ (*tagāde*) | law |"
     },
     {
       "id": 60,
@@ -842,7 +901,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 60 | ತಹಸೀಲು | tahasīlu  | ಕಲೆ-ಕೂಟ (*kale-kūṭa*) | admin |"
     },
     {
       "id": 61,
@@ -856,7 +916,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 61 | ದಫೇದಾರ | daphēdāra  | ಕಾವಲು-ಮುಂದಾಳು (*kāvalu-mundāḷu*) | admin |"
     },
     {
       "id": 62,
@@ -870,7 +931,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 62 | ನಜರು | najaru  | ನೋಟ (*nōṭa*) | daily |"
     },
     {
       "id": 63,
@@ -884,7 +946,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 63 | ನಕಲು | nakalu  | ಮರು-ಬರಹ (*maru-baraha*) | admin |"
     },
     {
       "id": 64,
@@ -898,7 +961,8 @@
       "meaning": "",
       "domain": "law",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 64 | ಫೈಸಲಾ | phaisalā  | ತೀರ್ಮಾನ-ನುಡಿ (*tīrmāna-nuḍi*) | law |"
     },
     {
       "id": 65,
@@ -912,7 +976,8 @@
       "meaning": "",
       "domain": "law",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 65 | ಮುಕದ್ದಮೆ | mukaddame  | ದಾವೆ-ಕೇಸು (*dāve-kēsu* / *dūru*) | law |"
     },
     {
       "id": 66,
@@ -926,7 +991,8 @@
       "meaning": "",
       "domain": "travel",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 66 | ಮುಸಾಫಿರ | musāphira  | ಪಯಣಿಗ (*payaṇiga*) | travel |"
     },
     {
       "id": 67,
@@ -940,7 +1006,8 @@
       "meaning": "",
       "domain": "law",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 67 | ವಕೀಲು | vakīlu  | ನುಡಿಗಾರ (*nuḍigāra*) | law |"
     },
     {
       "id": 68,
@@ -954,7 +1021,8 @@
       "meaning": "",
       "domain": "law",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 68 | ವಸಿಯತ್ತು | vasiyattu  | ಕಡೆಯ-ನುಡಿ (*kaḍeya-nuḍi*) | law |"
     },
     {
       "id": 69,
@@ -968,7 +1036,8 @@
       "meaning": "",
       "domain": "social",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 69 | ಸಲಾಮು | salāmu  | ವಂದನೆ-ನುಡಿ (*vandane-nuḍi*) | social |"
     },
     {
       "id": 70,
@@ -982,7 +1051,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 70 | ಹಕೀಕತ್ತು | hakīkattu  | ನಿಜ-ತಿರುಳು (*nija-tiruḷu*) | daily |"
     },
     {
       "id": 71,
@@ -996,7 +1066,8 @@
       "meaning": "",
       "domain": "law",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 71 | ಹಕ್ಕು | hakku  | ಉರಿಮೆ (*urime*) | law |"
     },
     {
       "id": 72,
@@ -1010,7 +1081,8 @@
       "meaning": "",
       "domain": "body",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 72 | ಹಜಾಮತ | hajāmata  | ಕ್ಷೌರ-ಕತ್ತರಿ (*kṣaura-kattari* / *katti-kūṭa*) | body |"
     },
     {
       "id": 73,
@@ -1024,7 +1096,8 @@
       "meaning": "",
       "domain": "moral",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 73 | ಹರಾಮು | harāmu  | ತಪ್ಪು-ಕೂಟ (*tappu-kūṭa*) | moral |"
     },
     {
       "id": 74,
@@ -1038,7 +1111,8 @@
       "meaning": "",
       "domain": "finance",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 74 | ಹವಾಲಾ | havālā  | ಒಪ್ಪಿಸುವಿಕೆ (*oppisuvike*) | finance |"
     },
     {
       "id": 75,
@@ -1052,7 +1126,8 @@
       "meaning": "",
       "domain": "finance",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 75 | ಹಿಸಾಬು | hisābu  | ಲೆಕ್ಕ (*lekka*) | finance |"
     },
     {
       "id": 76,
@@ -1066,7 +1141,8 @@
       "meaning": "",
       "domain": "finance",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 76 | ಹುಂಡಿ | huṇḍi  | ಗಂಟು-ಚೀಟಿ (*gaṇṭu-cīṭi*) | finance |"
     },
     {
       "id": 77,
@@ -1080,7 +1156,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 77 | ಗೈರು | gairu  | ಹೊರಗಿನ (*hoṟagina*) | daily |"
     },
     {
       "id": 78,
@@ -1094,7 +1171,8 @@
       "meaning": "",
       "domain": "mind",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 78 | ತಾತ್ಪರ್ಯ | tātparya  | ತಿರುಳು (*tiruḷu*) | mind |"
     },
     {
       "id": 79,
@@ -1108,7 +1186,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 79 | ಜರೂರು | jarūru  | ಅಗತ್ಯ-ಕೂಟ (*agatya-kūṭa* / *bēku*) | daily |"
     },
     {
       "id": 80,
@@ -1122,7 +1201,8 @@
       "meaning": "",
       "domain": "social",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 80 | ತಮಾಸೆ | tamāṣe  | ಆಟ-ನೋಟ (*āṭa-nōṭa*) | social |"
     },
     {
       "id": 81,
@@ -1136,7 +1216,8 @@
       "meaning": "",
       "domain": "emotion",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 81 | ಮಜಾ | majā  | ಸೊಗಸು (*sogasu*) | emotion |"
     },
     {
       "id": 82,
@@ -1150,7 +1231,8 @@
       "meaning": "",
       "domain": "emotion",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 82 | ಮೌಜು | mauju  | ಹರುಷ (*haruṣa*) | emotion |"
     },
     {
       "id": 83,
@@ -1164,7 +1246,8 @@
       "meaning": "",
       "domain": "law",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 83 | ಶರತ್ತು | śarattu  | ಕಟ್ಟು (*kaṭṭu*) | law |"
     },
     {
       "id": 84,
@@ -1178,7 +1261,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 84 | ಸಬಬು | sababu  | ಕಾರಣ-ನೆವ (*kāraṇa-neva*) | daily |"
     },
     {
       "id": 85,
@@ -1192,7 +1276,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 85 | ಹಾಜರಿ | hājari  | ಇರುವೆ (*iruve*) | admin |"
     },
     {
       "id": 86,
@@ -1206,7 +1291,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 86 | ಇನಾಮದಾರ | ināmadāra  | ಕೊಡುಗೆದಾರ (*koḍugedāra*) | admin |"
     },
     {
       "id": 87,
@@ -1220,7 +1306,8 @@
       "meaning": "",
       "domain": "trade",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 87 | ಕಸಬು | kasabu  | ಕಸುಬು (*kasubu*) | trade |"
     },
     {
       "id": 88,
@@ -1234,7 +1321,8 @@
       "meaning": "",
       "domain": "finance",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 88 | ಖಜಾನೆ | khajāne  | ಬೊಕ್ಕಸ-ಕೂಟ (*bokkasa-kūṭa*) | finance |"
     },
     {
       "id": 89,
@@ -1248,7 +1336,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 89 | ತಹಬಂದ | tahabanda  | ಕಟ್ಟುಪಾಡು (*kaṭṭupāḍu*) | admin |"
     },
     {
       "id": 90,
@@ -1262,7 +1351,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "1. Arabic Loans (1–90)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 90 | ಬರ್ಖಾಸ್ತು | barkhāstu  | ತೆಗೆದುಹಾಕುವಿಕೆ (*tegeduhākuvike*) | admin |"
     },
     {
       "id": 91,
@@ -1276,7 +1366,8 @@
       "meaning": "",
       "domain": "land",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 91 | ಜಮೀನು | jamīnu |  ನೆಲ (*nela*) | land |"
     },
     {
       "id": 92,
@@ -1290,7 +1381,8 @@
       "meaning": "",
       "domain": "finance",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 92 | ಖಾತೆ | khāte |  ಲೆಕ್ಕ (*lekka*) | finance |"
     },
     {
       "id": 93,
@@ -1304,7 +1396,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 93 | ನಮೂನೆ | namūne |  ಮಾದರಿ (*mādari*) | admin |"
     },
     {
       "id": 94,
@@ -1318,7 +1411,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 94 | ಫಿರ್ಮಾನು | phirmānu |  ಆಣೆ-ಓಲೆ (*āṇe-ōle*) | admin |"
     },
     {
       "id": 95,
@@ -1332,7 +1426,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 95 | ಕಚೇರಿ | kacēri |  ಒಡಿ-ಮನೆ (*oḍi-mane*) | admin |"
     },
     {
       "id": 96,
@@ -1346,7 +1441,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 96 | ಸರ್ಕಾರ | sarkāra |  ಅರಸು (*arasu*) | admin |"
     },
     {
       "id": 97,
@@ -1360,7 +1456,8 @@
       "meaning": "",
       "domain": "law",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 97 | ಫಿರ್ಯಾದು | phiryādu |  ದೂರು (*dūru*) | law |"
     },
     {
       "id": 98,
@@ -1374,7 +1471,8 @@
       "meaning": "",
       "domain": "law",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 98 | ಗವಾಹಿ | gavāhi |  ಕಾಣಿಕೆ-ನೋಟ (*kāṇike-nōṭa*) | law |"
     },
     {
       "id": 99,
@@ -1388,7 +1486,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 99 | ಬಂದೋಬಸ್ತು | bandōbastu |  ಕಾವಲು (*kāvalu*) | admin |"
     },
     {
       "id": 100,
@@ -1402,7 +1501,8 @@
       "meaning": "",
       "domain": "measure",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 100 | ಕಮ್ಮಿ | kammi |  ಕಡಿಮೆ (*kaḍime*) | measure |"
     },
     {
       "id": 101,
@@ -1416,7 +1516,8 @@
       "meaning": "",
       "domain": "measure",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 101 | ಅಂದಾಜು | andāju |  ಊಹೆ (*ūhe*) | measure |"
     },
     {
       "id": 102,
@@ -1430,7 +1531,8 @@
       "meaning": "",
       "domain": "measure",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 102 | ಬರಾಬರಿ | barābari |  ಸರಿಯಾಗಿ (*sariyāgi*) | measure |"
     },
     {
       "id": 103,
@@ -1444,7 +1546,8 @@
       "meaning": "",
       "domain": "home",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 103 | ಮೇಜು | mēju |  ಹಲಗೆ (*halage*) | home |"
     },
     {
       "id": 104,
@@ -1458,7 +1561,8 @@
       "meaning": "",
       "domain": "home",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 104 | ಪರದಾ | pardā |  ತೆರೆ (*teṟe*) | home |"
     },
     {
       "id": 105,
@@ -1472,7 +1576,8 @@
       "meaning": "",
       "domain": "home",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 105 | ಚಮಚ | camaca |  ಸಟ್ಟು (*saṭṭu*) | home |"
     },
     {
       "id": 106,
@@ -1486,7 +1591,8 @@
       "meaning": "",
       "domain": "home",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 106 | ಸೀಸೆ | sīse |  ಬುಡ್ಡಿ (*buḍḍi*) | home |"
     },
     {
       "id": 107,
@@ -1500,7 +1606,8 @@
       "meaning": "",
       "domain": "clothing",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 107 | ರುಮಾಲು | rumālu |  ಮುಂಡಾಸು (*muṇḍāsu*) | clothing |"
     },
     {
       "id": 108,
@@ -1514,7 +1621,8 @@
       "meaning": "",
       "domain": "emotion",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 108 | ಬೇಜಾರು | bējāru |  ಬೇಸರ (*bēsara*) | emotion |"
     },
     {
       "id": 109,
@@ -1528,7 +1636,8 @@
       "meaning": "",
       "domain": "emotion",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 109 | ಖುಷಿ | khuṣi |  ನಲಿವು (*nalivu*) | emotion |"
     },
     {
       "id": 110,
@@ -1542,7 +1651,8 @@
       "meaning": "",
       "domain": "social",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 110 | ದೋಸ್ತಿ | dōsti |  ಗೆಳೆತನ (*geḷetana*) | social |"
     },
     {
       "id": 111,
@@ -1556,7 +1666,8 @@
       "meaning": "",
       "domain": "travel",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 111 | ರಸ್ತೆ | raste |  ದಾರಿ (*dāri*) | travel |"
     },
     {
       "id": 112,
@@ -1570,7 +1681,8 @@
       "meaning": "",
       "domain": "trade",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 112 | ಬಜಾರು | bajāru |  ಸಂತೆ (*sante*) | trade |"
     },
     {
       "id": 113,
@@ -1584,7 +1696,8 @@
       "meaning": "",
       "domain": "trade",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 113 | ಸಾಮಾನು | sāmānu |  ಸರಂಕು (*saraṅku*) | trade |"
     },
     {
       "id": 114,
@@ -1598,7 +1711,8 @@
       "meaning": "",
       "domain": "place",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 114 | ದರ್ವಾಜಾ | darvāja |  ಬಾಗಿಲು (*bāgilu*) | place |"
     },
     {
       "id": 115,
@@ -1612,7 +1726,8 @@
       "meaning": "",
       "domain": "social",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 115 | ಜಬರ್ದಸ್ತಿ | jabardasti |  ಒತ್ತಾಯ (*ottāya*) | social |"
     },
     {
       "id": 116,
@@ -1626,7 +1741,8 @@
       "meaning": "",
       "domain": "arch",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 116 | ಕಮಾನು | kamānu |  ಬಾಗು-ಕಮಾನು (*bāgu-kamānu* / *bāgu*) | arch |"
     },
     {
       "id": 117,
@@ -1640,7 +1756,8 @@
       "meaning": "",
       "domain": "trade",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 117 | ಕಾರ್ಖಾನೆ | kārkhāne |  ಕಸುಬು-ಮನೆ (*kasubu-mane*) | trade |"
     },
     {
       "id": 118,
@@ -1654,7 +1771,8 @@
       "meaning": "",
       "domain": "sport",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 118 | ಕುಸ್ತಿ | kusti |  ಮಲ್ಲ-ಕಾದಾಟ (*malla-kādāṭa*) | sport |"
     },
     {
       "id": 119,
@@ -1668,7 +1786,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 119 | ಗರಂ | garam |  ಬಿಸಿ (*bisi*) | daily |"
     },
     {
       "id": 120,
@@ -1682,7 +1801,8 @@
       "meaning": "",
       "domain": "nature",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 120 | ಗುಲಾಬಿ | gulābi |  ಕೆಂಪು-ಹೂ (*kempu-hū*) | nature |"
     },
     {
       "id": 121,
@@ -1696,7 +1816,8 @@
       "meaning": "",
       "domain": "home",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 121 | ಚಾಕು | cāku |  ಚೂರಿ (*cūri*) | home |"
     },
     {
       "id": 122,
@@ -1710,7 +1831,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 122 | ಜಮಾದಾರ | jamādāra |  ಕಾವಲು-ಮುಂದಾಳು (*kāvalu-mundāḷu*) | admin |"
     },
     {
       "id": 123,
@@ -1724,7 +1846,8 @@
       "meaning": "",
       "domain": "land",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 123 | ಜಹಗೀರು | jahagīru |  ನೆಲ-ಕೊಡುಗೆ (*nela-koḍuge*) | land |"
     },
     {
       "id": 124,
@@ -1738,7 +1861,8 @@
       "meaning": "",
       "domain": "finance",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 124 | ತಹವೀಲು | tahavīlu |  ಒಪ್ಪಿಸುವಿಕೆ (*oppisuvike*) | finance |"
     },
     {
       "id": 125,
@@ -1752,7 +1876,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 125 | ದರ್ಬಾರು | darbāru |  ಅರಸ-ಕೂಟ (*arasa-kūṭa*) | admin |"
     },
     {
       "id": 126,
@@ -1766,7 +1891,8 @@
       "meaning": "",
       "domain": "trade",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 126 | ದಲ್ಲಾಳಿ | dallāḷi |  ನಡುವಾಳ (*naḍuvāḷa*) | trade |"
     },
     {
       "id": 127,
@@ -1780,7 +1906,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 127 | ದಸ್ತಖತ್ತು | dastakhattu |  ಕೈ-ಒಪ್ಪ (*kai-oppa*) | admin |"
     },
     {
       "id": 128,
@@ -1794,7 +1921,8 @@
       "meaning": "",
       "domain": "law",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 128 | ದಸ್ತಾವೇಜು | dastāvēju |  ಬರಹ-ಓಲೆ (*baraha-ōle*) | law |"
     },
     {
       "id": 129,
@@ -1808,7 +1936,8 @@
       "meaning": "",
       "domain": "work",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 129 | ನೌಕರಿ | naukari |  ದುಡಿಮೆ (*duḍime*) | work |"
     },
     {
       "id": 130,
@@ -1822,7 +1951,8 @@
       "meaning": "",
       "domain": "work",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 130 | ಪಗಾರ | pagāra |  ಕೂಲಿ (*kūli*) | work |"
     },
     {
       "id": 131,
@@ -1836,7 +1966,8 @@
       "meaning": "",
       "domain": "land",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 131 | ಪಟ್ಟಾ | paṭṭā |  ಓಲೆ-ಚೀಟಿ (*ōle-cīṭi*) | land |"
     },
     {
       "id": 132,
@@ -1850,7 +1981,8 @@
       "meaning": "",
       "domain": "place",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 132 | ಪೇಟೆ | pēṭe |  ಸಂತೆ-ಊರು (*sante-ūru*) | place |"
     },
     {
       "id": 133,
@@ -1864,7 +1996,8 @@
       "meaning": "",
       "domain": "social",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 133 | ಬಕ್ಷೀಸು | bakṣīsu |  ಕೊಡುಗೆ (*koḍuge*) | social |"
     },
     {
       "id": 134,
@@ -1878,7 +2011,8 @@
       "meaning": "",
       "domain": "food",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 134 | ಬಾದಾಮಿ | bādāmi |  ಗೋಡಂಬಿ-ನೆರಳು (*gōḍambi-neraḷu*) | food |"
     },
     {
       "id": 135,
@@ -1892,7 +2026,8 @@
       "meaning": "",
       "domain": "work",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 135 | ಮಜೂರು | majūru |  ಕೂಲಿಗಾರ (*kūligāra*) | work |"
     },
     {
       "id": 136,
@@ -1906,7 +2041,8 @@
       "meaning": "",
       "domain": "place",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 136 | ಮೈದಾನ | maidāna |  ಬಯಲು (*bayalu*) | place |"
     },
     {
       "id": 137,
@@ -1920,7 +2056,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 137 | ರವಾನೆ | ravāne |  ಕಳುಹಿಸುವಿಕೆ (*kaḷuhisuvike*) | admin |"
     },
     {
       "id": 138,
@@ -1934,7 +2071,8 @@
       "meaning": "",
       "domain": "law",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 138 | ರುಜುವಾತು | rujuvātu |  ಉರುವು (*uruvu*) | law |"
     },
     {
       "id": 139,
@@ -1948,7 +2086,8 @@
       "meaning": "",
       "domain": "place",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 139 | ಶಹರು | śaharu |  ಊರು (*ūru*) | place |"
     },
     {
       "id": 140,
@@ -1962,7 +2101,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 140 | ಸಫಾಯಿ | saphāyi |  ಒರೆಸುವಿಕೆ (*oṟesuvike*) | daily |"
     },
     {
       "id": 141,
@@ -1976,7 +2116,8 @@
       "meaning": "",
       "domain": "travel",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 141 | ಸವಾರಿ | savāri |  ಏರಿಕೆ (*ērike*) | travel |"
     },
     {
       "id": 142,
@@ -1990,7 +2131,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 142 | ಸಿಪಾಯಿ | sipāyi |  ಕಾವಲುಗಾರ (*kāvalugāra*) | admin |"
     },
     {
       "id": 143,
@@ -2004,7 +2146,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 143 | ಸುಲ್ತಾನ | sultāna |  ಒಡೆಯ (*oḍeya*) | admin |"
     },
     {
       "id": 144,
@@ -2018,7 +2161,8 @@
       "meaning": "",
       "domain": "nature",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 144 | ಹವಾ | havā |  ಗಾಳಿ (*gāḷi*) | nature |"
     },
     {
       "id": 145,
@@ -2032,7 +2176,8 @@
       "meaning": "",
       "domain": "measure",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 145 | ಹಜಾರ | hajāra |  ಸಾವಿರ (*sāvira*) | measure |"
     },
     {
       "id": 146,
@@ -2046,7 +2191,8 @@
       "meaning": "",
       "domain": "time",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 146 | ಜಮಾನಾ | jamānā |  ಕಾಲ-ಹೊತ್ತು (*kāla-hoṭṭu*) | time |"
     },
     {
       "id": 147,
@@ -2060,7 +2206,8 @@
       "meaning": "",
       "domain": "food",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 147 | ತಾಜಾ | tājā |  ಹಸಿ (*hasi*) | food |"
     },
     {
       "id": 148,
@@ -2074,7 +2221,8 @@
       "meaning": "",
       "domain": "social",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 148 | ದುಶ್ಮನು | duśmanu |  ಹಗೆ (*hage*) | social |"
     },
     {
       "id": 149,
@@ -2088,7 +2236,8 @@
       "meaning": "",
       "domain": "sound",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 149 | ನಾದ | nāda |  ಕೂಗು (*kūgu*) | sound |"
     },
     {
       "id": 150,
@@ -2102,7 +2251,8 @@
       "meaning": "",
       "domain": "body",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 150 | ಪಂಜಾ | pañjā |  ಕೈ-ಗೊಂಚಲು (*kai-goñcalu*) | body |"
     },
     {
       "id": 151,
@@ -2116,7 +2266,8 @@
       "meaning": "",
       "domain": "travel",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 151 | ಪಯಣ | payaṇa |  ನಡೆ (*naḍe*) | travel |"
     },
     {
       "id": 152,
@@ -2130,7 +2281,8 @@
       "meaning": "",
       "domain": "finance",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 152 | ಪೈಸೆ | paise |  ಕಾಸು (*kāsu*) | finance |"
     },
     {
       "id": 153,
@@ -2144,7 +2296,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 153 | ಫರಮಾನು | pharamānu |  ಆಣೆ (*āṇe*) | admin |"
     },
     {
       "id": 154,
@@ -2158,7 +2311,8 @@
       "meaning": "",
       "domain": "shape",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 154 | ಬಾಗಿ | bāgi |  ಬಾಗು (*bāgu*) | shape |"
     },
     {
       "id": 155,
@@ -2172,7 +2326,8 @@
       "meaning": "",
       "domain": "emotion",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 155 | ಮಸ್ತ | masta |  ಮೈಮರೆ (*maimare*) | emotion |"
     },
     {
       "id": 156,
@@ -2186,7 +2341,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 156 | ರಂಗು | raṅgu |  ಬಣ್ಣ (*baṇṇa*) | daily |"
     },
     {
       "id": 157,
@@ -2200,7 +2356,8 @@
       "meaning": "",
       "domain": "travel",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 157 | ಲಗಾಮು | lagāmu |  ಕಡಿವಾಣ (*kaḍivāṇa*) | travel |"
     },
     {
       "id": 158,
@@ -2214,7 +2371,8 @@
       "meaning": "",
       "domain": "nature",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 158 | ಶಿಕಾರಿ | śikāri |  ಬೇಟೆ (*bēṭe*) | nature |"
     },
     {
       "id": 159,
@@ -2228,7 +2386,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 159 | ಸರದಾರ | saradāra |  ಮುಂದಾಳು (*mundāḷu*) | admin |"
     },
     {
       "id": 160,
@@ -2242,7 +2401,8 @@
       "meaning": "",
       "domain": "social",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 160 | ಸಲಹೆ | salahe |  ಕಿವಿಮಾತು (*kivimātu*) | social |"
     },
     {
       "id": 161,
@@ -2256,7 +2416,8 @@
       "meaning": "",
       "domain": "social",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 161 | ಸಾಹೇಬು | sāhaēbu |  ದೊರೆ (*doṟe*) | social |"
     },
     {
       "id": 162,
@@ -2270,7 +2431,8 @@
       "meaning": "",
       "domain": "land",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 162 | ಸೀಮೆ | sīme |  ಗಡಿ (*gaḍi*) | land |"
     },
     {
       "id": 163,
@@ -2284,7 +2446,8 @@
       "meaning": "",
       "domain": "time",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 163 | ಹಂಗಾಮು | haṅgāmu |  ಹೊತ್ತು (*hoṭṭu*) | time |"
     },
     {
       "id": 164,
@@ -2298,7 +2461,8 @@
       "meaning": "",
       "domain": "home",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 164 | ಜಮಖಾನ | jamakhāna |  ಚಾಪೆ (*cāpe*) | home |"
     },
     {
       "id": 165,
@@ -2312,7 +2476,8 @@
       "meaning": "",
       "domain": "music",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 165 | ತಬಲಾ | tabalā |  ತಮಟೆ (*tamaṭe*) | music |"
     },
     {
       "id": 166,
@@ -2326,7 +2491,8 @@
       "meaning": "",
       "domain": "finance",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 166 | ದಮ್ಮಡಿ | dammaḍi |  ಕಾಸು (*kāsu*) | finance |"
     },
     {
       "id": 167,
@@ -2340,7 +2506,8 @@
       "meaning": "",
       "domain": "tech",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 167 | ಪಿಸ್ತೂಲು | pistūlu |  ಸಿಡಿ-ಕೊಳವೆ (*siḍi-koḷave*) | tech |"
     },
     {
       "id": 168,
@@ -2354,7 +2521,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 168 | ಬರಖಾಸ್ತು | barakhāstu |  ತೆಗೆದುಹಾಕುವಿಕೆ (*tegeduhākuvike*) | admin |"
     },
     {
       "id": 169,
@@ -2368,7 +2536,8 @@
       "meaning": "",
       "domain": "finance",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 169 | ಮುಫತ್ತು | muphattu |  ಉಚಿತ-ಕೊಡುಗೆ (*ucita-koḍuge* / *baṟi*) | finance |"
     },
     {
       "id": 170,
@@ -2382,7 +2551,8 @@
       "meaning": "",
       "domain": "law",
       "group": "2. Persian Loans (91–170)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 170 | ಕಾಯ್ದೆ | kāyde |  ಕಟ್ಟಳೆ (*kaṭṭaḷe*) | law |"
     },
     {
       "id": 171,
@@ -2396,7 +2566,8 @@
       "meaning": "",
       "domain": "food",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 171 | ಅನಾನಸು | anānasu | Portuguese | ಮುಳ್ಳು-ಹಣ್ಣು (*muḷḷu-haṇṇu*) | food |"
     },
     {
       "id": 172,
@@ -2410,7 +2581,8 @@
       "meaning": "",
       "domain": "clothing",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 172 | ಇಸ್ತ್ರಿ | istri | Portuguese | ಬಟ್ಟೆ-ಸರಿ (*baṭṭe-sari*) | clothing |"
     },
     {
       "id": 173,
@@ -2424,7 +2596,8 @@
       "meaning": "",
       "domain": "school",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 173 | ಮೇಷ್ಟ್ರು | mēṣṭru | Portuguese | ಕಲಿಸುವವ (*kalisuvava*) | school |"
     },
     {
       "id": 174,
@@ -2438,7 +2611,8 @@
       "meaning": "",
       "domain": "work",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 174 | ಮೇಸ್ತ್ರಿ | mēstri | Portuguese | ಕಟ್ಟುವ-ಆಳು (*kaṭṭuva-āḷu*) | work |"
     },
     {
       "id": 175,
@@ -2452,7 +2626,8 @@
       "meaning": "",
       "domain": "social",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 175 | ಪಾದ್ರಿ | pādri | Portuguese | ಬೋಧಕ (*bōdhaka*) | social |"
     },
     {
       "id": 176,
@@ -2466,7 +2641,8 @@
       "meaning": "",
       "domain": "home",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 176 | ಲಾಂದ್ರ | lāndra | Portuguese | ದೀವಿಗೆ (*dīvige*) | home |"
     },
     {
       "id": 177,
@@ -2480,7 +2656,8 @@
       "meaning": "",
       "domain": "clothing",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 177 | ಕಾಜಾ | kājā | Portuguese | ಗುಂಡಿ-ತೂತು (*guṇḍi-tūtu*) | clothing |"
     },
     {
       "id": 178,
@@ -2494,7 +2671,8 @@
       "meaning": "",
       "domain": "home",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 178 | ಅಲ್ಮಾರು | almāru | Portuguese | ಗೂಡು (*gūḍu*) | home |"
     },
     {
       "id": 179,
@@ -2508,7 +2686,8 @@
       "meaning": "",
       "domain": "food",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 179 | ಬಟಾಟೆ | baṭāṭe | Portuguese | ನೆಲ-ಗೆಡ್ಡೆ (*nela-geḍḍe*) | food |"
     },
     {
       "id": 180,
@@ -2522,7 +2701,8 @@
       "meaning": "",
       "domain": "food",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 180 | ಪಪ್ಪಾಯಿ | pappāyi | Portuguese | ಹಣ್ಣು-ಮರ (*haṇṇu-mara*) | food |"
     },
     {
       "id": 181,
@@ -2536,7 +2716,8 @@
       "meaning": "",
       "domain": "food",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 181 | ಗೋಡಂಬಿ | gōḍambi | Portuguese | ಕಾಜು-ಬೀಜ (*kāju-bīja*) | food |"
     },
     {
       "id": 182,
@@ -2550,7 +2731,8 @@
       "meaning": "",
       "domain": "home",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 182 | ಸಾಬೂನು (ಕರಾವಳಿ) | sābūnu | Portuguese | ನೊರೆ-ಕಾಯಿ (*noṟe-kāyi*) | home |"
     },
     {
       "id": 183,
@@ -2564,7 +2746,8 @@
       "meaning": "",
       "domain": "clothing",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 183 | ಕಮೀಸು | kamīsu | Portuguese | ಅಂಗಿ (*aṅgi*) | clothing |"
     },
     {
       "id": 184,
@@ -2578,7 +2761,8 @@
       "meaning": "",
       "domain": "trade",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 184 | ಪೀಪಾಯಿ | pīpāyi | Portuguese | ಬ್ಯಾರೆಲ್-ತೊಟ್ಟಿ (*toṭṭi*) | trade |"
     },
     {
       "id": 185,
@@ -2592,7 +2776,8 @@
       "meaning": "",
       "domain": "home",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 185 | ಬಾಲ್ದಿ | bāldi | Portuguese | ಕೊಡ (*koḍa*) | home |"
     },
     {
       "id": 186,
@@ -2606,7 +2791,8 @@
       "meaning": "",
       "domain": "travel",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 186 | ಮರೀನು | marīnu | Portuguese | ಕಡಲು-ಪಡೆ (*kaḍalu-paḍe*) | travel |"
     },
     {
       "id": 187,
@@ -2620,7 +2806,8 @@
       "meaning": "",
       "domain": "travel",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 187 | ಆಂಕ್ರ | āṅkra | Portuguese | ಕೊಂಡಿ (*koṇḍi*) | travel |"
     },
     {
       "id": 188,
@@ -2634,7 +2821,8 @@
       "meaning": "",
       "domain": "food",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 188 | ಬೊಂಬಾಯಿ (ಬಾಳೆ) | bombāyi | Portuguese | ಬಾಳೆ-ಹಣ್ಣು (*bāḷe-haṇṇu*) | food |"
     },
     {
       "id": 189,
@@ -2648,7 +2836,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 189 | ಕಾದೆ | kāde | Portuguese | ಕಟ್ಟಳೆ-ಓಲೆ (*kaṭṭaḷe-ōle*) | admin |"
     },
     {
       "id": 190,
@@ -2662,7 +2851,8 @@
       "meaning": "",
       "domain": "home",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 190 | ಗಾಜು | gāju | Portuguese | ಕನ್ನಡಿ-ಕಲ್ಲು (*kannaḍi-kallu*) | home |"
     },
     {
       "id": 191,
@@ -2676,7 +2866,8 @@
       "meaning": "",
       "domain": "home",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 191 | ಜನೆಲು | janelu | Portuguese | ಕಿಟಕಿ (*kiṭaki*) | home |"
     },
     {
       "id": 192,
@@ -2690,7 +2881,8 @@
       "meaning": "",
       "domain": "trade",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 192 | ತಂಬಾಕು | tambāku | Portuguese | ಹೊಗೆ-ಸೊಪ್ಪು (*hoge-soppu*) | trade |"
     },
     {
       "id": 193,
@@ -2704,7 +2896,8 @@
       "meaning": "",
       "domain": "home",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 193 | ಪೆಟ್ಟಿಗೆ | peṭṭige | Portuguese | ಮಂಜೂಷೆ-ಪೆಟ್ಟಿಗೆ (*peṭṭige*) | home |"
     },
     {
       "id": 194,
@@ -2718,7 +2911,8 @@
       "meaning": "",
       "domain": "clothing",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 194 | ಬೂಟು | būṭu | Portuguese | ಮೆಟ್ಟು (*meṭṭu*) | clothing |"
     },
     {
       "id": 195,
@@ -2732,7 +2926,8 @@
       "meaning": "",
       "domain": "nature",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 195 | ಮಾಲಿ | māli | Portuguese | ತೋಟಗಾರ (*tōṭagāra*) | nature |"
     },
     {
       "id": 196,
@@ -2746,7 +2941,8 @@
       "meaning": "",
       "domain": "social",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 196 | ಮೀಸಾ | mīsā | Portuguese | ಕೂಟ-ನೆನಪು (*kūṭa-nenapu*) | social |"
     },
     {
       "id": 197,
@@ -2760,7 +2956,8 @@
       "meaning": "",
       "domain": "travel",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 197 | ಲಂಗರು | laṅgaru | Portuguese | ಕೊಂಡಿ-ಕಲ್ಲು (*koṇḍi-kallu*) | travel |"
     },
     {
       "id": 198,
@@ -2774,7 +2971,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 198 | ಸಾವೊ | sāvo | Portuguese | ಮಸಿ-ಹಲ್ಲು (*masi-hallu*) | daily |"
     },
     {
       "id": 199,
@@ -2788,7 +2986,8 @@
       "meaning": "",
       "domain": "finance",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 199 | ಕೌಂತು | kauntu | Portuguese | ಲೆಕ್ಕ-ಕೂಟ (*lekka-kūṭa*) | finance |"
     },
     {
       "id": 200,
@@ -2802,7 +3001,8 @@
       "meaning": "",
       "domain": "home",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 200 | ಚಾವಿ | cāvi | Portuguese | ಕೀಲಿ (*kīli*) | home |"
     },
     {
       "id": 201,
@@ -2816,7 +3016,8 @@
       "meaning": "",
       "domain": "home",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 201 | ತಾವಾ | tāvā | Portuguese | ಹಂಚು (*hañcu*) | home |"
     },
     {
       "id": 202,
@@ -2830,7 +3031,8 @@
       "meaning": "",
       "domain": "nature",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 202 | ಬಾತು | bātu | Portuguese | ಬಾತುಕೋಳಿ (*bātukōḷi*) | nature |"
     },
     {
       "id": 203,
@@ -2844,7 +3046,8 @@
       "meaning": "",
       "domain": "social",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 203 | ಮಾಸ್ತಿ | māsti | Portuguese | ಆಟ-ಕೂಟ (*āṭa-kūṭa*) | social |"
     },
     {
       "id": 204,
@@ -2858,7 +3061,8 @@
       "meaning": "",
       "domain": "travel",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 204 | ರೇವು | rēvu | Portuguese | ಒಡ-ತಾಣ (*oḍa-tāṇa*) | travel |"
     },
     {
       "id": 205,
@@ -2872,7 +3076,8 @@
       "meaning": "",
       "domain": "home",
       "group": "3. Portuguese Loans (171–205)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 205 | ಸಲಾಕೆ | salāke | Portuguese | ಕಡ್ಡಿ (*kaḍḍi*) | home |"
     },
     {
       "id": 206,
@@ -2886,7 +3091,8 @@
       "meaning": "",
       "domain": "place",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 206 | ವಾಠಾರ | vāṭhāra | Marathi | ಕೇರಿ (*kēri*) | place |"
     },
     {
       "id": 207,
@@ -2900,7 +3106,8 @@
       "meaning": "",
       "domain": "home",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 207 | ಖೋಲಿ | khōli | Marathi | ಕೊಠಡಿ (*koṭhaḍi*) | home |"
     },
     {
       "id": 208,
@@ -2914,7 +3121,8 @@
       "meaning": "",
       "domain": "time",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 208 | ಲವ್ಕರ | lavkara | Marathi | ಬೇಗ (*bēga*) | time |"
     },
     {
       "id": 209,
@@ -2928,7 +3136,8 @@
       "meaning": "",
       "domain": "food",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 209 | ಸಾಂಡಿಗೆ | sāṇḍige | Marathi | ವಡಿ (*vaḍi*) | food |"
     },
     {
       "id": 210,
@@ -2942,7 +3151,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 210 | ತ್ರಾಸ | trāsa | Marathi | ಕಾಡು (*kāḍu*) | daily |"
     },
     {
       "id": 211,
@@ -2956,7 +3166,8 @@
       "meaning": "",
       "domain": "home",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 211 | ವಟಿ | vaṭi | Marathi | ಬಟ್ಟಲು (*baṭṭalu*) | home |"
     },
     {
       "id": 212,
@@ -2970,7 +3181,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 212 | ಖರೆ | khare | Marathi | ದಿಟ್ಟ (*diṭṭa*) | daily |"
     },
     {
       "id": 213,
@@ -2984,7 +3196,8 @@
       "meaning": "",
       "domain": "shape",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 213 | ಗೋಳ | gōḷa | Marathi | ಉಂಡೆ (*uṇḍe*) | shape |"
     },
     {
       "id": 214,
@@ -2998,7 +3211,8 @@
       "meaning": "",
       "domain": "place",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 214 | ಚಾಳ | cāḷa | Marathi | ಸಾಲು-ಮನೆ (*sālu-mane*) | place |"
     },
     {
       "id": 215,
@@ -3012,7 +3226,8 @@
       "meaning": "",
       "domain": "measure",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 215 | ಜೋಡಿ | jōḍi | Marathi | ಜೋಡು (*jōḍu*) | measure |"
     },
     {
       "id": 216,
@@ -3026,7 +3241,8 @@
       "meaning": "",
       "domain": "clothing",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 216 | ಟೊಪ್ಪಿ | ṭoppi | Marathi | ಮುಚ್ಚಳ (*muccaḷa*) | clothing |"
     },
     {
       "id": 217,
@@ -3040,7 +3256,8 @@
       "meaning": "",
       "domain": "home",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 217 | ಡಬ್ಬಿ | ḍabbi | Marathi | ಡಬ್ಬ (*ḍabba*) | home |"
     },
     {
       "id": 218,
@@ -3054,7 +3271,8 @@
       "meaning": "",
       "domain": "trade",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 218 | ತಂಬಾಕು-ಚೀಲ | cīla | Marathi | ಚೀಲ (*cīla*) | trade |"
     },
     {
       "id": 219,
@@ -3068,7 +3286,8 @@
       "meaning": "",
       "domain": "social",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 219 | ದಂಗಾ | daṅgā | Marathi | ಗದ್ದಲ (*gaddala*) | social |"
     },
     {
       "id": 220,
@@ -3082,7 +3301,8 @@
       "meaning": "",
       "domain": "social",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 220 | ಧಮಕಿ | dhamaki | Marathi | ಬೆದರಿಕೆ (*bedarike*) | social |"
     },
     {
       "id": 221,
@@ -3096,7 +3316,8 @@
       "meaning": "",
       "domain": "emotion",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 221 | ನಖ್ರಾ | nakhrā | Marathi | ಹಠ (*haṭha*) | emotion |"
     },
     {
       "id": 222,
@@ -3110,7 +3331,8 @@
       "meaning": "",
       "domain": "social",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 222 | ಪೋರ | pōra | Marathi | ಹುಡುಗ (*huḍuga*) | social |"
     },
     {
       "id": 223,
@@ -3124,7 +3346,8 @@
       "meaning": "",
       "domain": "trait",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 223 | ಬಡಾಯಿ | baḍāyi | Marathi | ಜಂಬ (*jamba*) | trait |"
     },
     {
       "id": 224,
@@ -3138,7 +3361,8 @@
       "meaning": "",
       "domain": "finance",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 224 | ಭಂಡಾರ | bhaṇḍāra | Marathi | ಬೊಕ್ಕಸ (*bokkasa*) | finance |"
     },
     {
       "id": 225,
@@ -3152,7 +3376,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 225 | ಮಜಬೂತು | majabūtu | Marathi | ಗಟ್ಟಿ (*gaṭṭi*) | daily |"
     },
     {
       "id": 226,
@@ -3166,7 +3391,8 @@
       "meaning": "",
       "domain": "moral",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 226 | ಮೋಸ | mōsa | Marathi | ಮೋಸ-ಕೂಟ (*mōsa* / *vañcane*) | moral |"
     },
     {
       "id": 227,
@@ -3180,7 +3406,8 @@
       "meaning": "",
       "domain": "food",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 227 | ರೊಟ್ಟಿ | roṭṭi | Marathi | ರೊಟ್ಟಿ-ಹಂಚು (*roṭṭi*) | food |"
     },
     {
       "id": 228,
@@ -3194,7 +3421,8 @@
       "meaning": "",
       "domain": "trade",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 228 | ಲಾಭ-ಹಾನಿ (ಹಾನಿ) | hāni | Marathi | ಕೇಡು (*kēḍu*) | trade |"
     },
     {
       "id": 229,
@@ -3208,7 +3436,8 @@
       "meaning": "",
       "domain": "place",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 229 | ವಾಡಾ | vāḍā | Marathi | ಮನೆ-ಕೂಟ (*mane-kūṭa*) | place |"
     },
     {
       "id": 230,
@@ -3222,7 +3451,8 @@
       "meaning": "",
       "domain": "land",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 230 | ಶೇತ | śēta | Marathi | ಹೊಲ (*hola*) | land |"
     },
     {
       "id": 231,
@@ -3236,7 +3466,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 231 | ಸಂಗತಿ | saṅgati | Marathi | ಸುದ್ದಿ (*suddi*) | daily |"
     },
     {
       "id": 232,
@@ -3250,7 +3481,8 @@
       "meaning": "",
       "domain": "measure",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 232 | ಸವಾಯಿ | savāyi | Marathi | ಹೆಚ್ಚಳ (*heccaḷa*) | measure |"
     },
     {
       "id": 233,
@@ -3264,7 +3496,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 233 | ಹರಕತ್ತು | harakattu | Marathi | ತಡೆ (*taḍe*) | daily |"
     },
     {
       "id": 234,
@@ -3278,7 +3511,8 @@
       "meaning": "",
       "domain": "food",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 234 | ಹಳದ | haḷada | Marathi | ಅರಿಶಿನ (*ariśina*) | food |"
     },
     {
       "id": 235,
@@ -3292,7 +3526,8 @@
       "meaning": "",
       "domain": "nature",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 235 | ಖಡಕ | khaḍaka | Marathi | ಕಲ್ಲು-ಗಟ್ಟಿ (*kallu-gaṭṭi*) | nature |"
     },
     {
       "id": 236,
@@ -3306,7 +3541,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 236 | ಗರಜು | garaju | Marathi | ಬೇಕು (*bēku*) | daily |"
     },
     {
       "id": 237,
@@ -3320,7 +3556,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 237 | ಚಾಲೂ | cālū | Marathi | ನಡೆಯುವ (*naḍeyuva*) | daily |"
     },
     {
       "id": 238,
@@ -3334,7 +3571,8 @@
       "meaning": "",
       "domain": "social",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 238 | ಜುಲುಮ | juluma | Marathi | ಒತ್ತಾಯ (*ottāya*) | social |"
     },
     {
       "id": 239,
@@ -3348,7 +3586,8 @@
       "meaning": "",
       "domain": "place",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 239 | ಠಿಕಾಣೆ | ṭhikāṇe | Marathi | ನೆಲೆ (*nele*) | place |"
     },
     {
       "id": 240,
@@ -3362,7 +3601,8 @@
       "meaning": "",
       "domain": "body",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 240 | ತೊಬರಾ | tobarā | Marathi | ಬಾಯಿ-ಕಟ್ಟು (*bāyi-kaṭṭu*) | body |"
     },
     {
       "id": 241,
@@ -3376,7 +3616,8 @@
       "meaning": "",
       "domain": "clothing",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 241 | ಧೋತರ | dhōtara | Marathi | ಪಂಚೆ (*pañce*) | clothing |"
     },
     {
       "id": 242,
@@ -3390,7 +3631,8 @@
       "meaning": "",
       "domain": "culture",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 242 | ನಾಟಕ | nāṭaka | Marathi | ಆಟ (*āṭa*) | culture |"
     },
     {
       "id": 243,
@@ -3404,7 +3646,8 @@
       "meaning": "",
       "domain": "time",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 243 | ಪಾಳೆ | pāḷe | Marathi | ಸರದಿ (*saradi*) | time |"
     },
     {
       "id": 244,
@@ -3418,7 +3661,8 @@
       "meaning": "",
       "domain": "politics",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 244 | ಬಂಡಾಯ | baṇḍāya | Marathi | ತಿರುಗುಬೀಳು (*tirugubīḷu*) | politics |"
     },
     {
       "id": 245,
@@ -3432,7 +3676,8 @@
       "meaning": "",
       "domain": "travel",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 245 | ಮಜಲ | majala | Marathi | ಹಂತ (*hanta*) | travel |"
     },
     {
       "id": 246,
@@ -3446,7 +3691,8 @@
       "meaning": "",
       "domain": "travel",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 246 | ಮುಕ್ಕಾಂ | mukkāṃ | Marathi | ತಂಗುವಿಕೆ (*taṅguvike*) | travel |"
     },
     {
       "id": 247,
@@ -3460,7 +3706,8 @@
       "meaning": "",
       "domain": "daily",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 247 | ರಗಡ | ragaḍa | Marathi | ಗುಂಪು (*gumpu*) | daily |"
     },
     {
       "id": 248,
@@ -3474,7 +3721,8 @@
       "meaning": "",
       "domain": "object",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 248 | ಲಾಠಿ | lāṭhi | Marathi | ದೊಣ್ಣೆ (*doṇṇe*) | object |"
     },
     {
       "id": 249,
@@ -3488,7 +3736,8 @@
       "meaning": "",
       "domain": "land",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 249 | ವಸಾಯಿ | vasāyi | Marathi | ತೆಂಗಿನ-ತೋಟ (*teṅgina-tōṭa*) | land |"
     },
     {
       "id": 250,
@@ -3502,7 +3751,8 @@
       "meaning": "",
       "domain": "nature",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 250 | ಸಣ್ಣ-ಮರಿ | mari | Marathi | ಮರಿ (*mari*) | nature |"
     },
     {
       "id": 251,
@@ -3516,7 +3766,8 @@
       "meaning": "",
       "domain": "mind",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 251 | ಹುಶಾರು | huśāru | Marathi | ಎಚ್ಚರ (*eccara*) | mind |"
     },
     {
       "id": 252,
@@ -3530,7 +3781,8 @@
       "meaning": "",
       "domain": "body",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 252 | ಗಾಯ | gāya | Marathi | ಗಾಯ-ಬೇನೆ (*gāya* / *nōvu*) | body |"
     },
     {
       "id": 253,
@@ -3544,7 +3796,8 @@
       "meaning": "",
       "domain": "place",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 253 | ಚೌಕ | cauka | Marathi | ಚೌಕ-ಬೀದಿ (*cauka*) | place |"
     },
     {
       "id": 254,
@@ -3558,7 +3811,8 @@
       "meaning": "",
       "domain": "music",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 254 | ಡೋಲ | ḍōla | Marathi | ತಮಟೆ (*tamaṭe*) | music |"
     },
     {
       "id": 255,
@@ -3572,7 +3826,8 @@
       "meaning": "",
       "domain": "place",
       "group": "4. Marathi Loans & Contact Terms (206–255)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 255 | ಪೆಂಡಾಲ | peṇḍāla | Marathi | ಚಪ್ಪರ (*cappara*) | place |"
     },
     {
       "id": 256,
@@ -3586,7 +3841,8 @@
       "meaning": "",
       "domain": "social",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 256 | ಕರಾವಳಿ-ಭಟ್ಟ | bhaṭṭa | Konkani | ಓದುಗ (*ōduga*) | social |"
     },
     {
       "id": 257,
@@ -3600,7 +3856,8 @@
       "meaning": "",
       "domain": "nature",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 257 | ಗಾಳಿ-ಮರ | gāḷi | Konkani | ಗಾಳಿ (*gāḷi*) | nature |"
     },
     {
       "id": 258,
@@ -3614,7 +3871,8 @@
       "meaning": "",
       "domain": "trade",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 258 | ಪೋತ | pōta | Konkani | ಚೀಲ (*cīla*) | trade |"
     },
     {
       "id": 259,
@@ -3628,7 +3886,8 @@
       "meaning": "",
       "domain": "land",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 259 | ಬೈತ | baita | Konkani | ಬೇಲಿ (*bēli*) | land |"
     },
     {
       "id": 260,
@@ -3642,7 +3901,8 @@
       "meaning": "",
       "domain": "clothing",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 260 | ಮುಂಡಾಸು (ಕರಾವಳಿ) | muṇḍāsu | Konkani | ತಲೆ-ಬಟ್ಟೆ (*tale-baṭṭe*) | clothing |"
     },
     {
       "id": 261,
@@ -3656,7 +3916,8 @@
       "meaning": "",
       "domain": "food",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 261 | ಕಡಲ-ಬಾಳೆ | bāḷe | Konkani | ಬಾಳೆ (*bāḷe*) | food |"
     },
     {
       "id": 262,
@@ -3670,7 +3931,8 @@
       "meaning": "",
       "domain": "coast",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 262 | ಚೋಣ | cōṇa | Konkani | ಮೀನು-ಬಲೆ (*mīnu-bale*) | coast |"
     },
     {
       "id": 263,
@@ -3684,7 +3946,8 @@
       "meaning": "",
       "domain": "culture",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 263 | ತೊರಣೆ | toraṇe | Konkani | ಮಾಲೆ (*māle*) | culture |"
     },
     {
       "id": 264,
@@ -3698,7 +3961,8 @@
       "meaning": "",
       "domain": "coast",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 264 | ದೋಣಿ-ಕಟ್ಟೆ | kaṭṭe | Konkani | ಕಟ್ಟೆ (*kaṭṭe*) | coast |"
     },
     {
       "id": 265,
@@ -3712,7 +3976,8 @@
       "meaning": "",
       "domain": "food",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 265 | ಪಾತ್ರೊಡೆ | pātroḍe | Konkani | ಕೆಸುವಿನ-ಅಡಿಕೆ (*kesuvina-aḍike*) | food |"
     },
     {
       "id": 266,
@@ -3726,7 +3991,8 @@
       "meaning": "",
       "domain": "coast",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 266 | ಬೋಟು | bōṭu | Konkani | ದೋಣಿ (*dōṇi*) | coast |"
     },
     {
       "id": 267,
@@ -3740,7 +4006,8 @@
       "meaning": "",
       "domain": "home",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 267 | ಮಂಚಿ | mañci | Konkani | ಮಂಚ (*mañca*) | home |"
     },
     {
       "id": 268,
@@ -3754,7 +4021,8 @@
       "meaning": "",
       "domain": "food",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 268 | ರೊಟ್ಟೆ | roṭṭe | Konkani | ರೊಟ್ಟಿ (*roṭṭi*) | food |"
     },
     {
       "id": 269,
@@ -3768,7 +4036,8 @@
       "meaning": "",
       "domain": "place",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 269 | ವಾಡೆ | vāḍe | Konkani | ಮನೆ-ಸಾಲು (*mane-sālu*) | place |"
     },
     {
       "id": 270,
@@ -3782,7 +4051,8 @@
       "meaning": "",
       "domain": "social",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 270 | ಹಬ್ಬ-ಕೂಟ | kūṭa | Konkani | ಕೂಟ (*kūṭa*) | social |"
     },
     {
       "id": 271,
@@ -3796,7 +4066,8 @@
       "meaning": "",
       "domain": "food",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 271 | ಅಂಬಾಡೆ | ambāḍe | Konkani | ಮಾವು-ಹಣ್ಣು (*māvu-haṇṇu*) | food |"
     },
     {
       "id": 272,
@@ -3810,7 +4081,8 @@
       "meaning": "",
       "domain": "home",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 272 | ಕನ್ನಡಿ-ಕೋಣೆ | kōṇe | Konkani | ಮೂಲೆ (*mūle*) | home |"
     },
     {
       "id": 273,
@@ -3824,7 +4096,8 @@
       "meaning": "",
       "domain": "nature",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 273 | ಗೋಳಿ | gōḷi | Konkani | ಆಲ-ಮರ (*āla-mara*) | nature |"
     },
     {
       "id": 274,
@@ -3838,7 +4111,8 @@
       "meaning": "",
       "domain": "craft",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 274 | ಚರಕ | caraka | Konkani | ನೂಲುವ-ಚಕ್ರ (*nūluva-cakra*) | craft |"
     },
     {
       "id": 275,
@@ -3852,7 +4126,8 @@
       "meaning": "",
       "domain": "home",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 275 | ಜೋಕಾಲಿ | jōkāli | Konkani | ತೂಗು-ಮಂಚ (*tūgu-mañca*) | home |"
     },
     {
       "id": 276,
@@ -3866,7 +4141,8 @@
       "meaning": "",
       "domain": "admin",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 276 | ತಳಾರ | taḷāra | Konkani | ಕಾವಲು (*kāvalu*) | admin |"
     },
     {
       "id": 277,
@@ -3880,7 +4156,8 @@
       "meaning": "",
       "domain": "coast",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 277 | ದಂಡೆ | daṇḍe | Konkani | ತೀರ (*tīra*) | coast |"
     },
     {
       "id": 278,
@@ -3894,7 +4171,8 @@
       "meaning": "",
       "domain": "coast",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 278 | ನಾವೆ | nāve | Konkani | ದೋಣಿ (*dōṇi*) | coast |"
     },
     {
       "id": 279,
@@ -3908,7 +4186,8 @@
       "meaning": "",
       "domain": "home",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 279 | ಪಣತಿ | paṇati | Konkani | ಹಣತೆ (*haṇate*) | home |"
     },
     {
       "id": 280,
@@ -3922,7 +4201,8 @@
       "meaning": "",
       "domain": "travel",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 280 | ಬಂಡಿ-ಹಾದಿ | hādi | Konkani | ದಾರಿ (*dāri*) | travel |"
     },
     {
       "id": 281,
@@ -3936,7 +4216,8 @@
       "meaning": "",
       "domain": "home",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 281 | ಮಡಕೆ | maḍake | Konkani | ಮಡಿಕೆ (*maḍike*) | home |"
     },
     {
       "id": 282,
@@ -3950,7 +4231,8 @@
       "meaning": "",
       "domain": "social",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 282 | ಮಾಣಿ | māṇi | Konkani | ಹುಡುಗ (*huḍuga*) | social |"
     },
     {
       "id": 283,
@@ -3964,7 +4246,8 @@
       "meaning": "",
       "domain": "travel",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 283 | ಯಾನ | yāna | Konkani | ನಡೆ (*naḍe*) | travel |"
     },
     {
       "id": 284,
@@ -3978,7 +4261,8 @@
       "meaning": "",
       "domain": "coast",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 284 | ರೇವು-ಕಟ್ಟೆ | rēvu | Konkani | ಒಡ-ತಾಣ (*oḍa-tāṇa*) | coast |"
     },
     {
       "id": 285,
@@ -3992,7 +4276,8 @@
       "meaning": "",
       "domain": "home",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 285 | ಲೋಟ | lōṭa | Konkani | ಚೊಂಬು (*combu*) | home |"
     },
     {
       "id": 286,
@@ -4006,7 +4291,8 @@
       "meaning": "",
       "domain": "time",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 286 | ವಾರ | vāra | Konkani | ದಿನ-ಸಾಲು (*dina-sālu*) | time |"
     },
     {
       "id": 287,
@@ -4020,7 +4306,8 @@
       "meaning": "",
       "domain": "trade",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 287 | ಸಂತೆ-ಕಟ್ಟೆ | sante | Konkani | ಸಂತೆ (*sante*) | trade |"
     },
     {
       "id": 288,
@@ -4034,7 +4321,8 @@
       "meaning": "",
       "domain": "nature",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 288 | ಹೊಳೆ-ಬದಿ | badi | Konkani | ಬದಿ (*badi*) | nature |"
     },
     {
       "id": 289,
@@ -4048,7 +4336,8 @@
       "meaning": "",
       "domain": "nature",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 289 | ಕಡಲ-ಕೋಳಿ | kōḷi | Konkani | ಕೋಳಿ (*kōḷi*) | nature |"
     },
     {
       "id": 290,
@@ -4062,7 +4351,8 @@
       "meaning": "",
       "domain": "land",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 290 | ಗದ್ದೆ-ಬದು | badu | Konkani | ಬದು (*badu*) | land |"
     },
     {
       "id": 291,
@@ -4076,7 +4366,8 @@
       "meaning": "",
       "domain": "coast",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 291 | ಚಿಪ್ಪು | cippu | Konkani | ಚಿಪ್ಪು (*cippu*) | coast |"
     },
     {
       "id": 292,
@@ -4090,7 +4381,8 @@
       "meaning": "",
       "domain": "nature",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 292 | ತಾಳೆ-ಗರಿ | gari | Konkani | ಗರಿ (*gari*) | nature |"
     },
     {
       "id": 293,
@@ -4104,7 +4396,8 @@
       "meaning": "",
       "domain": "food",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 293 | ದೋಸೆ-ಕಲ್ಲು | kallu | Konkani | ಕಲ್ಲು (*kallu*) | food |"
     },
     {
       "id": 294,
@@ -4118,7 +4411,8 @@
       "meaning": "",
       "domain": "coast",
       "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 294 | ಬಲೆ-ಗಾರ | bāle | Konkani | ಬಲೆ (*bale*) | coast |"
     },
     {
       "id": 295,
@@ -4132,7 +4426,8 @@
       "meaning": "",
       "domain": "finance",
       "group": "6. Dutch Loans — Disputed / Maritime Candidates (295–300)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 295 | ದುಡ್ಡು | duḍḍu | Dutch (disputed) | ಕಾಸು (*kāsu*) | finance |"
     },
     {
       "id": 296,
@@ -4146,7 +4441,8 @@
       "meaning": "",
       "domain": "home",
       "group": "6. Dutch Loans — Disputed / Maritime Candidates (295–300)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 296 | ಬಾಕ್ಸು | bāksu | Dutch (disputed) | ಪೆಟ್ಟಿಗೆ (*peṭṭige*) | home |"
     },
     {
       "id": 297,
@@ -4160,7 +4456,8 @@
       "meaning": "",
       "domain": "tech",
       "group": "6. Dutch Loans — Disputed / Maritime Candidates (295–300)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 297 | ಬೋಲ್ಟು | bōlṭu | Dutch (disputed) | ಮೊಳೆ (*moḷe*) | tech |"
     },
     {
       "id": 298,
@@ -4174,7 +4471,8 @@
       "meaning": "",
       "domain": "tech",
       "group": "6. Dutch Loans — Disputed / Maritime Candidates (295–300)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 298 | ಸ್ಕ್ರೂ | skrū | Dutch (disputed) | ತಿರುಪು-ಮೊಳೆ (*tirupu-moḷe*) | tech |"
     },
     {
       "id": 299,
@@ -4188,7 +4486,8 @@
       "meaning": "",
       "domain": "tech",
       "group": "6. Dutch Loans — Disputed / Maritime Candidates (295–300)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 299 | ಪಂಪು | pampu | Dutch (disputed) | ನೀರೆತ್ತುವ-ಕೊಳವೆ (*nīrettuva-koḷave*) | tech |"
     },
     {
       "id": 300,
@@ -4202,7 +4501,8 @@
       "meaning": "",
       "domain": "coast",
       "group": "6. Dutch Loans — Disputed / Maritime Candidates (295–300)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 300 | ಡಾಕ್ | ḍāk | Dutch (disputed) | ಒಡ-ತಾಣ (*oḍa-tāṇa*) | coast |"
     },
     {
       "id": 301,
@@ -4216,7 +4516,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 301 | ತಹಸೀಲ್ದಾರ | tahasīldāra |  ನಾಡ-ಮುಂದಾಳು "
     },
     {
       "id": 302,
@@ -4230,7 +4531,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 302 | ಜಮಾಬಂದಿ | jamābandi |  ಲೆಕ್ಕ-ಕಟ್ಟು "
     },
     {
       "id": 303,
@@ -4244,7 +4546,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 303 | ಪಹಣಿ | pahaṇi |  ನೆಲ-ಪಟ್ಟಿ "
     },
     {
       "id": 304,
@@ -4258,7 +4561,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 304 | ಮ್ಯುಟೇಶನ್-ದಾಖಲು | dākhala-māḍu  | ನೆಲ-ಬದಲಾವಣೆ "
     },
     {
       "id": 305,
@@ -4272,7 +4576,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 305 | ಕಂದಾಯ-ಬಾಕಿ | bāki-kandāya  | ಉಳಿದ-ತೆರಿಗೆ "
     },
     {
       "id": 306,
@@ -4286,7 +4591,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 306 | ಮಾಫಿ | māphi  | ಬಿಡುಗಡೆ"
     },
     {
       "id": 307,
@@ -4300,7 +4606,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 307 | ಇನಾಮತಿ | ināmati  | ಕೊಡುಗೆ-ನೆಲ "
     },
     {
       "id": 308,
@@ -4314,7 +4621,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 308 | ಖರಾಬು | kharābu  | ಹಾಳು-ನೆಲ "
     },
     {
       "id": 309,
@@ -4328,7 +4636,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 309 | ಪೋತಿ | pōti  | ನೆಲ-ಬರಹ"
     },
     {
       "id": 310,
@@ -4342,7 +4651,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 310 | ಖಾತೇದಾರ | khātēdāra |  ಲೆಕ್ಕದೊಡೆಯ "
     },
     {
       "id": 311,
@@ -4356,7 +4666,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 311 | ತಲಾಟಿ-ದಾಖಲೆ | dākhale  | ಊರು-ಬರಹ"
     },
     {
       "id": 312,
@@ -4370,7 +4681,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 312 | ಕರಣಿಕ-ಲೆಕ್ಕ | lekka |  ಬರಹ-ಕೂಟ "
     },
     {
       "id": 313,
@@ -4384,7 +4696,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 313 | ಸರ್ವೆ-ನಂಬರು | nambaru  | ಅಳತೆ-ಗುರುತು "
     },
     {
       "id": 314,
@@ -4398,7 +4711,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 314 | ಹಿಸ್ಸಾ-ಪಟ್ಟಿ | hissā-paṭṭi  | ಪಾಲು-ಸಾಲು "
     },
     {
       "id": 315,
@@ -4412,7 +4726,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 315 | ತಕರಾರು-ಅರ್ಜಿ | takrāru  | ದೂರು-ಮನವಿ "
     },
     {
       "id": 316,
@@ -4426,7 +4741,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 316 | ಸಾಗುವಳಿ-ಚೀಟಿ | sāguvaḷi |  ಉಳುಮೆ-ಓಲೆ "
     },
     {
       "id": 317,
@@ -4440,7 +4756,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 317 | ಬಂಜರು-ಜಮೀನು | banjaru |  ಬೀಳು-ನೆಲ "
     },
     {
       "id": 318,
@@ -4454,7 +4771,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 318 | ಮಾಮೂಲುದಾರ | māmuldāra  | ನಾಡ-ಮುಂದಾಳು "
     },
     {
       "id": 319,
@@ -4468,7 +4786,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 319 | ಕುಲಕರ್ಣಿ-ಓಲೆ | ōle  | ಊರು-ಲೆಕ್ಕ"
     },
     {
       "id": 320,
@@ -4482,7 +4801,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 320 | ದೇಸಾಯಿ | dēsāyi |  ನಾಡ-ದೊರೆ"
     },
     {
       "id": 321,
@@ -4496,7 +4816,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 321 | ನಾಡಗೌಡ | nāḍagauḍa |  ಊರು-ಮುಂದಾಳು "
     },
     {
       "id": 322,
@@ -4510,7 +4831,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 322 | ತೋಟ-ಪಟ್ಟಿ | paṭṭi  | ಸಾಲು-ಓಲೆ "
     },
     {
       "id": 323,
@@ -4524,7 +4846,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 323 | ಖರೀದಿ-ಖತ | khata  | ಕೊಂಡ-ಓಲೆ"
     },
     {
       "id": 324,
@@ -4538,7 +4861,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 324 | ಗಿರವಿ-ಖತ | giravi |  ಒತ್ತೆ-ಓಲೆ "
     },
     {
       "id": 325,
@@ -4552,7 +4876,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 325 | ಮುಚ್ಚಳಿಕೆ | muccaḷike  | ಒಪ್ಪಿಗೆ-ಬರಹ "
     },
     {
       "id": 326,
@@ -4566,7 +4891,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 326 | ಕಬಜಾ | kabjā  | ಕೈವಶ"
     },
     {
       "id": 327,
@@ -4580,7 +4906,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 327 | ಬಾಡಿಗೆ-ಬಾಕಿ | bāḍige  | ಬಾಡಿಗೆ-ಉಳಿಕೆ "
     },
     {
       "id": 328,
@@ -4594,7 +4921,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 328 | ರಕಂ | rakaṃ  | ಮೊತ್ತ-ಕಾಸು "
     },
     {
       "id": 329,
@@ -4608,7 +4936,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 329 | ಜಮತ್ | jamata  | ಕೂಟ"
     },
     {
       "id": 330,
@@ -4622,7 +4951,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 330 | ತಖ್ತಾ | takhtā |  ಹಲಗೆ"
     },
     {
       "id": 331,
@@ -4636,7 +4966,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 331 | ನಜರಾನಾ | najarānā  | ಕಾಣಿಕೆ "
     },
     {
       "id": 332,
@@ -4650,7 +4981,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 332 | ತಸದೀಕು | tasadīku  | ದೃಢ-ನೋಟ "
     },
     {
       "id": 333,
@@ -4664,7 +4996,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 333 | ಸನ್ನದು | sannadu  | ಆಣೆ-ಓಲೆ "
     },
     {
       "id": 334,
@@ -4678,7 +5011,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 334 | ಖಾಲಸಾ | khālasā  | ಅರಸ-ನೆಲ"
     },
     {
       "id": 335,
@@ -4692,7 +5026,8 @@
       "meaning": "",
       "domain": "",
       "group": "Revenue & Land Administration (301–335)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 335 | ವಸೂಲುದಾರ | vasūludāra  | ಕಲೆಗಾರ "
     },
     {
       "id": 336,
@@ -4706,7 +5041,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 336 | ಅದಾಲತ್ತು | adālattu  | ತೀರ್ಪು-ಕಟ್ಟೆ "
     },
     {
       "id": 337,
@@ -4720,7 +5056,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 337 | ಇಸ್ತೀಯಾರು | istīyāru  | ಸಾರಿಗೆ-ಓಲೆ "
     },
     {
       "id": 338,
@@ -4734,7 +5071,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 338 | ತಹಕೀಕು | tahakīku  | ಹುಡುಕಾಟ "
     },
     {
       "id": 339,
@@ -4748,7 +5086,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 339 | ದಫಾ | daphā  | ಹಂತ"
     },
     {
       "id": 340,
@@ -4762,7 +5101,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 340 | ನಜರಬಂಧಿ | najarabandhi  | ಕಾವಲು-ಕಟ್ಟು "
     },
     {
       "id": 341,
@@ -4776,7 +5116,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 341 | ಫರಾರ | pharāra  | ತಪ್ಪಿಸಿಕೊಳ್ಳುವಿಕೆ "
     },
     {
       "id": 342,
@@ -4790,7 +5131,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 342 | ಮುಚಲಕೆ | mucalake  | ಒಪ್ಪಿಗೆ-ಚೀಟಿ "
     },
     {
       "id": 343,
@@ -4804,7 +5146,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 343 | ರಿಮ್ಯಾಂಡು-ಕೈದಿ | kaidi  | ಸೆರೆಯಾಳು "
     },
     {
       "id": 344,
@@ -4818,7 +5161,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 344 | ವಾರಂಟು-ಹುಕುಂ | hukūmu  | ಕರೆ-ಆಣೆ "
     },
     {
       "id": 345,
@@ -4832,7 +5176,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 345 | ಸಜಾ | sajā  | ಶಿಕ್ಷೆ-ಬೇನೆ "
     },
     {
       "id": 346,
@@ -4846,7 +5191,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 346 | ಹಾಜರಾತಿ | hājarāti  | ಇರುವಿಕೆ "
     },
     {
       "id": 347,
@@ -4860,7 +5206,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 347 | ಖುಲಾಸೆ | khulāse  | ಬಿಡುಗಡೆ"
     },
     {
       "id": 348,
@@ -4874,7 +5221,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 348 | ಗುನಾಹು | gunāhu  | ತಪ್ಪು"
     },
     {
       "id": 349,
@@ -4888,7 +5236,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 349 | ತಲಾಶಿ | talāśi  | ತಡಕಾಟ "
     },
     {
       "id": 350,
@@ -4902,7 +5251,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 350 | ದಸ್ತಗಿರಿ | dastagiri |  ಹಿಡಿತ "
     },
     {
       "id": 351,
@@ -4916,7 +5266,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 351 | ಬಯಾನು | bayānu  | ನುಡಿ-ಬರಹ "
     },
     {
       "id": 352,
@@ -4930,7 +5281,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 352 | ಮಜಕೂರು | majakūru  | ತಿರುಳು-ಬರಹ "
     },
     {
       "id": 353,
@@ -4944,7 +5296,10 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 353 | ರುಜು | ruju  | ಕೈ-ಒಪ್ಪ | everyday | north-ka |",
+      "register": "everyday",
+      "region": "north-ka"
     },
     {
       "id": 354,
@@ -4958,7 +5313,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 354 | ವರದಿ-ನಕಲು | nakalu  | ಮರು-ಬರಹ "
     },
     {
       "id": 355,
@@ -4972,7 +5328,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 355 | ಶರಾ | śarā  | ತುದಿ-ಬರಹ "
     },
     {
       "id": 356,
@@ -4986,7 +5343,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 356 | ಹಕ್ಕುದಾರ | hakkudāra  | ಉರಿಮೆಗಾರ "
     },
     {
       "id": 357,
@@ -5000,7 +5358,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 357 | ಜವಾಬ್ದಾರಿ | javābdāri  | ಹೊಣೆಗಾರಿಕೆ "
     },
     {
       "id": 358,
@@ -5014,7 +5373,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 358 | ತಕರಾರು-ದಾರ | takrārudāra  | ದೂರುದಾರ "
     },
     {
       "id": 359,
@@ -5028,7 +5388,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 359 | ಜಾಮೀನುದಾರ | jāminudāra  | ಹೊಣೆಗಾರ "
     },
     {
       "id": 360,
@@ -5042,7 +5403,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 360 | ಖತರ್ನಾಕು | khatarnāku  | ಕೇಡಿನ "
     },
     {
       "id": 361,
@@ -5056,7 +5418,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 361 | ಗೈರತ್ತ | gairatta  | ಮಾನ-ಹೊಣೆ "
     },
     {
       "id": 362,
@@ -5070,7 +5433,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 362 | ಚಾಲಾನ | cālāna |  ಸಾಗಣೆ-ಚೀಟಿ "
     },
     {
       "id": 363,
@@ -5084,7 +5448,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 363 | ತಹವೀಲದಾರ | tahavīladāra |  ಒಪ್ಪಿಗೆ-ಮುಂದಾಳು "
     },
     {
       "id": 364,
@@ -5098,7 +5463,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 364 | ಫರಿಯಾದುದಾರ | phariyādudāra |  ದೂರುಗಾರ "
     },
     {
       "id": 365,
@@ -5112,7 +5478,8 @@
       "meaning": "",
       "domain": "",
       "group": "Court, Police & Legal Procedures (336–365)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 365 | ಸುಲಹ | sulaha  | ಒಡಂಬಡಿಕೆ"
     },
     {
       "id": 366,
@@ -5126,7 +5493,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 366 | ಇನಸಾಫು | inasāphu  | ಸರಿಯಾದ-ತೀರ್ಪು "
     },
     {
       "id": 367,
@@ -5140,7 +5508,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 367 | ಉಮೇದು | umēdu |  ಆಸೆ "
     },
     {
       "id": 368,
@@ -5154,7 +5523,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 368 | ಕಸರತ್ತು | kasarattu  | ಕಸುವು-ಆಟ "
     },
     {
       "id": 369,
@@ -5168,7 +5538,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 369 | ಖಯಾಲು | khayālu  | ನೆನಪು "
     },
     {
       "id": 370,
@@ -5182,7 +5553,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 370 | ಖಾಯಂ | khāyaṃ  | ನಿಂತ "
     },
     {
       "id": 371,
@@ -5196,7 +5568,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 371 | ಗಜಬರ | gajabara  | ಗದ್ದಲ "
     },
     {
       "id": 372,
@@ -5210,7 +5583,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 372 | ಚಮಕ | camaka |  ಹೊಳಪು "
     },
     {
       "id": 373,
@@ -5224,7 +5598,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 373 | ಜಮಾಯಿಸು | jamāyisu  | ಕೂಡಿಸು "
     },
     {
       "id": 374,
@@ -5238,7 +5613,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 374 | ಜಬರ | jabara |  ಗಟ್ಟಿ "
     },
     {
       "id": 375,
@@ -5252,7 +5628,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 375 | ಜೋರು | jōru |  ಬಿರುಸು "
     },
     {
       "id": 376,
@@ -5266,7 +5643,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 376 | ಟಪಾಲು | ṭapālu  | ಓಲೆ-ಸಾಗಣೆ "
     },
     {
       "id": 377,
@@ -5280,7 +5658,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 377 | ಡೌಲು | ḍaulu  | ತೋರಿಕೆ "
     },
     {
       "id": 378,
@@ -5294,7 +5673,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 378 | ತಗಾದೆ-ಬಾಕಿ | tagāde  | ಬೇಡಿಕೆ "
     },
     {
       "id": 379,
@@ -5308,7 +5688,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 379 | ತಮಾಮು | tamāmu  | ಪೂರ್ತಿ "
     },
     {
       "id": 380,
@@ -5322,7 +5703,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 380 | ತರಹ | taraha  | ಬಗೆ "
     },
     {
       "id": 381,
@@ -5336,7 +5718,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 381 | ದರ್ದು | dardu |  ನೋವು "
     },
     {
       "id": 382,
@@ -5350,7 +5733,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 382 | ದೌಲತ್ತು | daulattu  | ಸಿರಿ "
     },
     {
       "id": 383,
@@ -5364,7 +5748,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 383 | ನಜರ-ಬೀಳು | najara  | ನೋಟ "
     },
     {
       "id": 384,
@@ -5378,7 +5763,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 384 | ಪಕ್ಕಾ | pakkā |  ಗಟ್ಟಿ "
     },
     {
       "id": 385,
@@ -5392,7 +5778,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 385 | ಫಸಲು | phasalu  | ಬೆಳೆ "
     },
     {
       "id": 386,
@@ -5406,7 +5793,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 386 | ಬದಲಿ | badali  | ಮಾರ್ಪು "
     },
     {
       "id": 387,
@@ -5420,7 +5808,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 387 | ಬರೋಬರಿ | barōbari |  ಸರಿ "
     },
     {
       "id": 388,
@@ -5434,7 +5823,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 388 | ಮಜಲ-ದೂರ | majala  | ಹಾದಿ-ದೂರ "
     },
     {
       "id": 389,
@@ -5448,7 +5838,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 389 | ಮಾಲಿಕ | mālika  | ಒಡೆಯ "
     },
     {
       "id": 390,
@@ -5462,7 +5853,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 390 | ಮುಖ್ತಿಯಾರ | mukhtiyāra  | ಮುಂದಾಳು"
     },
     {
       "id": 391,
@@ -5476,7 +5868,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 391 | ಮೆಹನತ್ತು | mehanattu  | ದುಡಿಮೆ "
     },
     {
       "id": 392,
@@ -5490,7 +5883,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 392 | ರವಾನಿಸು | ravānisu |  ಕಳುಹಿಸು "
     },
     {
       "id": 393,
@@ -5504,7 +5898,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 393 | ಲಗಾಯಿತು | lagāyitu  | ಮೊದಲು "
     },
     {
       "id": 394,
@@ -5518,7 +5913,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 394 | ವಕಾಲತ್ತು | vakālattu  | ನುಡಿ-ಹೊಣೆ "
     },
     {
       "id": 395,
@@ -5532,7 +5928,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 395 | ಶಹಬಾಸ | śahabāsa |  ಮೆಚ್ಚುಗೆ "
     },
     {
       "id": 396,
@@ -5546,7 +5943,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 396 | ಸವಾಲ | savāla  | ಕೇಳ್ವಿ "
     },
     {
       "id": 397,
@@ -5560,7 +5958,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 397 | ಸಿಲಸಿಲಾ | silasilā  | ಸಾಲು "
     },
     {
       "id": 398,
@@ -5574,7 +5973,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 398 | ಹಜಮ | hajama  | ಜೀರ್ಣ "
     },
     {
       "id": 399,
@@ -5588,7 +5988,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 399 | ಹರಾಮಖೋರ | harāmakkhōra  | ಮೋಸಗಾರ "
     },
     {
       "id": 400,
@@ -5602,7 +6003,8 @@
       "meaning": "",
       "domain": "",
       "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sourceRow": "| 400 | ಹುಶಿಯಾರು | huśiyāru |  ಎಚ್ಚರ "
     }
   ]
 }

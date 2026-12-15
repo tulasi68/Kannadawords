@@ -194,6 +194,38 @@
         } catch (newspaperError) {
           console.warn("Newspaper vocabulary unavailable; existing merged vocabulary remains available.", newspaperError);
         }
+        try {
+          const importedLoansData = await getJson(new URL("../imported-loanwords.json", base), "no-cache");
+          if (importedLoansData.schemaVersion !== 1 || importedLoansData.entryCount !== 400 ||
+              !Array.isArray(importedLoansData.entries) || importedLoansData.entries.length !== 400) {
+            throw new Error("Imported loanword collection failed its 400-entry integrity check.");
+          }
+          const seenImported = new Set();
+          for (const row of importedLoansData.entries) {
+            const word = String(row.word || "").normalize("NFC").trim();
+            if (!word || seenImported.has(word) || !Array.isArray(row.alternatives)) {
+              throw new Error("Imported loanword collection contains an empty/duplicate word or invalid alternatives.");
+            }
+            seenImported.add(word);
+            if (!row.alternatives.length) continue;
+            let target = combinedByWord.get(word);
+            if (!target) {
+              target={entryId:"imported-loanword:"+word,sourceForms:[word],meaning:"",candidates:[]};
+              combinedByWord.set(word,target);
+            }
+            for (const candidate of row.alternatives) {
+              const form = cleanCandidateLabel(candidate);
+              if (form && !target.candidates.some(existing => existing.word === form)) {
+                target.candidates.push({
+                  word:form,origin:"uncertain",reviewStatus:"needs_review",originClassification:"uncertain",
+                  note:"Imported source row "+row.id+"; source language: "+row.sourceLanguage+". User-supplied native Kannada equivalent; linguistic and contextual review is pending."
+                });
+              }
+            }
+          }
+        } catch (importedLoansError) {
+          console.warn("Imported loanword collection unavailable for sentence lookup; other lexicons remain available.", importedLoansError);
+        }
         mergedMasterWritingIndex = [...combinedByWord.values()];
       } catch (mergedError) {
         mergedMasterWritingIndex = [];

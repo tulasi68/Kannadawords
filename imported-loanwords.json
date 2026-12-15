@@ -1,0 +1,5608 @@
+{
+  "schemaVersion": 1,
+  "sourceFile": "Pasted text(9).txt",
+  "sectionTitle": "Imported Words from Persian, Arabic, Portuguese, Konkani, Marathi",
+  "entryCount": 400,
+  "entries": [
+    {
+      "id": 1,
+      "word": "ಅರ್ಜಿ",
+      "roman": "arji",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಮನವಿ",
+      "alternatives": [
+        "ಮನವಿ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 2,
+      "word": "ದಾಖಲೆ",
+      "roman": "dākhale",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಉರುವು",
+      "alternatives": [
+        "ಉರುವು"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 3,
+      "word": "ತಾಲ್ಲೂಕು",
+      "roman": "tāllūku",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ನಾಡು",
+      "alternatives": [
+        "ನಾಡು"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 4,
+      "word": "ವಸೂಲಿ",
+      "roman": "vasūli",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕೊಳ್ಳುವಿಕೆ",
+      "alternatives": [
+        "ಕೊಳ್ಳುವಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 5,
+      "word": "ಸಹಿ",
+      "roman": "sahi",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕೈ-ಒಪ್ಪ",
+      "alternatives": [
+        "ಕೈ-ಒಪ್ಪ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 6,
+      "word": "ಕಾಗದ",
+      "roman": "kāgada",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಹಾಳೆ",
+      "alternatives": [
+        "ಹಾಳೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 7,
+      "word": "ರಸೀದಿ",
+      "roman": "rasīdi",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಒಡಿ-ಚೀಟಿ",
+      "alternatives": [
+        "ಒಡಿ-ಚೀಟಿ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 8,
+      "word": "ರಜೆ",
+      "roman": "raje",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಬಿಡುವು",
+      "alternatives": [
+        "ಬಿಡುವು"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 9,
+      "word": "ಖರ್ಚು",
+      "roman": "kharcu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಸೆಲವು",
+      "alternatives": [
+        "ಸೆಲವು"
+      ],
+      "meaning": "",
+      "domain": "finance",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 10,
+      "word": "ಜಮಾ",
+      "roman": "jamā",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕೂಡುವಿಕೆ",
+      "alternatives": [
+        "ಕೂಡುವಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "finance",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 11,
+      "word": "ಬಾಕಿ",
+      "roman": "bāki",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಉಳಿದುದು",
+      "alternatives": [
+        "ಉಳಿದುದು"
+      ],
+      "meaning": "",
+      "domain": "finance",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 12,
+      "word": "ಹುಕೂಮು",
+      "roman": "hukūmu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಆಣೆ",
+      "alternatives": [
+        "ಆಣೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 13,
+      "word": "ಮಾಜಿ",
+      "roman": "mājī",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಹಿಂದಿನ",
+      "alternatives": [
+        "ಹಿಂದಿನ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 14,
+      "word": "ಜಾಮೀನು",
+      "roman": "jāminu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಹೊಣೆ",
+      "alternatives": [
+        "ಹೊಣೆ"
+      ],
+      "meaning": "",
+      "domain": "law",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 15,
+      "word": "ಹಾಜರು",
+      "roman": "hājaru",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಇರುವಿಕೆ",
+      "alternatives": [
+        "ಇರುವಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 16,
+      "word": "ಗೈರುಹಾಜರು",
+      "roman": "gairuhājaru",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಇಲ್ಲದಿರುವಿಕೆ",
+      "alternatives": [
+        "ಇಲ್ಲದಿರುವಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 17,
+      "word": "ಮುತ್ತಾಯಿದು",
+      "roman": "muttāyidu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಒಡಂಬಡಿಕೆ",
+      "alternatives": [
+        "ಒಡಂಬಡಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "law",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 18,
+      "word": "ತಖೀದು",
+      "roman": "taqīdu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಎಚ್ಚರಿಕೆ",
+      "alternatives": [
+        "ಎಚ್ಚರಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 19,
+      "word": "ಮಾಮೂಲಿ",
+      "roman": "māmulī",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ವಾಡಿಕೆ",
+      "alternatives": [
+        "ವಾಡಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 20,
+      "word": "ತಾರೀಖು",
+      "roman": "tārīkhu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ದಿಟ್ಟ",
+      "alternatives": [
+        "ದಿಟ್ಟ"
+      ],
+      "meaning": "",
+      "domain": "time",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 21,
+      "word": "ವಖ್ತು",
+      "roman": "vakht",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಹೊತ್ತು",
+      "alternatives": [
+        "ಹೊತ್ತು"
+      ],
+      "meaning": "",
+      "domain": "time",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 22,
+      "word": "ಜಾಸ್ತಿ",
+      "roman": "jāsti",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಹೆಚ್ಚು",
+      "alternatives": [
+        "ಹೆಚ್ಚು"
+      ],
+      "meaning": "",
+      "domain": "measure",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 23,
+      "word": "ಖಾಲಿ",
+      "roman": "khāli",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಬರಿ",
+      "alternatives": [
+        "ಬರಿ"
+      ],
+      "meaning": "",
+      "domain": "measure",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 24,
+      "word": "ಆಖರು",
+      "roman": "ākharu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕೊನೆ",
+      "alternatives": [
+        "ಕೊನೆ"
+      ],
+      "meaning": "",
+      "domain": "time",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 25,
+      "word": "ಹಿಸ್ಸಾ",
+      "roman": "hissā",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಪಾಲು",
+      "alternatives": [
+        "ಪಾಲು"
+      ],
+      "meaning": "",
+      "domain": "measure",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 26,
+      "word": "ಕುರ್ಚಿ",
+      "roman": "kurci",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಮಣೆ",
+      "alternatives": [
+        "ಮಣೆ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 27,
+      "word": "ಸಾಬೂನು",
+      "roman": "sābūnu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ನೊರೆಕಾಯಿ",
+      "alternatives": [
+        "ನೊರೆಕಾಯಿ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 28,
+      "word": "ಜೇಬು",
+      "roman": "jēbu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕೀಸೆ",
+      "alternatives": [
+        "ಕೀಸೆ"
+      ],
+      "meaning": "",
+      "domain": "clothing",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 29,
+      "word": "ತಾಕತ್ತು",
+      "roman": "tākattu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕಸುವು",
+      "alternatives": [
+        "ಕಸುವು"
+      ],
+      "meaning": "",
+      "domain": "body",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 30,
+      "word": "ಹಿಮ್ಮತ್ತು",
+      "roman": "himmat",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಎದೆಗಾರಿಕೆ",
+      "alternatives": [
+        "ಎದೆಗಾರಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "trait",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 31,
+      "word": "ಇಜ್ಜತ್ತು",
+      "roman": "ijjatu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಮರ್ಯಾದೆ",
+      "alternatives": [
+        "ಮರ್ಯಾದೆ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 32,
+      "word": "ಅಕ್ಕಲ್",
+      "roman": "akkal",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ತಿಳುವು",
+      "alternatives": [
+        "ತಿಳುವು"
+      ],
+      "meaning": "",
+      "domain": "mind",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 33,
+      "word": "ಗರೀಬು",
+      "roman": "garību",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಬಡವ",
+      "alternatives": [
+        "ಬಡವ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 34,
+      "word": "ಅಮೀರು",
+      "roman": "amīru",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಒಡೆಯ",
+      "alternatives": [
+        "ಒಡೆಯ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 35,
+      "word": "ದುಕಾನು",
+      "roman": "dukānu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಅಂಗಡಿ",
+      "alternatives": [
+        "ಅಂಗಡಿ"
+      ],
+      "meaning": "",
+      "domain": "trade",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 36,
+      "word": "ನಫಾ",
+      "roman": "naphā",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಉಳಿತಾಯ",
+      "alternatives": [
+        "ಉಳಿತಾಯ"
+      ],
+      "meaning": "",
+      "domain": "trade",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 37,
+      "word": "ನುಕ್ಸಾನು",
+      "roman": "nuksānu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಹಾಳು",
+      "alternatives": [
+        "ಹಾಳು"
+      ],
+      "meaning": "",
+      "domain": "trade",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 38,
+      "word": "ಉದಾರಿ",
+      "roman": "udāri",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಸಾಲ",
+      "alternatives": [
+        "ಸಾಲ"
+      ],
+      "meaning": "",
+      "domain": "finance",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 39,
+      "word": "ಮಹಲ್",
+      "roman": "mahal",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಅರಮನೆ",
+      "alternatives": [
+        "ಅರಮನೆ"
+      ],
+      "meaning": "",
+      "domain": "place",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 40,
+      "word": "ಕಿಲ್ಲಾ",
+      "roman": "killā",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕೋಟೆ",
+      "alternatives": [
+        "ಕೋಟೆ"
+      ],
+      "meaning": "",
+      "domain": "place",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 41,
+      "word": "ದವಾ",
+      "roman": "davā",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಮದ್ದು",
+      "alternatives": [
+        "ಮದ್ದು"
+      ],
+      "meaning": "",
+      "domain": "health",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 42,
+      "word": "ದವಾಖಾನೆ",
+      "roman": "davākhāne",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಮದ್ದಿನ ಮನೆ",
+      "alternatives": [
+        "ಮದ್ದಿನ ಮನೆ"
+      ],
+      "meaning": "",
+      "domain": "health",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 43,
+      "word": "ಕಾಯಿಲೆ",
+      "roman": "kāyile",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಬೇನೆ",
+      "alternatives": [
+        "ಬೇನೆ"
+      ],
+      "meaning": "",
+      "domain": "health",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 44,
+      "word": "ಫಜೀತಿ",
+      "roman": "phajīti",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ತೊಡಕು",
+      "alternatives": [
+        "ತೊಡಕು"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 45,
+      "word": "ಮುಸೀಬತ್ತು",
+      "roman": "musībattu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕೇಡು",
+      "alternatives": [
+        "ಕೇಡು"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 46,
+      "word": "ಮೌತು",
+      "roman": "mautu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಸಾವು",
+      "alternatives": [
+        "ಸಾವು"
+      ],
+      "meaning": "",
+      "domain": "life",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 47,
+      "word": "ಗಲೀಜು",
+      "roman": "galīju",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕೊಳಕು",
+      "alternatives": [
+        "ಕೊಳಕು"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 48,
+      "word": "ಸಾಫ್",
+      "roman": "sāph",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಚೊಟ್ಟ",
+      "alternatives": [
+        "ಚೊಟ್ಟ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 49,
+      "word": "ಬದಲು",
+      "roman": "badalu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಮಾರ್ಪಾಡು",
+      "alternatives": [
+        "ಮಾರ್ಪಾಡು"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 50,
+      "word": "ಇನಾಮು",
+      "roman": "ināmu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕೊಡುಗೆ",
+      "alternatives": [
+        "ಕೊಡುಗೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 51,
+      "word": "ಅಮಾನತು",
+      "roman": "amānatu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ತಡೆ",
+      "alternatives": [
+        "ತಡೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 52,
+      "word": "ಇಲಾಖೆ",
+      "roman": "ilākhe",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕಟ್ಟಳೆ-ಕೊಂಪೆ",
+      "alternatives": [
+        "ಕಟ್ಟಳೆ-ಕೊಂಪೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 53,
+      "word": "ಕಬೂಲು",
+      "roman": "kabūlu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಒಪ್ಪಿಗೆ",
+      "alternatives": [
+        "ಒಪ್ಪಿಗೆ"
+      ],
+      "meaning": "",
+      "domain": "law",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 54,
+      "word": "ಕರಾರು",
+      "roman": "karāru",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಒಡಂಬಡಿಕೆ",
+      "alternatives": [
+        "ಒಡಂಬಡಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "law",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 55,
+      "word": "ಖಬರು",
+      "roman": "khabaru",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಸುದ್ದಿ",
+      "alternatives": [
+        "ಸುದ್ದಿ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 56,
+      "word": "ಖತರು",
+      "roman": "khataru",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಅಪಾಯ-ತಡೆ",
+      "alternatives": [
+        "ಅಪಾಯ-ತಡೆ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 57,
+      "word": "ಗಜಬು",
+      "roman": "gajabu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಗದ್ದಲ",
+      "alternatives": [
+        "ಗದ್ದಲ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 58,
+      "word": "ಜವಾಬು",
+      "roman": "javābu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಉತ್ತರ-ನುಡಿ",
+      "alternatives": [
+        "ಉತ್ತರ-ನುಡಿ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 59,
+      "word": "ತಕರಾರು",
+      "roman": "takrāru",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ತಗಾದೆ",
+      "alternatives": [
+        "ತಗಾದೆ"
+      ],
+      "meaning": "",
+      "domain": "law",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 60,
+      "word": "ತಹಸೀಲು",
+      "roman": "tahasīlu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕಲೆ-ಕೂಟ",
+      "alternatives": [
+        "ಕಲೆ-ಕೂಟ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 61,
+      "word": "ದಫೇದಾರ",
+      "roman": "daphēdāra",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕಾವಲು-ಮುಂದಾಳು",
+      "alternatives": [
+        "ಕಾವಲು-ಮುಂದಾಳು"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 62,
+      "word": "ನಜರು",
+      "roman": "najaru",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ನೋಟ",
+      "alternatives": [
+        "ನೋಟ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 63,
+      "word": "ನಕಲು",
+      "roman": "nakalu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಮರು-ಬರಹ",
+      "alternatives": [
+        "ಮರು-ಬರಹ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 64,
+      "word": "ಫೈಸಲಾ",
+      "roman": "phaisalā",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ತೀರ್ಮಾನ-ನುಡಿ",
+      "alternatives": [
+        "ತೀರ್ಮಾನ-ನುಡಿ"
+      ],
+      "meaning": "",
+      "domain": "law",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 65,
+      "word": "ಮುಕದ್ದಮೆ",
+      "roman": "mukaddame",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ದಾವೆ-ಕೇಸು",
+      "alternatives": [
+        "ದಾವೆ-ಕೇಸು"
+      ],
+      "meaning": "",
+      "domain": "law",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 66,
+      "word": "ಮುಸಾಫಿರ",
+      "roman": "musāphira",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಪಯಣಿಗ",
+      "alternatives": [
+        "ಪಯಣಿಗ"
+      ],
+      "meaning": "",
+      "domain": "travel",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 67,
+      "word": "ವಕೀಲು",
+      "roman": "vakīlu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ನುಡಿಗಾರ",
+      "alternatives": [
+        "ನುಡಿಗಾರ"
+      ],
+      "meaning": "",
+      "domain": "law",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 68,
+      "word": "ವಸಿಯತ್ತು",
+      "roman": "vasiyattu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕಡೆಯ-ನುಡಿ",
+      "alternatives": [
+        "ಕಡೆಯ-ನುಡಿ"
+      ],
+      "meaning": "",
+      "domain": "law",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 69,
+      "word": "ಸಲಾಮು",
+      "roman": "salāmu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ವಂದನೆ-ನುಡಿ",
+      "alternatives": [
+        "ವಂದನೆ-ನುಡಿ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 70,
+      "word": "ಹಕೀಕತ್ತು",
+      "roman": "hakīkattu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ನಿಜ-ತಿರುಳು",
+      "alternatives": [
+        "ನಿಜ-ತಿರುಳು"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 71,
+      "word": "ಹಕ್ಕು",
+      "roman": "hakku",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಉರಿಮೆ",
+      "alternatives": [
+        "ಉರಿಮೆ"
+      ],
+      "meaning": "",
+      "domain": "law",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 72,
+      "word": "ಹಜಾಮತ",
+      "roman": "hajāmata",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕ್ಷೌರ-ಕತ್ತರಿ",
+      "alternatives": [
+        "ಕ್ಷೌರ-ಕತ್ತರಿ"
+      ],
+      "meaning": "",
+      "domain": "body",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 73,
+      "word": "ಹರಾಮು",
+      "roman": "harāmu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ತಪ್ಪು-ಕೂಟ",
+      "alternatives": [
+        "ತಪ್ಪು-ಕೂಟ"
+      ],
+      "meaning": "",
+      "domain": "moral",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 74,
+      "word": "ಹವಾಲಾ",
+      "roman": "havālā",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಒಪ್ಪಿಸುವಿಕೆ",
+      "alternatives": [
+        "ಒಪ್ಪಿಸುವಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "finance",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 75,
+      "word": "ಹಿಸಾಬು",
+      "roman": "hisābu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಲೆಕ್ಕ",
+      "alternatives": [
+        "ಲೆಕ್ಕ"
+      ],
+      "meaning": "",
+      "domain": "finance",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 76,
+      "word": "ಹುಂಡಿ",
+      "roman": "huṇḍi",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಗಂಟು-ಚೀಟಿ",
+      "alternatives": [
+        "ಗಂಟು-ಚೀಟಿ"
+      ],
+      "meaning": "",
+      "domain": "finance",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 77,
+      "word": "ಗೈರು",
+      "roman": "gairu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಹೊರಗಿನ",
+      "alternatives": [
+        "ಹೊರಗಿನ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 78,
+      "word": "ತಾತ್ಪರ್ಯ",
+      "roman": "tātparya",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ತಿರುಳು",
+      "alternatives": [
+        "ತಿರುಳು"
+      ],
+      "meaning": "",
+      "domain": "mind",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 79,
+      "word": "ಜರೂರು",
+      "roman": "jarūru",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಅಗತ್ಯ-ಕೂಟ",
+      "alternatives": [
+        "ಅಗತ್ಯ-ಕೂಟ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 80,
+      "word": "ತಮಾಸೆ",
+      "roman": "tamāṣe",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಆಟ-ನೋಟ",
+      "alternatives": [
+        "ಆಟ-ನೋಟ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 81,
+      "word": "ಮಜಾ",
+      "roman": "majā",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಸೊಗಸು",
+      "alternatives": [
+        "ಸೊಗಸು"
+      ],
+      "meaning": "",
+      "domain": "emotion",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 82,
+      "word": "ಮೌಜು",
+      "roman": "mauju",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಹರುಷ",
+      "alternatives": [
+        "ಹರುಷ"
+      ],
+      "meaning": "",
+      "domain": "emotion",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 83,
+      "word": "ಶರತ್ತು",
+      "roman": "śarattu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕಟ್ಟು",
+      "alternatives": [
+        "ಕಟ್ಟು"
+      ],
+      "meaning": "",
+      "domain": "law",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 84,
+      "word": "ಸಬಬು",
+      "roman": "sababu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕಾರಣ-ನೆವ",
+      "alternatives": [
+        "ಕಾರಣ-ನೆವ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 85,
+      "word": "ಹಾಜರಿ",
+      "roman": "hājari",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಇರುವೆ",
+      "alternatives": [
+        "ಇರುವೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 86,
+      "word": "ಇನಾಮದಾರ",
+      "roman": "ināmadāra",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕೊಡುಗೆದಾರ",
+      "alternatives": [
+        "ಕೊಡುಗೆದಾರ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 87,
+      "word": "ಕಸಬು",
+      "roman": "kasabu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕಸುಬು",
+      "alternatives": [
+        "ಕಸುಬು"
+      ],
+      "meaning": "",
+      "domain": "trade",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 88,
+      "word": "ಖಜಾನೆ",
+      "roman": "khajāne",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಬೊಕ್ಕಸ-ಕೂಟ",
+      "alternatives": [
+        "ಬೊಕ್ಕಸ-ಕೂಟ"
+      ],
+      "meaning": "",
+      "domain": "finance",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 89,
+      "word": "ತಹಬಂದ",
+      "roman": "tahabanda",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ಕಟ್ಟುಪಾಡು",
+      "alternatives": [
+        "ಕಟ್ಟುಪಾಡು"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 90,
+      "word": "ಬರ್ಖಾಸ್ತು",
+      "roman": "barkhāstu",
+      "sourceLanguage": "Arabic",
+      "nativeKannada": "ತೆಗೆದುಹಾಕುವಿಕೆ",
+      "alternatives": [
+        "ತೆಗೆದುಹಾಕುವಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "1. Arabic Loans (1–90)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 91,
+      "word": "ಜಮೀನು",
+      "roman": "jamīnu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ನೆಲ",
+      "alternatives": [
+        "ನೆಲ"
+      ],
+      "meaning": "",
+      "domain": "land",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 92,
+      "word": "ಖಾತೆ",
+      "roman": "khāte",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಲೆಕ್ಕ",
+      "alternatives": [
+        "ಲೆಕ್ಕ"
+      ],
+      "meaning": "",
+      "domain": "finance",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 93,
+      "word": "ನಮೂನೆ",
+      "roman": "namūne",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಮಾದರಿ",
+      "alternatives": [
+        "ಮಾದರಿ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 94,
+      "word": "ಫಿರ್ಮಾನು",
+      "roman": "phirmānu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಆಣೆ-ಓಲೆ",
+      "alternatives": [
+        "ಆಣೆ-ಓಲೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 95,
+      "word": "ಕಚೇರಿ",
+      "roman": "kacēri",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಒಡಿ-ಮನೆ",
+      "alternatives": [
+        "ಒಡಿ-ಮನೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 96,
+      "word": "ಸರ್ಕಾರ",
+      "roman": "sarkāra",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಅರಸು",
+      "alternatives": [
+        "ಅರಸು"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 97,
+      "word": "ಫಿರ್ಯಾದು",
+      "roman": "phiryādu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ದೂರು",
+      "alternatives": [
+        "ದೂರು"
+      ],
+      "meaning": "",
+      "domain": "law",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 98,
+      "word": "ಗವಾಹಿ",
+      "roman": "gavāhi",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕಾಣಿಕೆ-ನೋಟ",
+      "alternatives": [
+        "ಕಾಣಿಕೆ-ನೋಟ"
+      ],
+      "meaning": "",
+      "domain": "law",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 99,
+      "word": "ಬಂದೋಬಸ್ತು",
+      "roman": "bandōbastu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕಾವಲು",
+      "alternatives": [
+        "ಕಾವಲು"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 100,
+      "word": "ಕಮ್ಮಿ",
+      "roman": "kammi",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕಡಿಮೆ",
+      "alternatives": [
+        "ಕಡಿಮೆ"
+      ],
+      "meaning": "",
+      "domain": "measure",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 101,
+      "word": "ಅಂದಾಜು",
+      "roman": "andāju",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಊಹೆ",
+      "alternatives": [
+        "ಊಹೆ"
+      ],
+      "meaning": "",
+      "domain": "measure",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 102,
+      "word": "ಬರಾಬರಿ",
+      "roman": "barābari",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಸರಿಯಾಗಿ",
+      "alternatives": [
+        "ಸರಿಯಾಗಿ"
+      ],
+      "meaning": "",
+      "domain": "measure",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 103,
+      "word": "ಮೇಜು",
+      "roman": "mēju",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಹಲಗೆ",
+      "alternatives": [
+        "ಹಲಗೆ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 104,
+      "word": "ಪರದಾ",
+      "roman": "pardā",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ತೆರೆ",
+      "alternatives": [
+        "ತೆರೆ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 105,
+      "word": "ಚಮಚ",
+      "roman": "camaca",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಸಟ್ಟು",
+      "alternatives": [
+        "ಸಟ್ಟು"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 106,
+      "word": "ಸೀಸೆ",
+      "roman": "sīse",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಬುಡ್ಡಿ",
+      "alternatives": [
+        "ಬುಡ್ಡಿ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 107,
+      "word": "ರುಮಾಲು",
+      "roman": "rumālu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಮುಂಡಾಸು",
+      "alternatives": [
+        "ಮುಂಡಾಸು"
+      ],
+      "meaning": "",
+      "domain": "clothing",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 108,
+      "word": "ಬೇಜಾರು",
+      "roman": "bējāru",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಬೇಸರ",
+      "alternatives": [
+        "ಬೇಸರ"
+      ],
+      "meaning": "",
+      "domain": "emotion",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 109,
+      "word": "ಖುಷಿ",
+      "roman": "khuṣi",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ನಲಿವು",
+      "alternatives": [
+        "ನಲಿವು"
+      ],
+      "meaning": "",
+      "domain": "emotion",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 110,
+      "word": "ದೋಸ್ತಿ",
+      "roman": "dōsti",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಗೆಳೆತನ",
+      "alternatives": [
+        "ಗೆಳೆತನ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 111,
+      "word": "ರಸ್ತೆ",
+      "roman": "raste",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ದಾರಿ",
+      "alternatives": [
+        "ದಾರಿ"
+      ],
+      "meaning": "",
+      "domain": "travel",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 112,
+      "word": "ಬಜಾರು",
+      "roman": "bajāru",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಸಂತೆ",
+      "alternatives": [
+        "ಸಂತೆ"
+      ],
+      "meaning": "",
+      "domain": "trade",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 113,
+      "word": "ಸಾಮಾನು",
+      "roman": "sāmānu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಸರಂಕು",
+      "alternatives": [
+        "ಸರಂಕು"
+      ],
+      "meaning": "",
+      "domain": "trade",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 114,
+      "word": "ದರ್ವಾಜಾ",
+      "roman": "darvāja",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಬಾಗಿಲು",
+      "alternatives": [
+        "ಬಾಗಿಲು"
+      ],
+      "meaning": "",
+      "domain": "place",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 115,
+      "word": "ಜಬರ್ದಸ್ತಿ",
+      "roman": "jabardasti",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಒತ್ತಾಯ",
+      "alternatives": [
+        "ಒತ್ತಾಯ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 116,
+      "word": "ಕಮಾನು",
+      "roman": "kamānu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಬಾಗು-ಕಮಾನು",
+      "alternatives": [
+        "ಬಾಗು-ಕಮಾನು"
+      ],
+      "meaning": "",
+      "domain": "arch",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 117,
+      "word": "ಕಾರ್ಖಾನೆ",
+      "roman": "kārkhāne",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕಸುಬು-ಮನೆ",
+      "alternatives": [
+        "ಕಸುಬು-ಮನೆ"
+      ],
+      "meaning": "",
+      "domain": "trade",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 118,
+      "word": "ಕುಸ್ತಿ",
+      "roman": "kusti",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಮಲ್ಲ-ಕಾದಾಟ",
+      "alternatives": [
+        "ಮಲ್ಲ-ಕಾದಾಟ"
+      ],
+      "meaning": "",
+      "domain": "sport",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 119,
+      "word": "ಗರಂ",
+      "roman": "garam",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಬಿಸಿ",
+      "alternatives": [
+        "ಬಿಸಿ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 120,
+      "word": "ಗುಲಾಬಿ",
+      "roman": "gulābi",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕೆಂಪು-ಹೂ",
+      "alternatives": [
+        "ಕೆಂಪು-ಹೂ"
+      ],
+      "meaning": "",
+      "domain": "nature",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 121,
+      "word": "ಚಾಕು",
+      "roman": "cāku",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಚೂರಿ",
+      "alternatives": [
+        "ಚೂರಿ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 122,
+      "word": "ಜಮಾದಾರ",
+      "roman": "jamādāra",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕಾವಲು-ಮುಂದಾಳು",
+      "alternatives": [
+        "ಕಾವಲು-ಮುಂದಾಳು"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 123,
+      "word": "ಜಹಗೀರು",
+      "roman": "jahagīru",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ನೆಲ-ಕೊಡುಗೆ",
+      "alternatives": [
+        "ನೆಲ-ಕೊಡುಗೆ"
+      ],
+      "meaning": "",
+      "domain": "land",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 124,
+      "word": "ತಹವೀಲು",
+      "roman": "tahavīlu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಒಪ್ಪಿಸುವಿಕೆ",
+      "alternatives": [
+        "ಒಪ್ಪಿಸುವಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "finance",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 125,
+      "word": "ದರ್ಬಾರು",
+      "roman": "darbāru",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಅರಸ-ಕೂಟ",
+      "alternatives": [
+        "ಅರಸ-ಕೂಟ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 126,
+      "word": "ದಲ್ಲಾಳಿ",
+      "roman": "dallāḷi",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ನಡುವಾಳ",
+      "alternatives": [
+        "ನಡುವಾಳ"
+      ],
+      "meaning": "",
+      "domain": "trade",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 127,
+      "word": "ದಸ್ತಖತ್ತು",
+      "roman": "dastakhattu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕೈ-ಒಪ್ಪ",
+      "alternatives": [
+        "ಕೈ-ಒಪ್ಪ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 128,
+      "word": "ದಸ್ತಾವೇಜು",
+      "roman": "dastāvēju",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಬರಹ-ಓಲೆ",
+      "alternatives": [
+        "ಬರಹ-ಓಲೆ"
+      ],
+      "meaning": "",
+      "domain": "law",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 129,
+      "word": "ನೌಕರಿ",
+      "roman": "naukari",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ದುಡಿಮೆ",
+      "alternatives": [
+        "ದುಡಿಮೆ"
+      ],
+      "meaning": "",
+      "domain": "work",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 130,
+      "word": "ಪಗಾರ",
+      "roman": "pagāra",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕೂಲಿ",
+      "alternatives": [
+        "ಕೂಲಿ"
+      ],
+      "meaning": "",
+      "domain": "work",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 131,
+      "word": "ಪಟ್ಟಾ",
+      "roman": "paṭṭā",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಓಲೆ-ಚೀಟಿ",
+      "alternatives": [
+        "ಓಲೆ-ಚೀಟಿ"
+      ],
+      "meaning": "",
+      "domain": "land",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 132,
+      "word": "ಪೇಟೆ",
+      "roman": "pēṭe",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಸಂತೆ-ಊರು",
+      "alternatives": [
+        "ಸಂತೆ-ಊರು"
+      ],
+      "meaning": "",
+      "domain": "place",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 133,
+      "word": "ಬಕ್ಷೀಸು",
+      "roman": "bakṣīsu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕೊಡುಗೆ",
+      "alternatives": [
+        "ಕೊಡುಗೆ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 134,
+      "word": "ಬಾದಾಮಿ",
+      "roman": "bādāmi",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಗೋಡಂಬಿ-ನೆರಳು",
+      "alternatives": [
+        "ಗೋಡಂಬಿ-ನೆರಳು"
+      ],
+      "meaning": "",
+      "domain": "food",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 135,
+      "word": "ಮಜೂರು",
+      "roman": "majūru",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕೂಲಿಗಾರ",
+      "alternatives": [
+        "ಕೂಲಿಗಾರ"
+      ],
+      "meaning": "",
+      "domain": "work",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 136,
+      "word": "ಮೈದಾನ",
+      "roman": "maidāna",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಬಯಲು",
+      "alternatives": [
+        "ಬಯಲು"
+      ],
+      "meaning": "",
+      "domain": "place",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 137,
+      "word": "ರವಾನೆ",
+      "roman": "ravāne",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕಳುಹಿಸುವಿಕೆ",
+      "alternatives": [
+        "ಕಳುಹಿಸುವಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 138,
+      "word": "ರುಜುವಾತು",
+      "roman": "rujuvātu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಉರುವು",
+      "alternatives": [
+        "ಉರುವು"
+      ],
+      "meaning": "",
+      "domain": "law",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 139,
+      "word": "ಶಹರು",
+      "roman": "śaharu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಊರು",
+      "alternatives": [
+        "ಊರು"
+      ],
+      "meaning": "",
+      "domain": "place",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 140,
+      "word": "ಸಫಾಯಿ",
+      "roman": "saphāyi",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಒರೆಸುವಿಕೆ",
+      "alternatives": [
+        "ಒರೆಸುವಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 141,
+      "word": "ಸವಾರಿ",
+      "roman": "savāri",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಏರಿಕೆ",
+      "alternatives": [
+        "ಏರಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "travel",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 142,
+      "word": "ಸಿಪಾಯಿ",
+      "roman": "sipāyi",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕಾವಲುಗಾರ",
+      "alternatives": [
+        "ಕಾವಲುಗಾರ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 143,
+      "word": "ಸುಲ್ತಾನ",
+      "roman": "sultāna",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಒಡೆಯ",
+      "alternatives": [
+        "ಒಡೆಯ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 144,
+      "word": "ಹವಾ",
+      "roman": "havā",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಗಾಳಿ",
+      "alternatives": [
+        "ಗಾಳಿ"
+      ],
+      "meaning": "",
+      "domain": "nature",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 145,
+      "word": "ಹಜಾರ",
+      "roman": "hajāra",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಸಾವಿರ",
+      "alternatives": [
+        "ಸಾವಿರ"
+      ],
+      "meaning": "",
+      "domain": "measure",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 146,
+      "word": "ಜಮಾನಾ",
+      "roman": "jamānā",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕಾಲ-ಹೊತ್ತು",
+      "alternatives": [
+        "ಕಾಲ-ಹೊತ್ತು"
+      ],
+      "meaning": "",
+      "domain": "time",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 147,
+      "word": "ತಾಜಾ",
+      "roman": "tājā",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಹಸಿ",
+      "alternatives": [
+        "ಹಸಿ"
+      ],
+      "meaning": "",
+      "domain": "food",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 148,
+      "word": "ದುಶ್ಮನು",
+      "roman": "duśmanu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಹಗೆ",
+      "alternatives": [
+        "ಹಗೆ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 149,
+      "word": "ನಾದ",
+      "roman": "nāda",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕೂಗು",
+      "alternatives": [
+        "ಕೂಗು"
+      ],
+      "meaning": "",
+      "domain": "sound",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 150,
+      "word": "ಪಂಜಾ",
+      "roman": "pañjā",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕೈ-ಗೊಂಚಲು",
+      "alternatives": [
+        "ಕೈ-ಗೊಂಚಲು"
+      ],
+      "meaning": "",
+      "domain": "body",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 151,
+      "word": "ಪಯಣ",
+      "roman": "payaṇa",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ನಡೆ",
+      "alternatives": [
+        "ನಡೆ"
+      ],
+      "meaning": "",
+      "domain": "travel",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 152,
+      "word": "ಪೈಸೆ",
+      "roman": "paise",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕಾಸು",
+      "alternatives": [
+        "ಕಾಸು"
+      ],
+      "meaning": "",
+      "domain": "finance",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 153,
+      "word": "ಫರಮಾನು",
+      "roman": "pharamānu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಆಣೆ",
+      "alternatives": [
+        "ಆಣೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 154,
+      "word": "ಬಾಗಿ",
+      "roman": "bāgi",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಬಾಗು",
+      "alternatives": [
+        "ಬಾಗು"
+      ],
+      "meaning": "",
+      "domain": "shape",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 155,
+      "word": "ಮಸ್ತ",
+      "roman": "masta",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಮೈಮರೆ",
+      "alternatives": [
+        "ಮೈಮರೆ"
+      ],
+      "meaning": "",
+      "domain": "emotion",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 156,
+      "word": "ರಂಗು",
+      "roman": "raṅgu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಬಣ್ಣ",
+      "alternatives": [
+        "ಬಣ್ಣ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 157,
+      "word": "ಲಗಾಮು",
+      "roman": "lagāmu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕಡಿವಾಣ",
+      "alternatives": [
+        "ಕಡಿವಾಣ"
+      ],
+      "meaning": "",
+      "domain": "travel",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 158,
+      "word": "ಶಿಕಾರಿ",
+      "roman": "śikāri",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಬೇಟೆ",
+      "alternatives": [
+        "ಬೇಟೆ"
+      ],
+      "meaning": "",
+      "domain": "nature",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 159,
+      "word": "ಸರದಾರ",
+      "roman": "saradāra",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಮುಂದಾಳು",
+      "alternatives": [
+        "ಮುಂದಾಳು"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 160,
+      "word": "ಸಲಹೆ",
+      "roman": "salahe",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕಿವಿಮಾತು",
+      "alternatives": [
+        "ಕಿವಿಮಾತು"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 161,
+      "word": "ಸಾಹೇಬು",
+      "roman": "sāhaēbu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ದೊರೆ",
+      "alternatives": [
+        "ದೊರೆ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 162,
+      "word": "ಸೀಮೆ",
+      "roman": "sīme",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಗಡಿ",
+      "alternatives": [
+        "ಗಡಿ"
+      ],
+      "meaning": "",
+      "domain": "land",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 163,
+      "word": "ಹಂಗಾಮು",
+      "roman": "haṅgāmu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಹೊತ್ತು",
+      "alternatives": [
+        "ಹೊತ್ತು"
+      ],
+      "meaning": "",
+      "domain": "time",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 164,
+      "word": "ಜಮಖಾನ",
+      "roman": "jamakhāna",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಚಾಪೆ",
+      "alternatives": [
+        "ಚಾಪೆ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 165,
+      "word": "ತಬಲಾ",
+      "roman": "tabalā",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ತಮಟೆ",
+      "alternatives": [
+        "ತಮಟೆ"
+      ],
+      "meaning": "",
+      "domain": "music",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 166,
+      "word": "ದಮ್ಮಡಿ",
+      "roman": "dammaḍi",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕಾಸು",
+      "alternatives": [
+        "ಕಾಸು"
+      ],
+      "meaning": "",
+      "domain": "finance",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 167,
+      "word": "ಪಿಸ್ತೂಲು",
+      "roman": "pistūlu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಸಿಡಿ-ಕೊಳವೆ",
+      "alternatives": [
+        "ಸಿಡಿ-ಕೊಳವೆ"
+      ],
+      "meaning": "",
+      "domain": "tech",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 168,
+      "word": "ಬರಖಾಸ್ತು",
+      "roman": "barakhāstu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ತೆಗೆದುಹಾಕುವಿಕೆ",
+      "alternatives": [
+        "ತೆಗೆದುಹಾಕುವಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 169,
+      "word": "ಮುಫತ್ತು",
+      "roman": "muphattu",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಉಚಿತ-ಕೊಡುಗೆ",
+      "alternatives": [
+        "ಉಚಿತ-ಕೊಡುಗೆ"
+      ],
+      "meaning": "",
+      "domain": "finance",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 170,
+      "word": "ಕಾಯ್ದೆ",
+      "roman": "kāyde",
+      "sourceLanguage": "Persian",
+      "nativeKannada": "ಕಟ್ಟಳೆ",
+      "alternatives": [
+        "ಕಟ್ಟಳೆ"
+      ],
+      "meaning": "",
+      "domain": "law",
+      "group": "2. Persian Loans (91–170)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 171,
+      "word": "ಅನಾನಸು",
+      "roman": "anānasu",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಮುಳ್ಳು-ಹಣ್ಣು",
+      "alternatives": [
+        "ಮುಳ್ಳು-ಹಣ್ಣು"
+      ],
+      "meaning": "",
+      "domain": "food",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 172,
+      "word": "ಇಸ್ತ್ರಿ",
+      "roman": "istri",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಬಟ್ಟೆ-ಸರಿ",
+      "alternatives": [
+        "ಬಟ್ಟೆ-ಸರಿ"
+      ],
+      "meaning": "",
+      "domain": "clothing",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 173,
+      "word": "ಮೇಷ್ಟ್ರು",
+      "roman": "mēṣṭru",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಕಲಿಸುವವ",
+      "alternatives": [
+        "ಕಲಿಸುವವ"
+      ],
+      "meaning": "",
+      "domain": "school",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 174,
+      "word": "ಮೇಸ್ತ್ರಿ",
+      "roman": "mēstri",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಕಟ್ಟುವ-ಆಳು",
+      "alternatives": [
+        "ಕಟ್ಟುವ-ಆಳು"
+      ],
+      "meaning": "",
+      "domain": "work",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 175,
+      "word": "ಪಾದ್ರಿ",
+      "roman": "pādri",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಬೋಧಕ",
+      "alternatives": [
+        "ಬೋಧಕ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 176,
+      "word": "ಲಾಂದ್ರ",
+      "roman": "lāndra",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ದೀವಿಗೆ",
+      "alternatives": [
+        "ದೀವಿಗೆ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 177,
+      "word": "ಕಾಜಾ",
+      "roman": "kājā",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಗುಂಡಿ-ತೂತು",
+      "alternatives": [
+        "ಗುಂಡಿ-ತೂತು"
+      ],
+      "meaning": "",
+      "domain": "clothing",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 178,
+      "word": "ಅಲ್ಮಾರು",
+      "roman": "almāru",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಗೂಡು",
+      "alternatives": [
+        "ಗೂಡು"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 179,
+      "word": "ಬಟಾಟೆ",
+      "roman": "baṭāṭe",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ನೆಲ-ಗೆಡ್ಡೆ",
+      "alternatives": [
+        "ನೆಲ-ಗೆಡ್ಡೆ"
+      ],
+      "meaning": "",
+      "domain": "food",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 180,
+      "word": "ಪಪ್ಪಾಯಿ",
+      "roman": "pappāyi",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಹಣ್ಣು-ಮರ",
+      "alternatives": [
+        "ಹಣ್ಣು-ಮರ"
+      ],
+      "meaning": "",
+      "domain": "food",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 181,
+      "word": "ಗೋಡಂಬಿ",
+      "roman": "gōḍambi",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಕಾಜು-ಬೀಜ",
+      "alternatives": [
+        "ಕಾಜು-ಬೀಜ"
+      ],
+      "meaning": "",
+      "domain": "food",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 182,
+      "word": "ಸಾಬೂನು (ಕರಾವಳಿ)",
+      "roman": "sābūnu",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ನೊರೆ-ಕಾಯಿ",
+      "alternatives": [
+        "ನೊರೆ-ಕಾಯಿ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 183,
+      "word": "ಕಮೀಸು",
+      "roman": "kamīsu",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಅಂಗಿ",
+      "alternatives": [
+        "ಅಂಗಿ"
+      ],
+      "meaning": "",
+      "domain": "clothing",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 184,
+      "word": "ಪೀಪಾಯಿ",
+      "roman": "pīpāyi",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಬ್ಯಾರೆಲ್-ತೊಟ್ಟಿ",
+      "alternatives": [
+        "ಬ್ಯಾರೆಲ್-ತೊಟ್ಟಿ"
+      ],
+      "meaning": "",
+      "domain": "trade",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 185,
+      "word": "ಬಾಲ್ದಿ",
+      "roman": "bāldi",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಕೊಡ",
+      "alternatives": [
+        "ಕೊಡ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 186,
+      "word": "ಮರೀನು",
+      "roman": "marīnu",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಕಡಲು-ಪಡೆ",
+      "alternatives": [
+        "ಕಡಲು-ಪಡೆ"
+      ],
+      "meaning": "",
+      "domain": "travel",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 187,
+      "word": "ಆಂಕ್ರ",
+      "roman": "āṅkra",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಕೊಂಡಿ",
+      "alternatives": [
+        "ಕೊಂಡಿ"
+      ],
+      "meaning": "",
+      "domain": "travel",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 188,
+      "word": "ಬೊಂಬಾಯಿ (ಬಾಳೆ)",
+      "roman": "bombāyi",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಬಾಳೆ-ಹಣ್ಣು",
+      "alternatives": [
+        "ಬಾಳೆ-ಹಣ್ಣು"
+      ],
+      "meaning": "",
+      "domain": "food",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 189,
+      "word": "ಕಾದೆ",
+      "roman": "kāde",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಕಟ್ಟಳೆ-ಓಲೆ",
+      "alternatives": [
+        "ಕಟ್ಟಳೆ-ಓಲೆ"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 190,
+      "word": "ಗಾಜು",
+      "roman": "gāju",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಕನ್ನಡಿ-ಕಲ್ಲು",
+      "alternatives": [
+        "ಕನ್ನಡಿ-ಕಲ್ಲು"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 191,
+      "word": "ಜನೆಲು",
+      "roman": "janelu",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಕಿಟಕಿ",
+      "alternatives": [
+        "ಕಿಟಕಿ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 192,
+      "word": "ತಂಬಾಕು",
+      "roman": "tambāku",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಹೊಗೆ-ಸೊಪ್ಪು",
+      "alternatives": [
+        "ಹೊಗೆ-ಸೊಪ್ಪು"
+      ],
+      "meaning": "",
+      "domain": "trade",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 193,
+      "word": "ಪೆಟ್ಟಿಗೆ",
+      "roman": "peṭṭige",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಮಂಜೂಷೆ-ಪೆಟ್ಟಿಗೆ",
+      "alternatives": [
+        "ಮಂಜೂಷೆ-ಪೆಟ್ಟಿಗೆ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 194,
+      "word": "ಬೂಟು",
+      "roman": "būṭu",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಮೆಟ್ಟು",
+      "alternatives": [
+        "ಮೆಟ್ಟು"
+      ],
+      "meaning": "",
+      "domain": "clothing",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 195,
+      "word": "ಮಾಲಿ",
+      "roman": "māli",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ತೋಟಗಾರ",
+      "alternatives": [
+        "ತೋಟಗಾರ"
+      ],
+      "meaning": "",
+      "domain": "nature",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 196,
+      "word": "ಮೀಸಾ",
+      "roman": "mīsā",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಕೂಟ-ನೆನಪು",
+      "alternatives": [
+        "ಕೂಟ-ನೆನಪು"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 197,
+      "word": "ಲಂಗರು",
+      "roman": "laṅgaru",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಕೊಂಡಿ-ಕಲ್ಲು",
+      "alternatives": [
+        "ಕೊಂಡಿ-ಕಲ್ಲು"
+      ],
+      "meaning": "",
+      "domain": "travel",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 198,
+      "word": "ಸಾವೊ",
+      "roman": "sāvo",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಮಸಿ-ಹಲ್ಲು",
+      "alternatives": [
+        "ಮಸಿ-ಹಲ್ಲು"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 199,
+      "word": "ಕೌಂತು",
+      "roman": "kauntu",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಲೆಕ್ಕ-ಕೂಟ",
+      "alternatives": [
+        "ಲೆಕ್ಕ-ಕೂಟ"
+      ],
+      "meaning": "",
+      "domain": "finance",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 200,
+      "word": "ಚಾವಿ",
+      "roman": "cāvi",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಕೀಲಿ",
+      "alternatives": [
+        "ಕೀಲಿ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 201,
+      "word": "ತಾವಾ",
+      "roman": "tāvā",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಹಂಚು",
+      "alternatives": [
+        "ಹಂಚು"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 202,
+      "word": "ಬಾತು",
+      "roman": "bātu",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಬಾತುಕೋಳಿ",
+      "alternatives": [
+        "ಬಾತುಕೋಳಿ"
+      ],
+      "meaning": "",
+      "domain": "nature",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 203,
+      "word": "ಮಾಸ್ತಿ",
+      "roman": "māsti",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಆಟ-ಕೂಟ",
+      "alternatives": [
+        "ಆಟ-ಕೂಟ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 204,
+      "word": "ರೇವು",
+      "roman": "rēvu",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಒಡ-ತಾಣ",
+      "alternatives": [
+        "ಒಡ-ತಾಣ"
+      ],
+      "meaning": "",
+      "domain": "travel",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 205,
+      "word": "ಸಲಾಕೆ",
+      "roman": "salāke",
+      "sourceLanguage": "Portuguese",
+      "nativeKannada": "ಕಡ್ಡಿ",
+      "alternatives": [
+        "ಕಡ್ಡಿ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "3. Portuguese Loans (171–205)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 206,
+      "word": "ವಾಠಾರ",
+      "roman": "vāṭhāra",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಕೇರಿ",
+      "alternatives": [
+        "ಕೇರಿ"
+      ],
+      "meaning": "",
+      "domain": "place",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 207,
+      "word": "ಖೋಲಿ",
+      "roman": "khōli",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಕೊಠಡಿ",
+      "alternatives": [
+        "ಕೊಠಡಿ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 208,
+      "word": "ಲವ್ಕರ",
+      "roman": "lavkara",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಬೇಗ",
+      "alternatives": [
+        "ಬೇಗ"
+      ],
+      "meaning": "",
+      "domain": "time",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 209,
+      "word": "ಸಾಂಡಿಗೆ",
+      "roman": "sāṇḍige",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ವಡಿ",
+      "alternatives": [
+        "ವಡಿ"
+      ],
+      "meaning": "",
+      "domain": "food",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 210,
+      "word": "ತ್ರಾಸ",
+      "roman": "trāsa",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಕಾಡು",
+      "alternatives": [
+        "ಕಾಡು"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 211,
+      "word": "ವಟಿ",
+      "roman": "vaṭi",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಬಟ್ಟಲು",
+      "alternatives": [
+        "ಬಟ್ಟಲು"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 212,
+      "word": "ಖರೆ",
+      "roman": "khare",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ದಿಟ್ಟ",
+      "alternatives": [
+        "ದಿಟ್ಟ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 213,
+      "word": "ಗೋಳ",
+      "roman": "gōḷa",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಉಂಡೆ",
+      "alternatives": [
+        "ಉಂಡೆ"
+      ],
+      "meaning": "",
+      "domain": "shape",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 214,
+      "word": "ಚಾಳ",
+      "roman": "cāḷa",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಸಾಲು-ಮನೆ",
+      "alternatives": [
+        "ಸಾಲು-ಮನೆ"
+      ],
+      "meaning": "",
+      "domain": "place",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 215,
+      "word": "ಜೋಡಿ",
+      "roman": "jōḍi",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಜೋಡು",
+      "alternatives": [
+        "ಜೋಡು"
+      ],
+      "meaning": "",
+      "domain": "measure",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 216,
+      "word": "ಟೊಪ್ಪಿ",
+      "roman": "ṭoppi",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಮುಚ್ಚಳ",
+      "alternatives": [
+        "ಮುಚ್ಚಳ"
+      ],
+      "meaning": "",
+      "domain": "clothing",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 217,
+      "word": "ಡಬ್ಬಿ",
+      "roman": "ḍabbi",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಡಬ್ಬ",
+      "alternatives": [
+        "ಡಬ್ಬ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 218,
+      "word": "ತಂಬಾಕು-ಚೀಲ",
+      "roman": "cīla",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಚೀಲ",
+      "alternatives": [
+        "ಚೀಲ"
+      ],
+      "meaning": "",
+      "domain": "trade",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 219,
+      "word": "ದಂಗಾ",
+      "roman": "daṅgā",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಗದ್ದಲ",
+      "alternatives": [
+        "ಗದ್ದಲ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 220,
+      "word": "ಧಮಕಿ",
+      "roman": "dhamaki",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಬೆದರಿಕೆ",
+      "alternatives": [
+        "ಬೆದರಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 221,
+      "word": "ನಖ್ರಾ",
+      "roman": "nakhrā",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಹಠ",
+      "alternatives": [
+        "ಹಠ"
+      ],
+      "meaning": "",
+      "domain": "emotion",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 222,
+      "word": "ಪೋರ",
+      "roman": "pōra",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಹುಡುಗ",
+      "alternatives": [
+        "ಹುಡುಗ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 223,
+      "word": "ಬಡಾಯಿ",
+      "roman": "baḍāyi",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಜಂಬ",
+      "alternatives": [
+        "ಜಂಬ"
+      ],
+      "meaning": "",
+      "domain": "trait",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 224,
+      "word": "ಭಂಡಾರ",
+      "roman": "bhaṇḍāra",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಬೊಕ್ಕಸ",
+      "alternatives": [
+        "ಬೊಕ್ಕಸ"
+      ],
+      "meaning": "",
+      "domain": "finance",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 225,
+      "word": "ಮಜಬೂತು",
+      "roman": "majabūtu",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಗಟ್ಟಿ",
+      "alternatives": [
+        "ಗಟ್ಟಿ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 226,
+      "word": "ಮೋಸ",
+      "roman": "mōsa",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಮೋಸ-ಕೂಟ",
+      "alternatives": [
+        "ಮೋಸ-ಕೂಟ"
+      ],
+      "meaning": "",
+      "domain": "moral",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 227,
+      "word": "ರೊಟ್ಟಿ",
+      "roman": "roṭṭi",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ರೊಟ್ಟಿ-ಹಂಚು",
+      "alternatives": [
+        "ರೊಟ್ಟಿ-ಹಂಚು"
+      ],
+      "meaning": "",
+      "domain": "food",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 228,
+      "word": "ಲಾಭ-ಹಾನಿ (ಹಾನಿ)",
+      "roman": "hāni",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಕೇಡು",
+      "alternatives": [
+        "ಕೇಡು"
+      ],
+      "meaning": "",
+      "domain": "trade",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 229,
+      "word": "ವಾಡಾ",
+      "roman": "vāḍā",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಮನೆ-ಕೂಟ",
+      "alternatives": [
+        "ಮನೆ-ಕೂಟ"
+      ],
+      "meaning": "",
+      "domain": "place",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 230,
+      "word": "ಶೇತ",
+      "roman": "śēta",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಹೊಲ",
+      "alternatives": [
+        "ಹೊಲ"
+      ],
+      "meaning": "",
+      "domain": "land",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 231,
+      "word": "ಸಂಗತಿ",
+      "roman": "saṅgati",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಸುದ್ದಿ",
+      "alternatives": [
+        "ಸುದ್ದಿ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 232,
+      "word": "ಸವಾಯಿ",
+      "roman": "savāyi",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಹೆಚ್ಚಳ",
+      "alternatives": [
+        "ಹೆಚ್ಚಳ"
+      ],
+      "meaning": "",
+      "domain": "measure",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 233,
+      "word": "ಹರಕತ್ತು",
+      "roman": "harakattu",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ತಡೆ",
+      "alternatives": [
+        "ತಡೆ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 234,
+      "word": "ಹಳದ",
+      "roman": "haḷada",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಅರಿಶಿನ",
+      "alternatives": [
+        "ಅರಿಶಿನ"
+      ],
+      "meaning": "",
+      "domain": "food",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 235,
+      "word": "ಖಡಕ",
+      "roman": "khaḍaka",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಕಲ್ಲು-ಗಟ್ಟಿ",
+      "alternatives": [
+        "ಕಲ್ಲು-ಗಟ್ಟಿ"
+      ],
+      "meaning": "",
+      "domain": "nature",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 236,
+      "word": "ಗರಜು",
+      "roman": "garaju",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಬೇಕು",
+      "alternatives": [
+        "ಬೇಕು"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 237,
+      "word": "ಚಾಲೂ",
+      "roman": "cālū",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ನಡೆಯುವ",
+      "alternatives": [
+        "ನಡೆಯುವ"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 238,
+      "word": "ಜುಲುಮ",
+      "roman": "juluma",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಒತ್ತಾಯ",
+      "alternatives": [
+        "ಒತ್ತಾಯ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 239,
+      "word": "ಠಿಕಾಣೆ",
+      "roman": "ṭhikāṇe",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ನೆಲೆ",
+      "alternatives": [
+        "ನೆಲೆ"
+      ],
+      "meaning": "",
+      "domain": "place",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 240,
+      "word": "ತೊಬರಾ",
+      "roman": "tobarā",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಬಾಯಿ-ಕಟ್ಟು",
+      "alternatives": [
+        "ಬಾಯಿ-ಕಟ್ಟು"
+      ],
+      "meaning": "",
+      "domain": "body",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 241,
+      "word": "ಧೋತರ",
+      "roman": "dhōtara",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಪಂಚೆ",
+      "alternatives": [
+        "ಪಂಚೆ"
+      ],
+      "meaning": "",
+      "domain": "clothing",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 242,
+      "word": "ನಾಟಕ",
+      "roman": "nāṭaka",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಆಟ",
+      "alternatives": [
+        "ಆಟ"
+      ],
+      "meaning": "",
+      "domain": "culture",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 243,
+      "word": "ಪಾಳೆ",
+      "roman": "pāḷe",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಸರದಿ",
+      "alternatives": [
+        "ಸರದಿ"
+      ],
+      "meaning": "",
+      "domain": "time",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 244,
+      "word": "ಬಂಡಾಯ",
+      "roman": "baṇḍāya",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ತಿರುಗುಬೀಳು",
+      "alternatives": [
+        "ತಿರುಗುಬೀಳು"
+      ],
+      "meaning": "",
+      "domain": "politics",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 245,
+      "word": "ಮಜಲ",
+      "roman": "majala",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಹಂತ",
+      "alternatives": [
+        "ಹಂತ"
+      ],
+      "meaning": "",
+      "domain": "travel",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 246,
+      "word": "ಮುಕ್ಕಾಂ",
+      "roman": "mukkāṃ",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ತಂಗುವಿಕೆ",
+      "alternatives": [
+        "ತಂಗುವಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "travel",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 247,
+      "word": "ರಗಡ",
+      "roman": "ragaḍa",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಗುಂಪು",
+      "alternatives": [
+        "ಗುಂಪು"
+      ],
+      "meaning": "",
+      "domain": "daily",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 248,
+      "word": "ಲಾಠಿ",
+      "roman": "lāṭhi",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ದೊಣ್ಣೆ",
+      "alternatives": [
+        "ದೊಣ್ಣೆ"
+      ],
+      "meaning": "",
+      "domain": "object",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 249,
+      "word": "ವಸಾಯಿ",
+      "roman": "vasāyi",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ತೆಂಗಿನ-ತೋಟ",
+      "alternatives": [
+        "ತೆಂಗಿನ-ತೋಟ"
+      ],
+      "meaning": "",
+      "domain": "land",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 250,
+      "word": "ಸಣ್ಣ-ಮರಿ",
+      "roman": "mari",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಮರಿ",
+      "alternatives": [
+        "ಮರಿ"
+      ],
+      "meaning": "",
+      "domain": "nature",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 251,
+      "word": "ಹುಶಾರು",
+      "roman": "huśāru",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಎಚ್ಚರ",
+      "alternatives": [
+        "ಎಚ್ಚರ"
+      ],
+      "meaning": "",
+      "domain": "mind",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 252,
+      "word": "ಗಾಯ",
+      "roman": "gāya",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಗಾಯ-ಬೇನೆ",
+      "alternatives": [
+        "ಗಾಯ-ಬೇನೆ"
+      ],
+      "meaning": "",
+      "domain": "body",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 253,
+      "word": "ಚೌಕ",
+      "roman": "cauka",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಚೌಕ-ಬೀದಿ",
+      "alternatives": [
+        "ಚೌಕ-ಬೀದಿ"
+      ],
+      "meaning": "",
+      "domain": "place",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 254,
+      "word": "ಡೋಲ",
+      "roman": "ḍōla",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ತಮಟೆ",
+      "alternatives": [
+        "ತಮಟೆ"
+      ],
+      "meaning": "",
+      "domain": "music",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 255,
+      "word": "ಪೆಂಡಾಲ",
+      "roman": "peṇḍāla",
+      "sourceLanguage": "Marathi",
+      "nativeKannada": "ಚಪ್ಪರ",
+      "alternatives": [
+        "ಚಪ್ಪರ"
+      ],
+      "meaning": "",
+      "domain": "place",
+      "group": "4. Marathi Loans & Contact Terms (206–255)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 256,
+      "word": "ಕರಾವಳಿ-ಭಟ್ಟ",
+      "roman": "bhaṭṭa",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಓದುಗ",
+      "alternatives": [
+        "ಓದುಗ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 257,
+      "word": "ಗಾಳಿ-ಮರ",
+      "roman": "gāḷi",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಗಾಳಿ",
+      "alternatives": [
+        "ಗಾಳಿ"
+      ],
+      "meaning": "",
+      "domain": "nature",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 258,
+      "word": "ಪೋತ",
+      "roman": "pōta",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಚೀಲ",
+      "alternatives": [
+        "ಚೀಲ"
+      ],
+      "meaning": "",
+      "domain": "trade",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 259,
+      "word": "ಬೈತ",
+      "roman": "baita",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಬೇಲಿ",
+      "alternatives": [
+        "ಬೇಲಿ"
+      ],
+      "meaning": "",
+      "domain": "land",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 260,
+      "word": "ಮುಂಡಾಸು (ಕರಾವಳಿ)",
+      "roman": "muṇḍāsu",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ತಲೆ-ಬಟ್ಟೆ",
+      "alternatives": [
+        "ತಲೆ-ಬಟ್ಟೆ"
+      ],
+      "meaning": "",
+      "domain": "clothing",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 261,
+      "word": "ಕಡಲ-ಬಾಳೆ",
+      "roman": "bāḷe",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಬಾಳೆ",
+      "alternatives": [
+        "ಬಾಳೆ"
+      ],
+      "meaning": "",
+      "domain": "food",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 262,
+      "word": "ಚೋಣ",
+      "roman": "cōṇa",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಮೀನು-ಬಲೆ",
+      "alternatives": [
+        "ಮೀನು-ಬಲೆ"
+      ],
+      "meaning": "",
+      "domain": "coast",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 263,
+      "word": "ತೊರಣೆ",
+      "roman": "toraṇe",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಮಾಲೆ",
+      "alternatives": [
+        "ಮಾಲೆ"
+      ],
+      "meaning": "",
+      "domain": "culture",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 264,
+      "word": "ದೋಣಿ-ಕಟ್ಟೆ",
+      "roman": "kaṭṭe",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಕಟ್ಟೆ",
+      "alternatives": [
+        "ಕಟ್ಟೆ"
+      ],
+      "meaning": "",
+      "domain": "coast",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 265,
+      "word": "ಪಾತ್ರೊಡೆ",
+      "roman": "pātroḍe",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಕೆಸುವಿನ-ಅಡಿಕೆ",
+      "alternatives": [
+        "ಕೆಸುವಿನ-ಅಡಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "food",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 266,
+      "word": "ಬೋಟು",
+      "roman": "bōṭu",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ದೋಣಿ",
+      "alternatives": [
+        "ದೋಣಿ"
+      ],
+      "meaning": "",
+      "domain": "coast",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 267,
+      "word": "ಮಂಚಿ",
+      "roman": "mañci",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಮಂಚ",
+      "alternatives": [
+        "ಮಂಚ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 268,
+      "word": "ರೊಟ್ಟೆ",
+      "roman": "roṭṭe",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ರೊಟ್ಟಿ",
+      "alternatives": [
+        "ರೊಟ್ಟಿ"
+      ],
+      "meaning": "",
+      "domain": "food",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 269,
+      "word": "ವಾಡೆ",
+      "roman": "vāḍe",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಮನೆ-ಸಾಲು",
+      "alternatives": [
+        "ಮನೆ-ಸಾಲು"
+      ],
+      "meaning": "",
+      "domain": "place",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 270,
+      "word": "ಹಬ್ಬ-ಕೂಟ",
+      "roman": "kūṭa",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಕೂಟ",
+      "alternatives": [
+        "ಕೂಟ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 271,
+      "word": "ಅಂಬಾಡೆ",
+      "roman": "ambāḍe",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಮಾವು-ಹಣ್ಣು",
+      "alternatives": [
+        "ಮಾವು-ಹಣ್ಣು"
+      ],
+      "meaning": "",
+      "domain": "food",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 272,
+      "word": "ಕನ್ನಡಿ-ಕೋಣೆ",
+      "roman": "kōṇe",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಮೂಲೆ",
+      "alternatives": [
+        "ಮೂಲೆ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 273,
+      "word": "ಗೋಳಿ",
+      "roman": "gōḷi",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಆಲ-ಮರ",
+      "alternatives": [
+        "ಆಲ-ಮರ"
+      ],
+      "meaning": "",
+      "domain": "nature",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 274,
+      "word": "ಚರಕ",
+      "roman": "caraka",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ನೂಲುವ-ಚಕ್ರ",
+      "alternatives": [
+        "ನೂಲುವ-ಚಕ್ರ"
+      ],
+      "meaning": "",
+      "domain": "craft",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 275,
+      "word": "ಜೋಕಾಲಿ",
+      "roman": "jōkāli",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ತೂಗು-ಮಂಚ",
+      "alternatives": [
+        "ತೂಗು-ಮಂಚ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 276,
+      "word": "ತಳಾರ",
+      "roman": "taḷāra",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಕಾವಲು",
+      "alternatives": [
+        "ಕಾವಲು"
+      ],
+      "meaning": "",
+      "domain": "admin",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 277,
+      "word": "ದಂಡೆ",
+      "roman": "daṇḍe",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ತೀರ",
+      "alternatives": [
+        "ತೀರ"
+      ],
+      "meaning": "",
+      "domain": "coast",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 278,
+      "word": "ನಾವೆ",
+      "roman": "nāve",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ದೋಣಿ",
+      "alternatives": [
+        "ದೋಣಿ"
+      ],
+      "meaning": "",
+      "domain": "coast",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 279,
+      "word": "ಪಣತಿ",
+      "roman": "paṇati",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಹಣತೆ",
+      "alternatives": [
+        "ಹಣತೆ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 280,
+      "word": "ಬಂಡಿ-ಹಾದಿ",
+      "roman": "hādi",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ದಾರಿ",
+      "alternatives": [
+        "ದಾರಿ"
+      ],
+      "meaning": "",
+      "domain": "travel",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 281,
+      "word": "ಮಡಕೆ",
+      "roman": "maḍake",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಮಡಿಕೆ",
+      "alternatives": [
+        "ಮಡಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 282,
+      "word": "ಮಾಣಿ",
+      "roman": "māṇi",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಹುಡುಗ",
+      "alternatives": [
+        "ಹುಡುಗ"
+      ],
+      "meaning": "",
+      "domain": "social",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 283,
+      "word": "ಯಾನ",
+      "roman": "yāna",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ನಡೆ",
+      "alternatives": [
+        "ನಡೆ"
+      ],
+      "meaning": "",
+      "domain": "travel",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 284,
+      "word": "ರೇವು-ಕಟ್ಟೆ",
+      "roman": "rēvu",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಒಡ-ತಾಣ",
+      "alternatives": [
+        "ಒಡ-ತಾಣ"
+      ],
+      "meaning": "",
+      "domain": "coast",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 285,
+      "word": "ಲೋಟ",
+      "roman": "lōṭa",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಚೊಂಬು",
+      "alternatives": [
+        "ಚೊಂಬು"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 286,
+      "word": "ವಾರ",
+      "roman": "vāra",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ದಿನ-ಸಾಲು",
+      "alternatives": [
+        "ದಿನ-ಸಾಲು"
+      ],
+      "meaning": "",
+      "domain": "time",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 287,
+      "word": "ಸಂತೆ-ಕಟ್ಟೆ",
+      "roman": "sante",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಸಂತೆ",
+      "alternatives": [
+        "ಸಂತೆ"
+      ],
+      "meaning": "",
+      "domain": "trade",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 288,
+      "word": "ಹೊಳೆ-ಬದಿ",
+      "roman": "badi",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಬದಿ",
+      "alternatives": [
+        "ಬದಿ"
+      ],
+      "meaning": "",
+      "domain": "nature",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 289,
+      "word": "ಕಡಲ-ಕೋಳಿ",
+      "roman": "kōḷi",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಕೋಳಿ",
+      "alternatives": [
+        "ಕೋಳಿ"
+      ],
+      "meaning": "",
+      "domain": "nature",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 290,
+      "word": "ಗದ್ದೆ-ಬದು",
+      "roman": "badu",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಬದು",
+      "alternatives": [
+        "ಬದು"
+      ],
+      "meaning": "",
+      "domain": "land",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 291,
+      "word": "ಚಿಪ್ಪು",
+      "roman": "cippu",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಚಿಪ್ಪು",
+      "alternatives": [
+        "ಚಿಪ್ಪು"
+      ],
+      "meaning": "",
+      "domain": "coast",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 292,
+      "word": "ತಾಳೆ-ಗರಿ",
+      "roman": "gari",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಗರಿ",
+      "alternatives": [
+        "ಗರಿ"
+      ],
+      "meaning": "",
+      "domain": "nature",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 293,
+      "word": "ದೋಸೆ-ಕಲ್ಲು",
+      "roman": "kallu",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಕಲ್ಲು",
+      "alternatives": [
+        "ಕಲ್ಲು"
+      ],
+      "meaning": "",
+      "domain": "food",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 294,
+      "word": "ಬಲೆ-ಗಾರ",
+      "roman": "bāle",
+      "sourceLanguage": "Konkani",
+      "nativeKannada": "ಬಲೆ",
+      "alternatives": [
+        "ಬಲೆ"
+      ],
+      "meaning": "",
+      "domain": "coast",
+      "group": "5. Konkani Loans & Coastal Contact Terms (256–294)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 295,
+      "word": "ದುಡ್ಡು",
+      "roman": "duḍḍu",
+      "sourceLanguage": "Dutch (disputed)",
+      "nativeKannada": "ಕಾಸು",
+      "alternatives": [
+        "ಕಾಸು"
+      ],
+      "meaning": "",
+      "domain": "finance",
+      "group": "6. Dutch Loans — Disputed / Maritime Candidates (295–300)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 296,
+      "word": "ಬಾಕ್ಸು",
+      "roman": "bāksu",
+      "sourceLanguage": "Dutch (disputed)",
+      "nativeKannada": "ಪೆಟ್ಟಿಗೆ",
+      "alternatives": [
+        "ಪೆಟ್ಟಿಗೆ"
+      ],
+      "meaning": "",
+      "domain": "home",
+      "group": "6. Dutch Loans — Disputed / Maritime Candidates (295–300)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 297,
+      "word": "ಬೋಲ್ಟು",
+      "roman": "bōlṭu",
+      "sourceLanguage": "Dutch (disputed)",
+      "nativeKannada": "ಮೊಳೆ",
+      "alternatives": [
+        "ಮೊಳೆ"
+      ],
+      "meaning": "",
+      "domain": "tech",
+      "group": "6. Dutch Loans — Disputed / Maritime Candidates (295–300)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 298,
+      "word": "ಸ್ಕ್ರೂ",
+      "roman": "skrū",
+      "sourceLanguage": "Dutch (disputed)",
+      "nativeKannada": "ತಿರುಪು-ಮೊಳೆ",
+      "alternatives": [
+        "ತಿರುಪು-ಮೊಳೆ"
+      ],
+      "meaning": "",
+      "domain": "tech",
+      "group": "6. Dutch Loans — Disputed / Maritime Candidates (295–300)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 299,
+      "word": "ಪಂಪು",
+      "roman": "pampu",
+      "sourceLanguage": "Dutch (disputed)",
+      "nativeKannada": "ನೀರೆತ್ತುವ-ಕೊಳವೆ",
+      "alternatives": [
+        "ನೀರೆತ್ತುವ-ಕೊಳವೆ"
+      ],
+      "meaning": "",
+      "domain": "tech",
+      "group": "6. Dutch Loans — Disputed / Maritime Candidates (295–300)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 300,
+      "word": "ಡಾಕ್",
+      "roman": "ḍāk",
+      "sourceLanguage": "Dutch (disputed)",
+      "nativeKannada": "ಒಡ-ತಾಣ",
+      "alternatives": [
+        "ಒಡ-ತಾಣ"
+      ],
+      "meaning": "",
+      "domain": "coast",
+      "group": "6. Dutch Loans — Disputed / Maritime Candidates (295–300)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 301,
+      "word": "ತಹಸೀಲ್ದಾರ",
+      "roman": "tahasīldāra",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ನಾಡ-ಮುಂದಾಳು",
+      "alternatives": [
+        "ನಾಡ-ಮುಂದಾಳು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 302,
+      "word": "ಜಮಾಬಂದಿ",
+      "roman": "jamābandi",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಲೆಕ್ಕ-ಕಟ್ಟು",
+      "alternatives": [
+        "ಲೆಕ್ಕ-ಕಟ್ಟು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 303,
+      "word": "ಪಹಣಿ",
+      "roman": "pahaṇi",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ನೆಲ-ಪಟ್ಟಿ",
+      "alternatives": [
+        "ನೆಲ-ಪಟ್ಟಿ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 304,
+      "word": "ಮ್ಯುಟೇಶನ್-ದಾಖಲು",
+      "roman": "dākhala-māḍu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ನೆಲ-ಬದಲಾವಣೆ",
+      "alternatives": [
+        "ನೆಲ-ಬದಲಾವಣೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 305,
+      "word": "ಕಂದಾಯ-ಬಾಕಿ",
+      "roman": "bāki-kandāya",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಉಳಿದ-ತೆರಿಗೆ",
+      "alternatives": [
+        "ಉಳಿದ-ತೆರಿಗೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 306,
+      "word": "ಮಾಫಿ",
+      "roman": "māphi",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಬಿಡುಗಡೆ",
+      "alternatives": [
+        "ಬಿಡುಗಡೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 307,
+      "word": "ಇನಾಮತಿ",
+      "roman": "ināmati",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಕೊಡುಗೆ-ನೆಲ",
+      "alternatives": [
+        "ಕೊಡುಗೆ-ನೆಲ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 308,
+      "word": "ಖರಾಬು",
+      "roman": "kharābu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಹಾಳು-ನೆಲ",
+      "alternatives": [
+        "ಹಾಳು-ನೆಲ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 309,
+      "word": "ಪೋತಿ",
+      "roman": "pōti",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ನೆಲ-ಬರಹ",
+      "alternatives": [
+        "ನೆಲ-ಬರಹ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 310,
+      "word": "ಖಾತೇದಾರ",
+      "roman": "khātēdāra",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಲೆಕ್ಕದೊಡೆಯ",
+      "alternatives": [
+        "ಲೆಕ್ಕದೊಡೆಯ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 311,
+      "word": "ತಲಾಟಿ-ದಾಖಲೆ",
+      "roman": "dākhale",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಊರು-ಬರಹ",
+      "alternatives": [
+        "ಊರು-ಬರಹ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 312,
+      "word": "ಕರಣಿಕ-ಲೆಕ್ಕ",
+      "roman": "lekka",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಬರಹ-ಕೂಟ",
+      "alternatives": [
+        "ಬರಹ-ಕೂಟ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 313,
+      "word": "ಸರ್ವೆ-ನಂಬರು",
+      "roman": "nambaru",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಅಳತೆ-ಗುರುತು",
+      "alternatives": [
+        "ಅಳತೆ-ಗುರುತು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 314,
+      "word": "ಹಿಸ್ಸಾ-ಪಟ್ಟಿ",
+      "roman": "hissā-paṭṭi",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಪಾಲು-ಸಾಲು",
+      "alternatives": [
+        "ಪಾಲು-ಸಾಲು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 315,
+      "word": "ತಕರಾರು-ಅರ್ಜಿ",
+      "roman": "takrāru",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ದೂರು-ಮನವಿ",
+      "alternatives": [
+        "ದೂರು-ಮನವಿ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 316,
+      "word": "ಸಾಗುವಳಿ-ಚೀಟಿ",
+      "roman": "sāguvaḷi",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಉಳುಮೆ-ಓಲೆ",
+      "alternatives": [
+        "ಉಳುಮೆ-ಓಲೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 317,
+      "word": "ಬಂಜರು-ಜಮೀನು",
+      "roman": "banjaru",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಬೀಳು-ನೆಲ",
+      "alternatives": [
+        "ಬೀಳು-ನೆಲ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 318,
+      "word": "ಮಾಮೂಲುದಾರ",
+      "roman": "māmuldāra",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ನಾಡ-ಮುಂದಾಳು",
+      "alternatives": [
+        "ನಾಡ-ಮುಂದಾಳು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 319,
+      "word": "ಕುಲಕರ್ಣಿ-ಓಲೆ",
+      "roman": "ōle",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಊರು-ಲೆಕ್ಕ",
+      "alternatives": [
+        "ಊರು-ಲೆಕ್ಕ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 320,
+      "word": "ದೇಸಾಯಿ",
+      "roman": "dēsāyi",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ನಾಡ-ದೊರೆ",
+      "alternatives": [
+        "ನಾಡ-ದೊರೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 321,
+      "word": "ನಾಡಗೌಡ",
+      "roman": "nāḍagauḍa",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಊರು-ಮುಂದಾಳು",
+      "alternatives": [
+        "ಊರು-ಮುಂದಾಳು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 322,
+      "word": "ತೋಟ-ಪಟ್ಟಿ",
+      "roman": "paṭṭi",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಸಾಲು-ಓಲೆ",
+      "alternatives": [
+        "ಸಾಲು-ಓಲೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 323,
+      "word": "ಖರೀದಿ-ಖತ",
+      "roman": "khata",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಕೊಂಡ-ಓಲೆ",
+      "alternatives": [
+        "ಕೊಂಡ-ಓಲೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 324,
+      "word": "ಗಿರವಿ-ಖತ",
+      "roman": "giravi",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಒತ್ತೆ-ಓಲೆ",
+      "alternatives": [
+        "ಒತ್ತೆ-ಓಲೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 325,
+      "word": "ಮುಚ್ಚಳಿಕೆ",
+      "roman": "muccaḷike",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಒಪ್ಪಿಗೆ-ಬರಹ",
+      "alternatives": [
+        "ಒಪ್ಪಿಗೆ-ಬರಹ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 326,
+      "word": "ಕಬಜಾ",
+      "roman": "kabjā",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಕೈವಶ",
+      "alternatives": [
+        "ಕೈವಶ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 327,
+      "word": "ಬಾಡಿಗೆ-ಬಾಕಿ",
+      "roman": "bāḍige",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಬಾಡಿಗೆ-ಉಳಿಕೆ",
+      "alternatives": [
+        "ಬಾಡಿಗೆ-ಉಳಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 328,
+      "word": "ರಕಂ",
+      "roman": "rakaṃ",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಮೊತ್ತ-ಕಾಸು",
+      "alternatives": [
+        "ಮೊತ್ತ-ಕಾಸು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 329,
+      "word": "ಜಮತ್",
+      "roman": "jamata",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಕೂಟ",
+      "alternatives": [
+        "ಕೂಟ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 330,
+      "word": "ತಖ್ತಾ",
+      "roman": "takhtā",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಹಲಗೆ",
+      "alternatives": [
+        "ಹಲಗೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 331,
+      "word": "ನಜರಾನಾ",
+      "roman": "najarānā",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಕಾಣಿಕೆ",
+      "alternatives": [
+        "ಕಾಣಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 332,
+      "word": "ತಸದೀಕು",
+      "roman": "tasadīku",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ದೃಢ-ನೋಟ",
+      "alternatives": [
+        "ದೃಢ-ನೋಟ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 333,
+      "word": "ಸನ್ನದು",
+      "roman": "sannadu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಆಣೆ-ಓಲೆ",
+      "alternatives": [
+        "ಆಣೆ-ಓಲೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 334,
+      "word": "ಖಾಲಸಾ",
+      "roman": "khālasā",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಅರಸ-ನೆಲ",
+      "alternatives": [
+        "ಅರಸ-ನೆಲ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 335,
+      "word": "ವಸೂಲುದಾರ",
+      "roman": "vasūludāra",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಕಲೆಗಾರ",
+      "alternatives": [
+        "ಕಲೆಗಾರ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Revenue & Land Administration (301–335)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 336,
+      "word": "ಅದಾಲತ್ತು",
+      "roman": "adālattu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ತೀರ್ಪು-ಕಟ್ಟೆ",
+      "alternatives": [
+        "ತೀರ್ಪು-ಕಟ್ಟೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 337,
+      "word": "ಇಸ್ತೀಯಾರು",
+      "roman": "istīyāru",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಸಾರಿಗೆ-ಓಲೆ",
+      "alternatives": [
+        "ಸಾರಿಗೆ-ಓಲೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 338,
+      "word": "ತಹಕೀಕು",
+      "roman": "tahakīku",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಹುಡುಕಾಟ",
+      "alternatives": [
+        "ಹುಡುಕಾಟ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 339,
+      "word": "ದಫಾ",
+      "roman": "daphā",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಹಂತ",
+      "alternatives": [
+        "ಹಂತ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 340,
+      "word": "ನಜರಬಂಧಿ",
+      "roman": "najarabandhi",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಕಾವಲು-ಕಟ್ಟು",
+      "alternatives": [
+        "ಕಾವಲು-ಕಟ್ಟು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 341,
+      "word": "ಫರಾರ",
+      "roman": "pharāra",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ತಪ್ಪಿಸಿಕೊಳ್ಳುವಿಕೆ",
+      "alternatives": [
+        "ತಪ್ಪಿಸಿಕೊಳ್ಳುವಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 342,
+      "word": "ಮುಚಲಕೆ",
+      "roman": "mucalake",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಒಪ್ಪಿಗೆ-ಚೀಟಿ",
+      "alternatives": [
+        "ಒಪ್ಪಿಗೆ-ಚೀಟಿ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 343,
+      "word": "ರಿಮ್ಯಾಂಡು-ಕೈದಿ",
+      "roman": "kaidi",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಸೆರೆಯಾಳು",
+      "alternatives": [
+        "ಸೆರೆಯಾಳು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 344,
+      "word": "ವಾರಂಟು-ಹುಕುಂ",
+      "roman": "hukūmu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಕರೆ-ಆಣೆ",
+      "alternatives": [
+        "ಕರೆ-ಆಣೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 345,
+      "word": "ಸಜಾ",
+      "roman": "sajā",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಶಿಕ್ಷೆ-ಬೇನೆ",
+      "alternatives": [
+        "ಶಿಕ್ಷೆ-ಬೇನೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 346,
+      "word": "ಹಾಜರಾತಿ",
+      "roman": "hājarāti",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಇರುವಿಕೆ",
+      "alternatives": [
+        "ಇರುವಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 347,
+      "word": "ಖುಲಾಸೆ",
+      "roman": "khulāse",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಬಿಡುಗಡೆ",
+      "alternatives": [
+        "ಬಿಡುಗಡೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 348,
+      "word": "ಗುನಾಹು",
+      "roman": "gunāhu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ತಪ್ಪು",
+      "alternatives": [
+        "ತಪ್ಪು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 349,
+      "word": "ತಲಾಶಿ",
+      "roman": "talāśi",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ತಡಕಾಟ",
+      "alternatives": [
+        "ತಡಕಾಟ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 350,
+      "word": "ದಸ್ತಗಿರಿ",
+      "roman": "dastagiri",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಹಿಡಿತ",
+      "alternatives": [
+        "ಹಿಡಿತ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 351,
+      "word": "ಬಯಾನು",
+      "roman": "bayānu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ನುಡಿ-ಬರಹ",
+      "alternatives": [
+        "ನುಡಿ-ಬರಹ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 352,
+      "word": "ಮಜಕೂರು",
+      "roman": "majakūru",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ತಿರುಳು-ಬರಹ",
+      "alternatives": [
+        "ತಿರುಳು-ಬರಹ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 353,
+      "word": "ರುಜು",
+      "roman": "ruju",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಕೈ-ಒಪ್ಪ",
+      "alternatives": [
+        "ಕೈ-ಒಪ್ಪ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 354,
+      "word": "ವರದಿ-ನಕಲು",
+      "roman": "nakalu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಮರು-ಬರಹ",
+      "alternatives": [
+        "ಮರು-ಬರಹ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 355,
+      "word": "ಶರಾ",
+      "roman": "śarā",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ತುದಿ-ಬರಹ",
+      "alternatives": [
+        "ತುದಿ-ಬರಹ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 356,
+      "word": "ಹಕ್ಕುದಾರ",
+      "roman": "hakkudāra",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಉರಿಮೆಗಾರ",
+      "alternatives": [
+        "ಉರಿಮೆಗಾರ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 357,
+      "word": "ಜವಾಬ್ದಾರಿ",
+      "roman": "javābdāri",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಹೊಣೆಗಾರಿಕೆ",
+      "alternatives": [
+        "ಹೊಣೆಗಾರಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 358,
+      "word": "ತಕರಾರು-ದಾರ",
+      "roman": "takrārudāra",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ದೂರುದಾರ",
+      "alternatives": [
+        "ದೂರುದಾರ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 359,
+      "word": "ಜಾಮೀನುದಾರ",
+      "roman": "jāminudāra",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಹೊಣೆಗಾರ",
+      "alternatives": [
+        "ಹೊಣೆಗಾರ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 360,
+      "word": "ಖತರ್ನಾಕು",
+      "roman": "khatarnāku",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಕೇಡಿನ",
+      "alternatives": [
+        "ಕೇಡಿನ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 361,
+      "word": "ಗೈರತ್ತ",
+      "roman": "gairatta",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಮಾನ-ಹೊಣೆ",
+      "alternatives": [
+        "ಮಾನ-ಹೊಣೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 362,
+      "word": "ಚಾಲಾನ",
+      "roman": "cālāna",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಸಾಗಣೆ-ಚೀಟಿ",
+      "alternatives": [
+        "ಸಾಗಣೆ-ಚೀಟಿ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 363,
+      "word": "ತಹವೀಲದಾರ",
+      "roman": "tahavīladāra",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಒಪ್ಪಿಗೆ-ಮುಂದಾಳು",
+      "alternatives": [
+        "ಒಪ್ಪಿಗೆ-ಮುಂದಾಳು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 364,
+      "word": "ಫರಿಯಾದುದಾರ",
+      "roman": "phariyādudāra",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ದೂರುಗಾರ",
+      "alternatives": [
+        "ದೂರುಗಾರ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 365,
+      "word": "ಸುಲಹ",
+      "roman": "sulaha",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಒಡಂಬಡಿಕೆ",
+      "alternatives": [
+        "ಒಡಂಬಡಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "Court, Police & Legal Procedures (336–365)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 366,
+      "word": "ಇನಸಾಫು",
+      "roman": "inasāphu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಸರಿಯಾದ-ತೀರ್ಪು",
+      "alternatives": [
+        "ಸರಿಯಾದ-ತೀರ್ಪು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 367,
+      "word": "ಉಮೇದು",
+      "roman": "umēdu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಆಸೆ",
+      "alternatives": [
+        "ಆಸೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 368,
+      "word": "ಕಸರತ್ತು",
+      "roman": "kasarattu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಕಸುವು-ಆಟ",
+      "alternatives": [
+        "ಕಸುವು-ಆಟ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 369,
+      "word": "ಖಯಾಲು",
+      "roman": "khayālu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ನೆನಪು",
+      "alternatives": [
+        "ನೆನಪು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 370,
+      "word": "ಖಾಯಂ",
+      "roman": "khāyaṃ",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ನಿಂತ",
+      "alternatives": [
+        "ನಿಂತ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 371,
+      "word": "ಗಜಬರ",
+      "roman": "gajabara",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಗದ್ದಲ",
+      "alternatives": [
+        "ಗದ್ದಲ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 372,
+      "word": "ಚಮಕ",
+      "roman": "camaka",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಹೊಳಪು",
+      "alternatives": [
+        "ಹೊಳಪು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 373,
+      "word": "ಜಮಾಯಿಸು",
+      "roman": "jamāyisu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಕೂಡಿಸು",
+      "alternatives": [
+        "ಕೂಡಿಸು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 374,
+      "word": "ಜಬರ",
+      "roman": "jabara",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಗಟ್ಟಿ",
+      "alternatives": [
+        "ಗಟ್ಟಿ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 375,
+      "word": "ಜೋರು",
+      "roman": "jōru",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಬಿರುಸು",
+      "alternatives": [
+        "ಬಿರುಸು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 376,
+      "word": "ಟಪಾಲು",
+      "roman": "ṭapālu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಓಲೆ-ಸಾಗಣೆ",
+      "alternatives": [
+        "ಓಲೆ-ಸಾಗಣೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 377,
+      "word": "ಡೌಲು",
+      "roman": "ḍaulu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ತೋರಿಕೆ",
+      "alternatives": [
+        "ತೋರಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 378,
+      "word": "ತಗಾದೆ-ಬಾಕಿ",
+      "roman": "tagāde",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಬೇಡಿಕೆ",
+      "alternatives": [
+        "ಬೇಡಿಕೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 379,
+      "word": "ತಮಾಮು",
+      "roman": "tamāmu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಪೂರ್ತಿ",
+      "alternatives": [
+        "ಪೂರ್ತಿ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 380,
+      "word": "ತರಹ",
+      "roman": "taraha",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಬಗೆ",
+      "alternatives": [
+        "ಬಗೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 381,
+      "word": "ದರ್ದು",
+      "roman": "dardu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ನೋವು",
+      "alternatives": [
+        "ನೋವು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 382,
+      "word": "ದೌಲತ್ತು",
+      "roman": "daulattu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಸಿರಿ",
+      "alternatives": [
+        "ಸಿರಿ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 383,
+      "word": "ನಜರ-ಬೀಳು",
+      "roman": "najara",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ನೋಟ",
+      "alternatives": [
+        "ನೋಟ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 384,
+      "word": "ಪಕ್ಕಾ",
+      "roman": "pakkā",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಗಟ್ಟಿ",
+      "alternatives": [
+        "ಗಟ್ಟಿ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 385,
+      "word": "ಫಸಲು",
+      "roman": "phasalu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಬೆಳೆ",
+      "alternatives": [
+        "ಬೆಳೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 386,
+      "word": "ಬದಲಿ",
+      "roman": "badali",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಮಾರ್ಪು",
+      "alternatives": [
+        "ಮಾರ್ಪು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 387,
+      "word": "ಬರೋಬರಿ",
+      "roman": "barōbari",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಸರಿ",
+      "alternatives": [
+        "ಸರಿ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 388,
+      "word": "ಮಜಲ-ದೂರ",
+      "roman": "majala",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಹಾದಿ-ದೂರ",
+      "alternatives": [
+        "ಹಾದಿ-ದೂರ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 389,
+      "word": "ಮಾಲಿಕ",
+      "roman": "mālika",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಒಡೆಯ",
+      "alternatives": [
+        "ಒಡೆಯ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 390,
+      "word": "ಮುಖ್ತಿಯಾರ",
+      "roman": "mukhtiyāra",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಮುಂದಾಳು",
+      "alternatives": [
+        "ಮುಂದಾಳು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 391,
+      "word": "ಮೆಹನತ್ತು",
+      "roman": "mehanattu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ದುಡಿಮೆ",
+      "alternatives": [
+        "ದುಡಿಮೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 392,
+      "word": "ರವಾನಿಸು",
+      "roman": "ravānisu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಕಳುಹಿಸು",
+      "alternatives": [
+        "ಕಳುಹಿಸು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 393,
+      "word": "ಲಗಾಯಿತು",
+      "roman": "lagāyitu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಮೊದಲು",
+      "alternatives": [
+        "ಮೊದಲು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 394,
+      "word": "ವಕಾಲತ್ತು",
+      "roman": "vakālattu",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ನುಡಿ-ಹೊಣೆ",
+      "alternatives": [
+        "ನುಡಿ-ಹೊಣೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 395,
+      "word": "ಶಹಬಾಸ",
+      "roman": "śahabāsa",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಮೆಚ್ಚುಗೆ",
+      "alternatives": [
+        "ಮೆಚ್ಚುಗೆ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 396,
+      "word": "ಸವಾಲ",
+      "roman": "savāla",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಕೇಳ್ವಿ",
+      "alternatives": [
+        "ಕೇಳ್ವಿ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 397,
+      "word": "ಸಿಲಸಿಲಾ",
+      "roman": "silasilā",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಸಾಲು",
+      "alternatives": [
+        "ಸಾಲು"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 398,
+      "word": "ಹಜಮ",
+      "roman": "hajama",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಜೀರ್ಣ",
+      "alternatives": [
+        "ಜೀರ್ಣ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 399,
+      "word": "ಹರಾಮಖೋರ",
+      "roman": "harāmakkhōra",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಮೋಸಗಾರ",
+      "alternatives": [
+        "ಮೋಸಗಾರ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": 400,
+      "word": "ಹುಶಿಯಾರು",
+      "roman": "huśiyāru",
+      "sourceLanguage": "Not specified in supplied list",
+      "nativeKannada": "ಎಚ್ಚರ",
+      "alternatives": [
+        "ಎಚ್ಚರ"
+      ],
+      "meaning": "",
+      "domain": "",
+      "group": "North Karnataka Dialect & Everyday Perso-Arabic (366–400)",
+      "reviewStatus": "needs_review"
+    }
+  ]
+}

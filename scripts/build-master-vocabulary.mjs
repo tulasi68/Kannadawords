@@ -200,6 +200,25 @@ if (fs.existsSync(additionalPath)) {
   }
 }
 
+// Imported loanwords and regional contact vocabulary are additive. Exact source-word
+// matches merge alternatives; existing records and alternatives are never removed.
+const importedLoansPath = path.join(root,"imported-loanwords.json");
+if (fs.existsSync(importedLoansPath)) {
+  const importedLoans = readJson("imported-loanwords.json");
+  if (importedLoans.schemaVersion !== 1 || importedLoans.entryCount !== 400 ||
+      !Array.isArray(importedLoans.entries) || importedLoans.entries.length !== 400 ||
+      importedLoans.entries.some(row => !row.word || !Array.isArray(row.alternatives) || !row.alternatives.length)) {
+    throw new Error("Imported loanword collection failed its 400-entry integrity check.");
+  }
+  const seenImported = new Set();
+  for (const row of importedLoans.entries) {
+    const word = String(row.word).trim().normalize("NFC");
+    if (!word || seenImported.has(word)) throw new Error("Imported loanword collection has a duplicate source word: " + word);
+    seenImported.add(word);
+    add(word, row.meaning || "", row.alternatives);
+  }
+}
+
 const newspaperPath = path.join(root,"newspaper-vocabulary.json");
 if (fs.existsSync(newspaperPath)) {
   const newspaper = readJson("newspaper-vocabulary.json");
